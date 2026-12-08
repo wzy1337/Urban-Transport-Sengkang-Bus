@@ -1,0 +1,110 @@
+{
+  "source": "data/survey_responses.csv",
+  "n_respondents": 29,
+  "n_bootstrap": 1999,
+  "utility": "V_bus - V_LRT = asc + b_time * (T_bus - T_LRT) + b_fare * (fare_bus - fare_LRT)",
+  "asc": 2.173906637375084,
+  "b_time": -0.16722658807755472,
+  "b_fare": -1.943640000520774,
+  "bonus_min": 12.999766737852061,
+  "vot_per_h": 5.162270421459173,
+  "ci95": {
+    "asc": [
+      1.2992935324818264,
+      3.853536277240301
+    ],
+    "b_time": [
+      -0.2982827712040983,
+      -0.10674848404476789
+    ],
+    "b_fare": [
+      -3.1372318358276905,
+      -1.146814390485987
+    ],
+    "bonus_min": [
+      9.555320751270235,
+      16.696748019888677
+    ],
+    "vot_per_h": [
+      2.919892007792804,
+      10.388773308166515
+    ]
+  },
+  "central_case": {
+    "fare": "trunk",
+    "bonus_retained": 0.5,
+    "capture_rate": 0.931,
+    "ci95": [
+      0.863,
+      0.978
+    ]
+  },
+  "notebook3_LOGIT": {
+    "b_time": -0.16722658807755472,
+    "b_transfer": 0.0,
+    "asc_bus": 1.086953318687542,
+    "b_fare": -1.943640000520774
+  },
+  "capture_scenarios": [
+    {
+      "fare": "trunk",
+      "bonus_retained": 1.0,
+      "capture_rate": 0.974,
+      "ci_low": 0.92,
+      "ci_high": 0.996,
+      "riders_pax_h": 228,
+      "buses_needed_per_h": 2,
+      "fits_capacity": true
+    },
+    {
+      "fare": "trunk",
+      "bonus_retained": 0.5,
+      "capture_rate": 0.931,
+      "ci_low": 0.863,
+      "ci_high": 0.978,
+      "riders_pax_h": 218,
+      "buses_needed_per_h": 2,
+      "fits_capacity": true
+    },
+    {
+      "fare": "trunk",
+      "bonus_retained": 0.0,
+      "capture_rate": 0.84,
+      "ci_low": 0.768,
+      "ci_high": 0.9,
+      "riders_pax_h": 197,
+      "buses_needed_per_h": 2,
+      "fits_capacity": true
+    },
+    {
+      "fare": "express",
+      "bonus_retained": 1.0,
+      "capture_rate": 0.864,
+      "ci_low": 0.624,
+      "ci_high": 0.979,
+      "riders_pax_h": 203,
+      "buses_needed_per_h": 2,
+      "fits_capacity": true
+    },
+    {
+      "fare": "express",
+      "bonus_retained": 0.5,
+      "capture_rate": 0.726,
+      "ci_low": 0.46,
+      "ci_high": 0.905,
+      "riders_pax_h": 170,
+      "buses_needed_per_h": 2,
+      "fits_capacity": true
+    },
+    {
+      "fare": "express",
+      "bonus_retained": 0.0,
+      "capture_rate": 0.538,
+      "ci_low": 0.294,
+      "ci_high": 0.748,
+      "riders_pax_h": 126,
+      "buses_needed_per_h": 2,
+      "fits_capacity": true
+    }
+  ]
+}

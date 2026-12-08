@@ -1,0 +1,176 @@
+{
+  "benchmark": "Sengkang City Direct services (678, 683, 654, 671, 677, 679, 682), DataMall O-D 2026-10, weekday 07:00-08:59",
+  "observed_city_direct_share": 0.36365620566546625,
+  "asc_survey": 2.173906637375084,
+  "asc_calibrated": 0.5556960266035593,
+  "asc_calibrated_ci95": [
+    -0.4469584380757109,
+    1.631113509385611
+  ],
+  "bonus_retained_r": 0.25562092550328785,
+  "b_time": -0.16722658807755472,
+  "b_fare": -1.943640000520774,
+  "notebook3_LOGIT": {
+    "b_time": -0.16722658807755472,
+    "b_transfer": 0.0,
+    "asc_bus": 0.5556960266035593,
+    "b_fare": -1.943640000520774
+  },
+  "station_asc": {
+    "SE1": 1.3395,
+    "SE2": 0.1855,
+    "SE3": 0.5895,
+    "SE4": 0.2058,
+    "SE5": 2.0154,
+    "SW1": 2.8728,
+    "SW2": 1.7659,
+    "SW3": 1.5483,
+    "SW4": 0.314,
+    "SW5": -0.8449,
+    "SW6": -0.6911,
+    "SW7": 1.8942,
+    "SW8": 2.2672
+  },
+  "route_results": [
+    {
+      "case": "trunk fare, calibrated",
+      "measure": "new_bus_riders",
+      "estimate": 352.55261341527904,
+      "ci_low": 299.2548018127621,
+      "ci_high": 387.8318753464942
+    },
+    {
+      "case": "trunk fare, calibrated",
+      "measure": "from_rail",
+      "estimate": 206.3200726539245,
+      "ci_low": 174.15192388491747,
+      "ci_high": 228.01614434390513
+    },
+    {
+      "case": "trunk fare, calibrated",
+      "measure": "from_city_direct",
+      "estimate": 146.23254076135447,
+      "ci_low": 125.24606105340948,
+      "ci_high": 159.83429668539867
+    },
+    {
+      "case": "trunk fare, calibrated",
+      "measure": "capture_rate_p",
+      "estimate": 0.8796592244934766,
+      "ci_low": 0.7425082026101132,
+      "ci_high": 0.972161855729828
+    },
+    {
+      "case": "trunk fare, calibrated",
+      "measure": "new_bus_share",
+      "estimate": 0.8851029892886155,
+      "ci_low": 0.7512958621340596,
+      "ci_high": 0.9736735430358179
+    },
+    {
+      "case": "express fare, calibrated",
+      "measure": "new_bus_riders",
+      "estimate": 214.44619028466255,
+      "ci_low": 177.24715826618583,
+      "ci_high": 285.43148972945494
+    },
+    {
+      "case": "express fare, calibrated",
+      "measure": "from_rail",
+      "estimate": 123.02916127669266,
+      "ci_low": 101.64836581959815,
+      "ci_high": 164.58879673047085
+    },
+    {
+      "case": "express fare, calibrated",
+      "measure": "from_city_direct",
+      "estimate": 91.41702900796984,
+      "ci_low": 75.59879244658775,
+      "ci_high": 120.84269299898405
+    },
+    {
+      "case": "express fare, calibrated",
+      "measure": "capture_rate_p",
+      "estimate": 0.5245429356758214,
+      "ci_low": 0.43338450543239515,
+      "ci_high": 0.7017351798585965
+    },
+    {
+      "case": "express fare, calibrated",
+      "measure": "new_bus_share",
+      "estimate": 0.5383791151731799,
+      "ci_low": 0.44498887160288575,
+      "ci_high": 0.7165916665580289
+    },
+    {
+      "case": "trunk fare, survey only",
+      "measure": "new_bus_riders",
+      "estimate": 368.9150064640562,
+      "ci_low": 331.9895889039526,
+      "ci_high": 391.32157728373676
+    },
+    {
+      "case": "trunk fare, survey only",
+      "measure": "from_rail",
+      "estimate": 111.3300410765827,
+      "ci_low": 46.17990076006021,
+      "ci_high": 198.68008244866527
+    },
+    {
+      "case": "trunk fare, survey only",
+      "measure": "from_city_direct",
+      "estimate": 257.5849653874734,
+      "ci_low": 160.58909020458412,
+      "ci_high": 334.33526743345004
+    },
+    {
+      "case": "trunk fare, survey only",
+      "measure": "capture_rate_p",
+      "estimate": 0.9113047930317991,
+      "ci_low": 0.8154387488231196,
+      "ci_high": 0.9780673598313315
+    },
+    {
+      "case": "trunk fare, survey only",
+      "measure": "new_bus_share",
+      "estimate": 0.9261816891714294,
+      "ci_low": 0.8334783699517239,
+      "ci_high": 0.9824346342853141
+    },
+    {
+      "case": "no time/fare effect (City Direct-like)",
+      "measure": "new_bus_riders",
+      "estimate": 114.98632029146324,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "case": "no time/fare effect (City Direct-like)",
+      "measure": "from_rail",
+      "estimate": 66.19991331019921,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "case": "no time/fare effect (City Direct-like)",
+      "measure": "from_city_direct",
+      "estimate": 48.786406981264044,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "case": "no time/fare effect (City Direct-like)",
+      "measure": "capture_rate_p",
+      "estimate": 0.28224769240782605,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "case": "no time/fare effect (City Direct-like)",
+      "measure": "new_bus_share",
+      "estimate": 0.2886795670902877,
+      "ci_low": NaN,
+      "ci_high": NaN
+    }
+  ]
+}

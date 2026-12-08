@@ -1,0 +1,7 @@
+lam,status,stops,covered_pax_h,covered_share_pct,total_detour_pax_min,missed_pax_h,penalty_pax_min,objective,avg_detour_min,max_detour_ratio,route_time_min,length_km,expected_riders,capacity_util_pct,all_constraints_ok,route
+0,optimal,2,22,10.5,33.1,184,0.0,33.1,1.54,1.089,25.0,1.36,4,0.3,True,Rumbia Stn Exit A -> Kangkar Stn Exit B -> destination
+1,optimal,1,118,57.7,59.2,87,86.9,146.1,0.5,1.023,22.5,0.0,24,1.8,True,Sengkang Stn -> destination
+2,optimal,1,118,57.7,59.2,87,173.8,233.0,0.5,1.023,22.5,0.0,24,1.8,True,Sengkang Stn -> destination
+5,optimal,2,131,63.8,104.3,74,372.0,476.3,0.8,1.16,26.2,1.06,26,2.0,True,Compassvale Stn Exit A -> Sengkang Stn -> destination
+10,optimal,3,145,70.8,193.5,60,599.0,792.5,1.33,1.268,29.1,1.87,29,2.2,True,Rumbia Stn Exit A -> Compassvale Stn Exit A -> Sengkang Stn -> destination
+20,optimal,3,145,70.8,193.5,60,1198.0,1391.5,1.33,1.268,29.1,1.87,29,2.2,True,Rumbia Stn Exit A -> Compassvale Stn Exit A -> Sengkang Stn -> destination

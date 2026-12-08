@@ -1,0 +1,1980 @@
+origin,dest,pax_h,hub,rail_transfers_after_lrt,dest_name,hub_name,cluster,loop
+SE1,BP6/DT1,0.06818181818181818,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC10/DT26,6.840909090909091,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC11,16.65909090909091,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC12,1.5,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC14,1.6590909090909092,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC16,4.431818181818182,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC17/TE9,3.545454545454546,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC19/DT9,1.4090909090909092,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC2,4.113636363636363,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,CC20,0.38636363636363635,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC21,1.9318181818181819,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC23,8.34090909090909,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC24,8.931818181818182,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC25,3.5681818181818183,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC26,1.1818181818181819,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC27,8.477272727272727,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE1,CC28,2.6363636363636367,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE1,CC3,5.5,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,CC31,0.5681818181818181,NE1/CC29,1.0,Cantonment,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE1,CC32,0.06818181818181818,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,CC34/DT16,4.954545454545455,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang East loop
+SE1,CC4/DT15,4.318181818181818,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang East loop
+SE1,CC5,2.6363636363636362,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC6,1.6363636363636362,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC7,1.0454545454545454,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CC8,1.4090909090909092,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,CG1/DT35,0.7727272727272727,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT10,0.6590909090909091,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang East loop
+SE1,DT13,5.204545454545455,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang East loop
+SE1,DT17,10.931818181818182,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang East loop
+SE1,DT18,8.727272727272727,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang East loop
+SE1,DT2,1.7272727272727273,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT20,0.8409090909090909,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang East loop
+SE1,DT21,0.7727272727272727,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang East loop
+SE1,DT22,0.09090909090909091,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT23,1.772727272727273,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT24,0.022727272727272728,NE12/CC13,2.0,Geylang Bahru,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT25,0.11363636363636363,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT27,2.7954545454545454,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT28,2.2727272727272725,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT29,0.20454545454545453,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT3,0.13636363636363635,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT30,0.045454545454545456,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT33,0.18181818181818182,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT34,0.022727272727272728,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT4,0.022727272727272728,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT5,2.0227272727272725,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT6,2.159090909090909,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT7,1.7272727272727273,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,DT8,0.8863636363636364,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW11,1.0454545454545454,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW12/DT14,5.159090909090909,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang East loop
+SE1,EW14/NS26,22.272727272727273,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang East loop
+SE1,EW15,11.409090909090908,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang East loop
+SE1,EW16/NE3/TE17,21.954545454545453,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE1,EW17,2.0454545454545454,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang East loop
+SE1,EW18,5.363636363636363,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang East loop
+SE1,EW19,0.5,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang East loop
+SE1,EW2/DT32,0.06818181818181818,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW20,1.6363636363636362,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW21/CC22,9.636363636363637,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW22,2.0227272727272725,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW23,2.909090909090909,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW24/NS1,2.409090909090909,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW25,0.045454545454545456,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW26,1.0454545454545454,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW27,1.5,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW28,0.6136363636363636,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW29,1.4772727272727273,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW3,0.18181818181818182,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW30,0.22727272727272727,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW31,0.022727272727272728,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW33,0.045454545454545456,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW4,0.5227272727272727,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW5,0.5454545454545454,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW6,0.6590909090909091,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW7,3.295454545454546,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW8/CC9,13.068181818181818,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,EW9,1.0909090909090908,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NE1/CC29,16.477272727272727,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE1,NE10,14.727272727272727,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE1,NE11,10.25,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE1,NE12/CC13,8.409090909090908,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE1,NE13,16.022727272727273,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE1,NE14,10.386363636363637,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE1,NE15,2.9318181818181817,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE1,NE16/STC,29.545454545454547,,0.0,Sengkang,,Within Sengkang,Sengkang East loop
+SE1,NE17/PTC,5.318181818181818,,0.0,Punggol,,Punggol,Sengkang East loop
+SE1,NE18,8.386363636363637,,0.0,Punggol Coast,,Punggol,Sengkang East loop
+SE1,NE4/DT19,9.454545454545455,,0.0,Chinatown,,CBD,Sengkang East loop
+SE1,NE5,9.727272727272727,,0.0,Clarke Quay,,CBD,Sengkang East loop
+SE1,NE7/DT12,13.25,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE1,NE8,10.363636363636363,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE1,NE9,19.090909090909093,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE1,NS11,0.09090909090909091,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS13,0.045454545454545456,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS15,1.1590909090909092,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS16,1.2045454545454546,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS17/CC15,3.5,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS18,1.6136363636363638,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS19,3.2272727272727275,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS2,0.11363636363636363,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS20,9.659090909090908,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS21/DT11,2.590909090909091,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang East loop
+SE1,NS23,3.590909090909091,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,NS24/NE6/CC1,10.295454545454545,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE1,NS25/EW13,4.681818181818182,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang East loop
+SE1,NS28,0.45454545454545453,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,NS3,0.022727272727272728,NE12/CC13,2.0,Bukit Gombak,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS4/BP1,0.045454545454545456,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS5,0.022727272727272728,NE12/CC13,2.0,Yew Tee,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS7,0.022727272727272728,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS8,0.022727272727272728,NE12/CC13,2.0,Marsiling,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,NS9/TE2,0.022727272727272728,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,PE2,0.20454545454545453,,,Meridian,,Punggol,Sengkang East loop
+SE1,PE3,0.20454545454545456,,,Coral Edge,,Punggol,Sengkang East loop
+SE1,PE5,0.8409090909090908,,,Kadaloor,,Punggol,Sengkang East loop
+SE1,PE6,0.9318181818181819,,,Oasis,,Punggol,Sengkang East loop
+SE1,PE7,0.7727272727272727,,,Damai,,Punggol,Sengkang East loop
+SE1,PW1,1.8636363636363635,,,Sam Kee,,Punggol,Sengkang East loop
+SE1,PW4,0.9318181818181819,,,Samudera,,Punggol,Sengkang East loop
+SE1,PW5,0.9772727272727273,,,Nibong,,Punggol,Sengkang East loop
+SE1,PW6,0.045454545454545456,,,Sumang,,Punggol,Sengkang East loop
+SE1,PW7,0.7954545454545454,,,Soo Teck,,Punggol,Sengkang East loop
+SE1,SE2,3.25,,,Rumbia,,Within Sengkang,Sengkang East loop
+SE1,SE3,11.386363636363637,,,Bakau,,Within Sengkang,Sengkang East loop
+SE1,SE4,17.522727272727273,,,Kangkar,,Within Sengkang,Sengkang East loop
+SE1,SE5,11.90909090909091,,,Ranggung,,Within Sengkang,Sengkang East loop
+SE1,SW1,2.659090909090909,,,Cheng Lim,,Within Sengkang,Sengkang East loop
+SE1,SW2,2.590909090909091,,,Farmway,,Within Sengkang,Sengkang East loop
+SE1,SW3,1.8863636363636362,,,Kupang,,Within Sengkang,Sengkang East loop
+SE1,SW4,1.8409090909090908,,,Thanggam,,Within Sengkang,Sengkang East loop
+SE1,SW5,4.931818181818182,,,Fernvale,,Within Sengkang,Sengkang East loop
+SE1,SW6,5.613636363636363,,,Layar,,Within Sengkang,Sengkang East loop
+SE1,SW7,2.727272727272727,,,Tongkang,,Within Sengkang,Sengkang East loop
+SE1,SW8,5.045454545454545,,,Renjong,,Within Sengkang,Sengkang East loop
+SE1,TE1,0.22727272727272727,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE11,0.40909090909090906,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE12,1.6136363636363635,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE13,0.18181818181818182,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE14/NS22,12.204545454545453,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,TE15,0.8863636363636364,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang East loop
+SE1,TE16,0.8181818181818182,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang East loop
+SE1,TE18,1.1136363636363638,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang East loop
+SE1,TE19,4.954545454545455,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang East loop
+SE1,TE22,0.045454545454545456,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,TE24,0.045454545454545456,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,TE25,0.022727272727272728,NS24/NE6/CC1,2.0,Tanjong Katong,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,TE26,0.45454545454545453,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,TE28,0.38636363636363635,NS24/NE6/CC1,2.0,Siglap,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE1,TE3,0.022727272727272728,NE12/CC13,2.0,Woodlands South,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE4,0.20454545454545456,NE12/CC13,2.0,Springleaf,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE5,0.11363636363636363,NE12/CC13,2.0,Lentor,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE6,0.11363636363636363,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE7,0.8409090909090909,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang East loop
+SE1,TE8,0.38636363636363635,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,BP6/DT1,1.0909090909090908,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC10/DT26,9.522727272727273,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC11,21.977272727272727,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC12,3.6136363636363638,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC14,3.2045454545454546,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC16,4.931818181818182,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC17/TE9,2.75,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC19/DT9,1.5681818181818183,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC2,4.863636363636363,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,CC20,0.4318181818181818,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC21,1.75,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC23,11.34090909090909,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC24,16.81818181818182,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC25,4.136363636363637,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC26,3.3181818181818183,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC27,15.113636363636363,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE2,CC28,1.2045454545454546,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE2,CC3,5.181818181818182,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,CC31,0.09090909090909091,NE1/CC29,1.0,Cantonment,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE2,CC32,1.3636363636363638,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,CC34/DT16,4.5,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang East loop
+SE2,CC4/DT15,10.022727272727273,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang East loop
+SE2,CC5,2.3863636363636367,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC6,2.8636363636363638,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC7,2.9090909090909087,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CC8,2.409090909090909,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CG1/DT35,1.2727272727272727,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,CG2,0.022727272727272728,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT10,0.7045454545454546,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang East loop
+SE2,DT13,4.340909090909091,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang East loop
+SE2,DT17,12.318181818181818,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang East loop
+SE2,DT18,12.568181818181818,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang East loop
+SE2,DT2,1.6818181818181817,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT20,2.1363636363636362,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang East loop
+SE2,DT21,0.2954545454545454,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang East loop
+SE2,DT22,0.5227272727272727,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT23,2.2045454545454546,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT24,0.4772727272727273,NE12/CC13,2.0,Geylang Bahru,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT25,0.022727272727272728,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT27,4.181818181818182,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT28,3.340909090909091,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT29,1.4318181818181817,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT3,0.40909090909090906,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT30,0.8636363636363636,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT31,0.5454545454545454,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT33,0.06818181818181818,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT34,0.06818181818181818,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT4,0.4090909090909091,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT5,1.3181818181818181,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT6,3.1363636363636362,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT7,1.9318181818181819,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,DT8,1.1136363636363635,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW1,0.022727272727272728,NE12/CC13,2.0,Pasir Ris,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW10,0.13636363636363635,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW11,1.340909090909091,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW12/DT14,12.40909090909091,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang East loop
+SE2,EW14/NS26,23.863636363636363,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang East loop
+SE2,EW15,22.227272727272727,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang East loop
+SE2,EW16/NE3/TE17,26.863636363636363,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE2,EW17,2.75,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang East loop
+SE2,EW18,4.318181818181818,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang East loop
+SE2,EW19,0.8636363636363636,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang East loop
+SE2,EW2/DT32,0.045454545454545456,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW20,0.75,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW21/CC22,13.75,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW22,4.068181818181818,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW23,3.5681818181818183,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW24/NS1,4.931818181818182,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW25,0.7045454545454546,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW26,0.8636363636363636,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW27,2.659090909090909,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW28,1.0909090909090908,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW29,1.0909090909090908,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW3,0.3409090909090909,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW30,0.45454545454545453,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW31,0.09090909090909091,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW32,0.5,NE12/CC13,2.0,Tuas West Road,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW33,0.09090909090909091,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW4,0.4772727272727273,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW5,1.5227272727272727,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW6,2.409090909090909,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW7,3.0681818181818183,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW8/CC9,12.954545454545455,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,EW9,2.2272727272727275,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NE1/CC29,25.909090909090907,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE2,NE10,21.545454545454547,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE2,NE11,15.886363636363637,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE2,NE12/CC13,21.454545454545453,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE2,NE13,20.045454545454547,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE2,NE14,16.93181818181818,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE2,NE15,9.386363636363637,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE2,NE16/STC,67.4090909090909,,0.0,Sengkang,,Within Sengkang,Sengkang East loop
+SE2,NE17/PTC,10.613636363636363,,0.0,Punggol,,Punggol,Sengkang East loop
+SE2,NE18,14.454545454545453,,0.0,Punggol Coast,,Punggol,Sengkang East loop
+SE2,NE4/DT19,18.75,,0.0,Chinatown,,CBD,Sengkang East loop
+SE2,NE5,17.227272727272727,,0.0,Clarke Quay,,CBD,Sengkang East loop
+SE2,NE7/DT12,15.954545454545453,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE2,NE8,15.136363636363637,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE2,NE9,28.022727272727273,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE2,NS10,0.3409090909090909,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS11,0.045454545454545456,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS12,0.09090909090909091,NE12/CC13,2.0,Canberra,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS13,0.1590909090909091,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS14,0.045454545454545456,NE12/CC13,2.0,Khatib,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS15,1.7272727272727273,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS16,1.3409090909090908,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS17/CC15,3.181818181818182,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS18,2.6363636363636362,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS19,5.522727272727273,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS2,0.09090909090909091,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS20,16.09090909090909,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS21/DT11,5.136363636363637,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang East loop
+SE2,NS23,9.272727272727273,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,NS24/NE6/CC1,15.5,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE2,NS25/EW13,8.318181818181818,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang East loop
+SE2,NS27/CC33/TE20,0.5227272727272727,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang East loop
+SE2,NS28,0.36363636363636365,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,NS3,0.45454545454545453,NE12/CC13,2.0,Bukit Gombak,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS4/BP1,0.09090909090909091,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS5,0.045454545454545456,NE12/CC13,2.0,Yew Tee,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS7,0.11363636363636363,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS8,0.06818181818181818,NE12/CC13,2.0,Marsiling,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,NS9/TE2,0.5227272727272727,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,PE1,0.11363636363636365,,,Cove,,Punggol,Sengkang East loop
+SE2,PE2,0.7727272727272727,,,Meridian,,Punggol,Sengkang East loop
+SE2,PE3,0.06818181818181818,,,Coral Edge,,Punggol,Sengkang East loop
+SE2,PE5,0.11363636363636363,,,Kadaloor,,Punggol,Sengkang East loop
+SE2,PE6,0.8863636363636364,,,Oasis,,Punggol,Sengkang East loop
+SE2,PE7,1.0454545454545454,,,Damai,,Punggol,Sengkang East loop
+SE2,PW1,1.477272727272727,,,Sam Kee,,Punggol,Sengkang East loop
+SE2,PW3,0.022727272727272728,,,Punggol Point,,Punggol,Sengkang East loop
+SE2,PW4,0.9772727272727273,,,Samudera,,Punggol,Sengkang East loop
+SE2,PW5,0.13636363636363635,,,Nibong,,Punggol,Sengkang East loop
+SE2,PW6,0.022727272727272728,,,Sumang,,Punggol,Sengkang East loop
+SE2,PW7,1.3409090909090908,,,Soo Teck,,Punggol,Sengkang East loop
+SE2,SE1,40.81818181818182,,,Compassvale,,Within Sengkang,Sengkang East loop
+SE2,SE3,15.477272727272727,,,Bakau,,Within Sengkang,Sengkang East loop
+SE2,SE4,21.43181818181818,,,Kangkar,,Within Sengkang,Sengkang East loop
+SE2,SE5,28.363636363636363,,,Ranggung,,Within Sengkang,Sengkang East loop
+SE2,SW1,7.795454545454545,,,Cheng Lim,,Within Sengkang,Sengkang East loop
+SE2,SW2,3.7727272727272725,,,Farmway,,Within Sengkang,Sengkang East loop
+SE2,SW3,1.5681818181818183,,,Kupang,,Within Sengkang,Sengkang East loop
+SE2,SW4,1.0454545454545454,,,Thanggam,,Within Sengkang,Sengkang East loop
+SE2,SW5,5.7272727272727275,,,Fernvale,,Within Sengkang,Sengkang East loop
+SE2,SW6,5.590909090909091,,,Layar,,Within Sengkang,Sengkang East loop
+SE2,SW7,1.75,,,Tongkang,,Within Sengkang,Sengkang East loop
+SE2,SW8,3.159090909090909,,,Renjong,,Within Sengkang,Sengkang East loop
+SE2,TE1,0.20454545454545453,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE11,0.4772727272727273,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE12,1.2045454545454546,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE13,1.7727272727272727,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE14/NS22,15.636363636363637,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,TE15,1.7727272727272727,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang East loop
+SE2,TE16,1.477272727272727,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang East loop
+SE2,TE18,0.7954545454545454,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang East loop
+SE2,TE19,3.3181818181818183,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang East loop
+SE2,TE23,0.1590909090909091,NS24/NE6/CC1,2.0,Tanjong Rhu,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,TE24,0.06818181818181818,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,TE25,0.022727272727272728,NS24/NE6/CC1,2.0,Tanjong Katong,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,TE26,0.4318181818181818,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,TE27,0.9318181818181818,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE2,TE3,0.045454545454545456,NE12/CC13,2.0,Woodlands South,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE4,0.045454545454545456,NE12/CC13,2.0,Springleaf,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE5,0.7272727272727273,NE12/CC13,2.0,Lentor,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE6,0.75,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE7,0.38636363636363635,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang East loop
+SE2,TE8,0.75,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,BP6/DT1,1.0227272727272727,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC10/DT26,6.0227272727272725,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC11,9.25,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC12,0.25,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC14,2.25,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC16,2.590909090909091,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC17/TE9,3.4772727272727275,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC19/DT9,0.8636363636363636,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC2,2.727272727272727,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,CC20,0.18181818181818182,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC21,1.75,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC23,6.068181818181818,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC24,10.636363636363637,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC25,3.727272727272727,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC26,1.9545454545454546,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC27,8.340909090909092,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE3,CC28,2.2272727272727275,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE3,CC3,3.045454545454546,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,CC32,0.9772727272727273,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,CC34/DT16,2.7727272727272725,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang East loop
+SE3,CC4/DT15,8.113636363636363,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang East loop
+SE3,CC5,1.9318181818181817,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC6,1.5681818181818183,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC7,1.0,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CC8,1.0909090909090908,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CG1/DT35,1.227272727272727,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,CG2,0.022727272727272728,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT10,0.13636363636363635,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang East loop
+SE3,DT13,2.6363636363636362,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang East loop
+SE3,DT17,7.136363636363637,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang East loop
+SE3,DT18,9.886363636363637,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang East loop
+SE3,DT2,1.2727272727272727,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT20,0.8181818181818181,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang East loop
+SE3,DT21,0.40909090909090906,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang East loop
+SE3,DT22,0.06818181818181818,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT23,0.13636363636363635,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT27,1.3863636363636362,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT28,3.159090909090909,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT29,1.3181818181818183,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT3,0.09090909090909091,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT30,0.20454545454545453,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT31,0.045454545454545456,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT33,0.11363636363636365,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT34,0.045454545454545456,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT4,0.022727272727272728,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT5,1.8863636363636362,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT6,2.909090909090909,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT7,1.9545454545454546,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,DT8,1.6363636363636362,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW1,0.022727272727272728,NE12/CC13,2.0,Pasir Ris,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW11,1.0681818181818183,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW12/DT14,9.045454545454547,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang East loop
+SE3,EW14/NS26,14.454545454545453,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang East loop
+SE3,EW15,9.568181818181818,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang East loop
+SE3,EW16/NE3/TE17,17.204545454545453,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE3,EW17,2.4772727272727275,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang East loop
+SE3,EW18,2.681818181818182,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang East loop
+SE3,EW19,0.8863636363636364,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang East loop
+SE3,EW2/DT32,0.5909090909090909,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW20,0.3181818181818182,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW21/CC22,9.886363636363637,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW22,1.659090909090909,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW23,1.340909090909091,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW24/NS1,2.772727272727273,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW25,0.022727272727272728,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW26,0.09090909090909091,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW27,2.0681818181818183,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW28,0.9545454545454546,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW29,0.29545454545454547,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW3,0.13636363636363635,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW30,0.25,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW32,0.20454545454545456,NE12/CC13,2.0,Tuas West Road,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW4,0.11363636363636365,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW5,1.1590909090909092,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW6,1.590909090909091,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW7,1.8863636363636365,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW8/CC9,8.954545454545453,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,EW9,0.2727272727272727,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NE1/CC29,15.681818181818182,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE3,NE10,16.772727272727273,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE3,NE11,5.568181818181818,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE3,NE12/CC13,7.863636363636363,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE3,NE13,11.09090909090909,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE3,NE14,6.136363636363637,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE3,NE15,3.3181818181818183,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE3,NE16/STC,30.227272727272727,,0.0,Sengkang,,Within Sengkang,Sengkang East loop
+SE3,NE17/PTC,4.25,,0.0,Punggol,,Punggol,Sengkang East loop
+SE3,NE18,6.704545454545454,,0.0,Punggol Coast,,Punggol,Sengkang East loop
+SE3,NE4/DT19,8.636363636363637,,0.0,Chinatown,,CBD,Sengkang East loop
+SE3,NE5,12.818181818181818,,0.0,Clarke Quay,,CBD,Sengkang East loop
+SE3,NE7/DT12,11.113636363636363,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE3,NE8,8.181818181818182,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE3,NE9,14.363636363636363,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE3,NS10,0.045454545454545456,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS13,0.06818181818181818,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS14,0.022727272727272728,NE12/CC13,2.0,Khatib,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS15,0.8636363636363636,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS16,0.6590909090909091,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS17/CC15,2.909090909090909,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS18,1.5,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS19,2.1818181818181817,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS2,0.3181818181818182,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS20,12.545454545454547,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS21/DT11,1.0454545454545454,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang East loop
+SE3,NS23,6.0227272727272725,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,NS24/NE6/CC1,9.181818181818183,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE3,NS25/EW13,3.659090909090909,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang East loop
+SE3,NS27/CC33/TE20,0.11363636363636363,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang East loop
+SE3,NS28,0.18181818181818182,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,NS3,0.6363636363636364,NE12/CC13,2.0,Bukit Gombak,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS4/BP1,0.045454545454545456,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS7,0.2727272727272727,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,NS9/TE2,0.11363636363636363,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,PE2,0.13636363636363635,,,Meridian,,Punggol,Sengkang East loop
+SE3,PE3,0.045454545454545456,,,Coral Edge,,Punggol,Sengkang East loop
+SE3,PE5,0.06818181818181818,,,Kadaloor,,Punggol,Sengkang East loop
+SE3,PE6,0.2727272727272727,,,Oasis,,Punggol,Sengkang East loop
+SE3,PE7,0.09090909090909091,,,Damai,,Punggol,Sengkang East loop
+SE3,PW1,0.8181818181818181,,,Sam Kee,,Punggol,Sengkang East loop
+SE3,PW4,0.20454545454545453,,,Samudera,,Punggol,Sengkang East loop
+SE3,PW6,0.045454545454545456,,,Sumang,,Punggol,Sengkang East loop
+SE3,PW7,1.5227272727272727,,,Soo Teck,,Punggol,Sengkang East loop
+SE3,SE1,49.11363636363637,,,Compassvale,,Within Sengkang,Sengkang East loop
+SE3,SE2,10.363636363636363,,,Rumbia,,Within Sengkang,Sengkang East loop
+SE3,SE4,4.863636363636363,,,Kangkar,,Within Sengkang,Sengkang East loop
+SE3,SE5,19.568181818181817,,,Ranggung,,Within Sengkang,Sengkang East loop
+SE3,SW1,5.340909090909091,,,Cheng Lim,,Within Sengkang,Sengkang East loop
+SE3,SW2,3.590909090909091,,,Farmway,,Within Sengkang,Sengkang East loop
+SE3,SW3,0.5227272727272727,,,Kupang,,Within Sengkang,Sengkang East loop
+SE3,SW4,0.4772727272727273,,,Thanggam,,Within Sengkang,Sengkang East loop
+SE3,SW5,0.8181818181818181,,,Fernvale,,Within Sengkang,Sengkang East loop
+SE3,SW6,2.2045454545454546,,,Layar,,Within Sengkang,Sengkang East loop
+SE3,SW7,0.5,,,Tongkang,,Within Sengkang,Sengkang East loop
+SE3,SW8,1.2954545454545454,,,Renjong,,Within Sengkang,Sengkang East loop
+SE3,TE1,0.5227272727272727,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,TE12,1.4318181818181817,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,TE13,0.8863636363636364,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,TE14/NS22,12.409090909090908,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,TE15,1.0454545454545454,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang East loop
+SE3,TE16,0.9318181818181818,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang East loop
+SE3,TE18,1.3181818181818181,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang East loop
+SE3,TE19,2.3636363636363638,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang East loop
+SE3,TE23,0.045454545454545456,NS24/NE6/CC1,2.0,Tanjong Rhu,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,TE24,0.022727272727272728,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,TE26,0.5227272727272727,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,TE28,0.13636363636363635,NS24/NE6/CC1,2.0,Siglap,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,TE29,0.18181818181818182,NS24/NE6/CC1,2.0,Bayshore,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE3,TE3,0.4318181818181818,NE12/CC13,2.0,Woodlands South,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,TE6,0.06818181818181818,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,TE7,1.0,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang East loop
+SE3,TE8,0.4772727272727273,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,BP6/DT1,0.6818181818181819,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC10/DT26,2.4772727272727275,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC11,4.204545454545454,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC12,0.13636363636363635,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC14,1.3636363636363638,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC16,2.0454545454545454,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC17/TE9,2.6136363636363638,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC19/DT9,0.38636363636363635,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC2,3.159090909090909,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,CC20,0.09090909090909091,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC21,0.43181818181818177,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC23,5.295454545454546,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC24,7.727272727272727,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC25,2.0681818181818183,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC26,3.3636363636363633,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC27,7.431818181818182,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE4,CC28,1.9772727272727273,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE4,CC3,4.727272727272727,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,CC32,0.2727272727272727,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,CC34/DT16,1.7727272727272727,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang East loop
+SE4,CC4/DT15,5.159090909090909,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang East loop
+SE4,CC5,2.6363636363636367,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC6,0.6590909090909091,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC7,0.4772727272727273,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CC8,1.0909090909090908,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CG1/DT35,1.2272727272727273,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,CG2,0.022727272727272728,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT10,0.7045454545454545,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang East loop
+SE4,DT13,1.7727272727272727,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang East loop
+SE4,DT17,7.204545454545454,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang East loop
+SE4,DT18,8.613636363636363,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang East loop
+SE4,DT2,0.7954545454545454,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT20,0.7045454545454546,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang East loop
+SE4,DT21,0.5,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang East loop
+SE4,DT22,0.18181818181818182,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT23,0.20454545454545456,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT24,0.11363636363636363,NE12/CC13,2.0,Geylang Bahru,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT25,0.06818181818181818,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT27,1.2727272727272727,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT28,0.25,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT29,0.2727272727272727,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT3,0.40909090909090906,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT30,0.06818181818181818,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT31,0.022727272727272728,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT33,0.6363636363636364,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT34,0.022727272727272728,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT4,0.045454545454545456,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT5,1.0227272727272727,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT6,2.9318181818181817,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT7,0.5,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,DT8,1.1363636363636362,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW11,0.20454545454545453,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW12/DT14,6.568181818181818,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang East loop
+SE4,EW14/NS26,11.40909090909091,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang East loop
+SE4,EW15,11.363636363636363,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang East loop
+SE4,EW16/NE3/TE17,15.34090909090909,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE4,EW17,1.6363636363636362,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang East loop
+SE4,EW18,1.6136363636363638,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang East loop
+SE4,EW19,0.11363636363636363,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang East loop
+SE4,EW2/DT32,0.18181818181818182,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW20,1.5909090909090908,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW21/CC22,6.136363636363637,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW22,1.3863636363636365,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW23,0.75,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW24/NS1,3.7954545454545454,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW25,0.06818181818181818,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW26,0.40909090909090906,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW27,1.4545454545454546,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW28,0.6136363636363636,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW29,1.2272727272727273,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW3,0.022727272727272728,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW30,0.06818181818181818,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW31,0.25,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW32,0.7272727272727273,NE12/CC13,2.0,Tuas West Road,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW33,0.3409090909090909,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW4,0.4318181818181818,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW5,3.2272727272727275,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW6,0.45454545454545453,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW7,1.3181818181818183,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW8/CC9,6.409090909090909,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,EW9,0.9318181818181819,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NE1/CC29,12.954545454545453,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE4,NE10,13.5,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE4,NE11,5.431818181818182,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE4,NE12/CC13,7.431818181818182,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE4,NE13,6.181818181818182,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE4,NE14,2.7045454545454546,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE4,NE15,1.6363636363636362,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE4,NE16/STC,40.40909090909091,,0.0,Sengkang,,Within Sengkang,Sengkang East loop
+SE4,NE17/PTC,5.2272727272727275,,0.0,Punggol,,Punggol,Sengkang East loop
+SE4,NE18,8.15909090909091,,0.0,Punggol Coast,,Punggol,Sengkang East loop
+SE4,NE4/DT19,7.568181818181818,,0.0,Chinatown,,CBD,Sengkang East loop
+SE4,NE5,8.704545454545453,,0.0,Clarke Quay,,CBD,Sengkang East loop
+SE4,NE7/DT12,10.818181818181817,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE4,NE8,5.613636363636363,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE4,NE9,15.818181818181818,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE4,NS10,0.2727272727272727,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS11,1.0909090909090908,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS13,0.1590909090909091,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS14,0.5454545454545454,NE12/CC13,2.0,Khatib,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS15,0.8181818181818181,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS16,1.2045454545454546,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS17/CC15,2.090909090909091,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS18,1.2045454545454546,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS19,2.840909090909091,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS2,0.022727272727272728,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS20,6.727272727272727,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS21/DT11,2.25,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang East loop
+SE4,NS23,3.8636363636363638,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,NS24/NE6/CC1,6.363636363636363,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE4,NS25/EW13,3.454545454545454,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang East loop
+SE4,NS27/CC33/TE20,0.13636363636363635,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang East loop
+SE4,NS28,0.022727272727272728,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,NS4/BP1,0.3181818181818182,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS7,0.18181818181818182,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,NS9/TE2,0.11363636363636365,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,PE1,0.045454545454545456,,,Cove,,Punggol,Sengkang East loop
+SE4,PE3,0.20454545454545456,,,Coral Edge,,Punggol,Sengkang East loop
+SE4,PE5,0.6363636363636364,,,Kadaloor,,Punggol,Sengkang East loop
+SE4,PE6,0.7954545454545454,,,Oasis,,Punggol,Sengkang East loop
+SE4,PE7,1.2272727272727273,,,Damai,,Punggol,Sengkang East loop
+SE4,PW1,1.3181818181818183,,,Sam Kee,,Punggol,Sengkang East loop
+SE4,PW3,1.2272727272727273,,,Punggol Point,,Punggol,Sengkang East loop
+SE4,PW4,0.7045454545454545,,,Samudera,,Punggol,Sengkang East loop
+SE4,PW5,0.4772727272727273,,,Nibong,,Punggol,Sengkang East loop
+SE4,PW6,0.47727272727272724,,,Sumang,,Punggol,Sengkang East loop
+SE4,PW7,0.9772727272727273,,,Soo Teck,,Punggol,Sengkang East loop
+SE4,SE1,41.04545454545455,,,Compassvale,,Within Sengkang,Sengkang East loop
+SE4,SE2,23.409090909090907,,,Rumbia,,Within Sengkang,Sengkang East loop
+SE4,SE3,5.5,,,Bakau,,Within Sengkang,Sengkang East loop
+SE4,SE5,26.386363636363637,,,Ranggung,,Within Sengkang,Sengkang East loop
+SE4,SW1,8.113636363636363,,,Cheng Lim,,Within Sengkang,Sengkang East loop
+SE4,SW2,2.159090909090909,,,Farmway,,Within Sengkang,Sengkang East loop
+SE4,SW3,1.0,,,Kupang,,Within Sengkang,Sengkang East loop
+SE4,SW4,0.7272727272727273,,,Thanggam,,Within Sengkang,Sengkang East loop
+SE4,SW5,1.7045454545454546,,,Fernvale,,Within Sengkang,Sengkang East loop
+SE4,SW6,2.1136363636363633,,,Layar,,Within Sengkang,Sengkang East loop
+SE4,SW7,0.5681818181818181,,,Tongkang,,Within Sengkang,Sengkang East loop
+SE4,SW8,0.45454545454545453,,,Renjong,,Within Sengkang,Sengkang East loop
+SE4,TE1,0.2727272727272727,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,TE11,0.045454545454545456,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,TE12,1.2272727272727273,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,TE13,0.2954545454545454,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,TE14/NS22,8.295454545454547,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,TE15,1.9545454545454546,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang East loop
+SE4,TE16,0.5681818181818181,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang East loop
+SE4,TE18,0.3181818181818182,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang East loop
+SE4,TE19,1.840909090909091,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang East loop
+SE4,TE22,0.09090909090909091,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,TE27,0.022727272727272728,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,TE28,0.045454545454545456,NS24/NE6/CC1,2.0,Siglap,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,TE29,0.022727272727272728,NS24/NE6/CC1,2.0,Bayshore,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE4,TE3,0.022727272727272728,NE12/CC13,2.0,Woodlands South,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,TE6,0.11363636363636363,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,TE7,0.7954545454545454,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang East loop
+SE4,TE8,0.5227272727272727,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,BP6/DT1,0.6818181818181818,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC10/DT26,4.75,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC11,8.34090909090909,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC12,0.4090909090909091,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC14,0.13636363636363635,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC16,1.4545454545454546,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC17/TE9,0.7272727272727273,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC19/DT9,0.29545454545454547,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC2,2.3863636363636367,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE5,CC20,0.38636363636363635,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC21,0.13636363636363635,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC23,3.090909090909091,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC24,8.022727272727273,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC25,0.38636363636363635,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC26,1.6136363636363638,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC27,5.795454545454545,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE5,CC28,1.0909090909090908,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE5,CC3,2.840909090909091,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE5,CC31,0.1590909090909091,NE1/CC29,1.0,Cantonment,HarbourFront,Change at HarbourFront,Sengkang East loop
+SE5,CC32,0.40909090909090906,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE5,CC34/DT16,2.477272727272727,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang East loop
+SE5,CC4/DT15,4.136363636363637,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang East loop
+SE5,CC5,1.3863636363636362,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC6,0.7727272727272727,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC7,0.5909090909090908,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CC8,1.0454545454545454,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CG1/DT35,1.1363636363636362,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,CG2,0.38636363636363635,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT10,0.06818181818181818,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang East loop
+SE5,DT13,1.2954545454545454,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang East loop
+SE5,DT17,7.886363636363637,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang East loop
+SE5,DT18,5.136363636363637,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang East loop
+SE5,DT2,0.38636363636363635,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT20,0.6136363636363635,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang East loop
+SE5,DT21,0.5681818181818181,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang East loop
+SE5,DT22,0.25,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT23,0.09090909090909091,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT24,0.11363636363636363,NE12/CC13,2.0,Geylang Bahru,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT27,2.0454545454545454,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT28,1.4545454545454546,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT29,0.5909090909090909,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT3,0.20454545454545453,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT30,0.18181818181818182,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT31,0.022727272727272728,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT33,0.045454545454545456,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT4,0.20454545454545453,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT5,0.4772727272727273,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT6,1.1136363636363635,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT7,0.5454545454545454,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,DT8,0.8636363636363636,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW10,0.09090909090909091,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW11,0.20454545454545456,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW12/DT14,6.590909090909091,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang East loop
+SE5,EW14/NS26,12.227272727272727,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang East loop
+SE5,EW15,8.045454545454547,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang East loop
+SE5,EW16/NE3/TE17,9.25,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE5,EW17,1.9545454545454546,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang East loop
+SE5,EW18,1.8636363636363638,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang East loop
+SE5,EW19,0.09090909090909091,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang East loop
+SE5,EW2/DT32,0.022727272727272728,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW20,0.9090909090909092,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW21/CC22,3.3636363636363633,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW22,1.2272727272727273,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW23,1.7272727272727273,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW24/NS1,2.9772727272727275,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW25,0.045454545454545456,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW26,0.6590909090909091,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW27,1.3636363636363638,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW28,0.5454545454545454,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW29,0.7272727272727273,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW33,0.045454545454545456,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW4,0.6590909090909091,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW5,1.1818181818181819,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW6,0.5227272727272727,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW7,0.7727272727272727,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW8/CC9,6.5,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,EW9,0.3181818181818182,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NE1/CC29,12.318181818181818,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE5,NE10,14.886363636363637,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE5,NE11,5.954545454545455,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE5,NE12/CC13,4.409090909090909,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE5,NE13,4.636363636363637,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE5,NE14,1.7045454545454546,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE5,NE15,0.9318181818181818,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang East loop
+SE5,NE16/STC,43.75,,0.0,Sengkang,,Within Sengkang,Sengkang East loop
+SE5,NE17/PTC,9.272727272727273,,0.0,Punggol,,Punggol,Sengkang East loop
+SE5,NE18,8.363636363636363,,0.0,Punggol Coast,,Punggol,Sengkang East loop
+SE5,NE4/DT19,6.772727272727273,,0.0,Chinatown,,CBD,Sengkang East loop
+SE5,NE5,6.84090909090909,,0.0,Clarke Quay,,CBD,Sengkang East loop
+SE5,NE7/DT12,7.454545454545455,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE5,NE8,6.204545454545455,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE5,NE9,11.34090909090909,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang East loop
+SE5,NS10,0.5909090909090909,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS11,0.5,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS13,0.9545454545454545,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS14,0.1590909090909091,NE12/CC13,2.0,Khatib,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS15,1.3863636363636362,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS16,0.2727272727272727,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS17/CC15,1.8181818181818183,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS18,1.1363636363636365,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS19,2.2045454545454546,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS20,7.7272727272727275,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS21/DT11,1.5909090909090908,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang East loop
+SE5,NS23,3.2045454545454546,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE5,NS24/NE6/CC1,4.363636363636363,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang East loop
+SE5,NS25/EW13,2.659090909090909,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang East loop
+SE5,NS27/CC33/TE20,0.40909090909090906,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang East loop
+SE5,NS28,0.25,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE5,NS3,0.022727272727272728,NE12/CC13,2.0,Bukit Gombak,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS4/BP1,0.045454545454545456,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS5,0.18181818181818182,NE12/CC13,2.0,Yew Tee,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS7,0.38636363636363635,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS8,0.09090909090909091,NE12/CC13,2.0,Marsiling,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,NS9/TE2,0.3181818181818182,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,PE1,0.11363636363636363,,,Cove,,Punggol,Sengkang East loop
+SE5,PE2,0.9545454545454546,,,Meridian,,Punggol,Sengkang East loop
+SE5,PE3,0.8636363636363635,,,Coral Edge,,Punggol,Sengkang East loop
+SE5,PE4,0.022727272727272728,,,Riviera,,Punggol,Sengkang East loop
+SE5,PE5,0.5,,,Kadaloor,,Punggol,Sengkang East loop
+SE5,PE6,1.7727272727272727,,,Oasis,,Punggol,Sengkang East loop
+SE5,PE7,1.227272727272727,,,Damai,,Punggol,Sengkang East loop
+SE5,PW1,1.2045454545454546,,,Sam Kee,,Punggol,Sengkang East loop
+SE5,PW3,0.022727272727272728,,,Punggol Point,,Punggol,Sengkang East loop
+SE5,PW4,0.8409090909090908,,,Samudera,,Punggol,Sengkang East loop
+SE5,PW5,0.2272727272727273,,,Nibong,,Punggol,Sengkang East loop
+SE5,PW6,0.38636363636363635,,,Sumang,,Punggol,Sengkang East loop
+SE5,PW7,1.1363636363636362,,,Soo Teck,,Punggol,Sengkang East loop
+SE5,SE1,8.568181818181818,,,Compassvale,,Within Sengkang,Sengkang East loop
+SE5,SE2,8.954545454545455,,,Rumbia,,Within Sengkang,Sengkang East loop
+SE5,SE3,9.15909090909091,,,Bakau,,Within Sengkang,Sengkang East loop
+SE5,SE4,10.65909090909091,,,Kangkar,,Within Sengkang,Sengkang East loop
+SE5,SW1,10.090909090909092,,,Cheng Lim,,Within Sengkang,Sengkang East loop
+SE5,SW2,4.4772727272727275,,,Farmway,,Within Sengkang,Sengkang East loop
+SE5,SW3,1.6363636363636362,,,Kupang,,Within Sengkang,Sengkang East loop
+SE5,SW4,2.7045454545454546,,,Thanggam,,Within Sengkang,Sengkang East loop
+SE5,SW5,3.3636363636363633,,,Fernvale,,Within Sengkang,Sengkang East loop
+SE5,SW6,1.6136363636363638,,,Layar,,Within Sengkang,Sengkang East loop
+SE5,SW7,0.4545454545454546,,,Tongkang,,Within Sengkang,Sengkang East loop
+SE5,SW8,0.6136363636363636,,,Renjong,,Within Sengkang,Sengkang East loop
+SE5,TE1,0.1590909090909091,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,TE11,0.045454545454545456,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,TE12,1.0454545454545454,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,TE13,0.18181818181818182,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,TE14/NS22,6.818181818181818,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE5,TE15,1.2954545454545454,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang East loop
+SE5,TE16,0.11363636363636365,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang East loop
+SE5,TE18,0.22727272727272727,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang East loop
+SE5,TE19,2.25,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang East loop
+SE5,TE26,0.045454545454545456,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE5,TE27,0.2954545454545454,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang East loop
+SE5,TE5,0.25,NE12/CC13,2.0,Lentor,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,TE7,0.3181818181818182,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang East loop
+SE5,TE8,0.2727272727272727,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang East loop
+SW1,BP6/DT1,0.6590909090909091,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC10/DT26,1.2954545454545454,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC11,3.6363636363636362,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC12,1.1363636363636365,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC14,1.4090909090909092,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC16,0.7272727272727273,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC17/TE9,1.6363636363636362,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC19/DT9,0.3181818181818182,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC2,0.9545454545454546,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW1,CC20,0.022727272727272728,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC21,0.75,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC23,4.272727272727273,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC24,2.25,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC25,0.4318181818181818,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC26,1.5454545454545456,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC27,3.340909090909091,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW1,CC28,0.5909090909090909,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW1,CC3,1.7045454545454546,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW1,CC32,0.045454545454545456,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW1,CC34/DT16,1.0681818181818181,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang West loop
+SW1,CC4/DT15,2.2954545454545454,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang West loop
+SW1,CC5,0.1590909090909091,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC6,0.2954545454545454,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC7,1.3181818181818181,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CC8,0.13636363636363635,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,CG1/DT35,0.3181818181818182,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT10,0.045454545454545456,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang West loop
+SW1,DT13,0.2954545454545454,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang West loop
+SW1,DT17,5.636363636363637,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang West loop
+SW1,DT18,5.068181818181818,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang West loop
+SW1,DT2,0.7727272727272727,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT20,0.18181818181818182,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang West loop
+SW1,DT23,0.022727272727272728,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT27,1.0909090909090908,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT28,0.34090909090909094,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT30,0.022727272727272728,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT33,0.18181818181818182,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT5,0.1590909090909091,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT6,0.7954545454545454,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT7,0.8863636363636365,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,DT8,1.4545454545454544,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW1,0.045454545454545456,NE12/CC13,2.0,Pasir Ris,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW11,0.8181818181818181,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW12/DT14,3.340909090909091,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang West loop
+SW1,EW14/NS26,10.227272727272727,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang West loop
+SW1,EW15,6.318181818181818,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang West loop
+SW1,EW16/NE3/TE17,5.977272727272727,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW1,EW17,0.6363636363636364,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang West loop
+SW1,EW18,1.4318181818181819,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang West loop
+SW1,EW19,0.09090909090909091,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang West loop
+SW1,EW2/DT32,0.09090909090909091,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW20,0.2727272727272727,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW21/CC22,3.9772727272727275,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW22,0.9090909090909092,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW23,0.6136363636363635,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW24/NS1,1.7045454545454546,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW26,0.09090909090909091,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW27,0.3636363636363636,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW28,0.45454545454545453,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW33,0.1590909090909091,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW4,0.045454545454545456,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW5,0.36363636363636365,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW6,0.36363636363636365,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW7,0.1590909090909091,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW8/CC9,4.454545454545455,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,EW9,0.3409090909090909,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NE1/CC29,4.931818181818182,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW1,NE10,4.840909090909091,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW1,NE11,2.909090909090909,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW1,NE12/CC13,5.704545454545455,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW1,NE13,4.204545454545455,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW1,NE14,5.386363636363637,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW1,NE15,1.8636363636363638,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW1,NE16/STC,9.181818181818182,,0.0,Sengkang,,Within Sengkang,Sengkang West loop
+SW1,NE17/PTC,2.340909090909091,,0.0,Punggol,,Punggol,Sengkang West loop
+SW1,NE18,2.5,,0.0,Punggol Coast,,Punggol,Sengkang West loop
+SW1,NE4/DT19,1.6136363636363638,,0.0,Chinatown,,CBD,Sengkang West loop
+SW1,NE5,4.954545454545455,,0.0,Clarke Quay,,CBD,Sengkang West loop
+SW1,NE7/DT12,4.318181818181818,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW1,NE8,3.090909090909091,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW1,NE9,4.590909090909091,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW1,NS10,0.022727272727272728,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS11,0.25,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS13,0.045454545454545456,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS14,0.045454545454545456,NE12/CC13,2.0,Khatib,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS15,1.1136363636363638,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS16,0.7727272727272727,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS17/CC15,0.9090909090909091,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS18,0.8863636363636364,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS19,2.090909090909091,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS20,2.659090909090909,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS21/DT11,0.7727272727272727,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang West loop
+SW1,NS23,1.7272727272727273,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW1,NS24/NE6/CC1,2.75,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW1,NS25/EW13,1.4090909090909092,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang West loop
+SW1,NS27/CC33/TE20,0.2954545454545454,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang West loop
+SW1,NS28,0.022727272727272728,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW1,NS3,0.022727272727272728,NE12/CC13,2.0,Bukit Gombak,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS4/BP1,0.022727272727272728,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS7,0.022727272727272728,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS8,0.022727272727272728,NE12/CC13,2.0,Marsiling,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,NS9/TE2,0.11363636363636363,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,PE1,0.4318181818181818,,,Cove,,Punggol,Sengkang West loop
+SW1,PE2,0.022727272727272728,,,Meridian,,Punggol,Sengkang West loop
+SW1,PE3,0.18181818181818182,,,Coral Edge,,Punggol,Sengkang West loop
+SW1,PE4,0.022727272727272728,,,Riviera,,Punggol,Sengkang West loop
+SW1,PE5,0.3181818181818182,,,Kadaloor,,Punggol,Sengkang West loop
+SW1,PE6,1.0909090909090908,,,Oasis,,Punggol,Sengkang West loop
+SW1,PE7,0.13636363636363635,,,Damai,,Punggol,Sengkang West loop
+SW1,PW1,0.06818181818181818,,,Sam Kee,,Punggol,Sengkang West loop
+SW1,PW4,0.022727272727272728,,,Samudera,,Punggol,Sengkang West loop
+SW1,PW5,0.022727272727272728,,,Nibong,,Punggol,Sengkang West loop
+SW1,PW6,0.022727272727272728,,,Sumang,,Punggol,Sengkang West loop
+SW1,PW7,0.022727272727272728,,,Soo Teck,,Punggol,Sengkang West loop
+SW1,SE1,2.2045454545454546,,,Compassvale,,Within Sengkang,Sengkang West loop
+SW1,SE2,1.6136363636363638,,,Rumbia,,Within Sengkang,Sengkang West loop
+SW1,SE3,1.3636363636363635,,,Bakau,,Within Sengkang,Sengkang West loop
+SW1,SE4,2.1136363636363638,,,Kangkar,,Within Sengkang,Sengkang West loop
+SW1,SE5,4.636363636363637,,,Ranggung,,Within Sengkang,Sengkang West loop
+SW1,SW2,4.522727272727273,,,Farmway,,Within Sengkang,Sengkang West loop
+SW1,SW3,7.363636363636363,,,Kupang,,Within Sengkang,Sengkang West loop
+SW1,SW4,7.840909090909091,,,Thanggam,,Within Sengkang,Sengkang West loop
+SW1,SW5,10.136363636363637,,,Fernvale,,Within Sengkang,Sengkang West loop
+SW1,SW6,5.818181818181818,,,Layar,,Within Sengkang,Sengkang West loop
+SW1,SW7,3.022727272727273,,,Tongkang,,Within Sengkang,Sengkang West loop
+SW1,SW8,2.659090909090909,,,Renjong,,Within Sengkang,Sengkang West loop
+SW1,TE11,0.022727272727272728,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,TE12,0.13636363636363635,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,TE13,0.13636363636363635,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,TE14/NS22,2.7954545454545454,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW1,TE15,0.4772727272727273,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang West loop
+SW1,TE16,0.8636363636363635,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang West loop
+SW1,TE18,0.20454545454545453,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang West loop
+SW1,TE19,0.22727272727272727,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang West loop
+SW1,TE25,0.022727272727272728,NS24/NE6/CC1,2.0,Tanjong Katong,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW1,TE26,0.022727272727272728,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW1,TE3,0.06818181818181818,NE12/CC13,2.0,Woodlands South,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,TE4,0.022727272727272728,NE12/CC13,2.0,Springleaf,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,TE5,0.022727272727272728,NE12/CC13,2.0,Lentor,Serangoon,Change at Serangoon,Sengkang West loop
+SW1,TE6,0.11363636363636365,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,BP6/DT1,0.8863636363636364,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC10/DT26,5.886363636363637,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC11,9.40909090909091,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC12,1.3181818181818181,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC14,2.75,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC16,2.4772727272727275,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC17/TE9,2.3863636363636362,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC19/DT9,0.47727272727272724,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC2,3.022727272727273,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,CC20,0.2954545454545454,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC21,1.1363636363636362,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC23,6.318181818181818,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC24,8.65909090909091,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC25,1.772727272727273,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC26,2.7954545454545454,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC27,6.772727272727273,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW2,CC28,1.8409090909090908,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW2,CC3,4.318181818181818,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,CC31,0.4545454545454546,NE1/CC29,1.0,Cantonment,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW2,CC32,1.0681818181818181,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,CC34/DT16,1.7045454545454546,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang West loop
+SW2,CC4/DT15,5.886363636363637,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang West loop
+SW2,CC5,0.7727272727272727,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC6,0.4545454545454546,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC7,1.4090909090909092,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CC8,1.25,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,CG1/DT35,0.8863636363636364,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT10,0.18181818181818182,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang West loop
+SW2,DT13,1.2727272727272727,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang West loop
+SW2,DT17,10.931818181818183,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang West loop
+SW2,DT18,9.522727272727273,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang West loop
+SW2,DT2,0.8409090909090908,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT20,0.4318181818181818,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang West loop
+SW2,DT21,0.20454545454545453,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang West loop
+SW2,DT22,0.045454545454545456,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT23,0.022727272727272728,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT27,1.4090909090909092,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT28,1.5454545454545454,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT29,0.5681818181818181,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT3,0.7727272727272727,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT30,0.045454545454545456,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT31,0.09090909090909091,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT34,1.1136363636363635,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT4,0.9318181818181818,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT5,0.8863636363636365,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT6,3.1818181818181817,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT7,0.4318181818181818,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,DT8,0.7954545454545455,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW10,0.022727272727272728,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW11,0.36363636363636365,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW12/DT14,6.931818181818182,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang West loop
+SW2,EW14/NS26,17.863636363636363,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang West loop
+SW2,EW15,9.568181818181817,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang West loop
+SW2,EW16/NE3/TE17,13.5,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW2,EW17,2.7954545454545454,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang West loop
+SW2,EW18,3.090909090909091,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang West loop
+SW2,EW19,1.409090909090909,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang West loop
+SW2,EW2/DT32,0.4318181818181818,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW20,1.3181818181818181,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW21/CC22,7.886363636363637,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW22,2.659090909090909,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW23,1.5227272727272727,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW24/NS1,6.068181818181818,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW26,0.2272727272727273,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW27,2.5454545454545454,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW28,0.22727272727272727,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW29,0.8181818181818181,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW3,0.5227272727272727,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW31,0.045454545454545456,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW32,0.25,NE12/CC13,2.0,Tuas West Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW33,0.045454545454545456,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW4,0.11363636363636363,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW5,2.3636363636363633,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW6,0.7727272727272727,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW7,0.9318181818181819,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW8/CC9,8.022727272727273,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,EW9,0.8409090909090909,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NE1/CC29,14.295454545454547,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW2,NE10,9.318181818181817,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW2,NE11,6.659090909090908,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW2,NE12/CC13,10.886363636363637,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW2,NE13,10.545454545454545,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW2,NE14,11.886363636363637,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW2,NE15,2.1818181818181817,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW2,NE16/STC,24.90909090909091,,0.0,Sengkang,,Within Sengkang,Sengkang West loop
+SW2,NE17/PTC,6.9772727272727275,,0.0,Punggol,,Punggol,Sengkang West loop
+SW2,NE18,6.136363636363637,,0.0,Punggol Coast,,Punggol,Sengkang West loop
+SW2,NE4/DT19,7.068181818181818,,0.0,Chinatown,,CBD,Sengkang West loop
+SW2,NE5,7.840909090909091,,0.0,Clarke Quay,,CBD,Sengkang West loop
+SW2,NE7/DT12,10.5,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW2,NE8,7.795454545454545,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW2,NE9,16.613636363636363,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW2,NS10,0.06818181818181818,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS11,0.20454545454545456,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS13,0.022727272727272728,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS15,0.8636363636363636,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS16,0.4772727272727273,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS17/CC15,1.9545454545454546,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS18,1.5227272727272727,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS19,1.6136363636363638,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS2,0.045454545454545456,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS20,9.681818181818182,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS21/DT11,0.9772727272727273,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang West loop
+SW2,NS23,4.363636363636363,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,NS24/NE6/CC1,6.25,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW2,NS25/EW13,3.659090909090909,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang West loop
+SW2,NS28,0.045454545454545456,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,NS4/BP1,0.06818181818181818,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS7,0.09090909090909091,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS8,0.06818181818181818,NE12/CC13,2.0,Marsiling,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,NS9/TE2,0.11363636363636363,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,PE1,0.09090909090909091,,,Cove,,Punggol,Sengkang West loop
+SW2,PE2,1.340909090909091,,,Meridian,,Punggol,Sengkang West loop
+SW2,PE3,1.25,,,Coral Edge,,Punggol,Sengkang West loop
+SW2,PE4,0.20454545454545456,,,Riviera,,Punggol,Sengkang West loop
+SW2,PE5,0.4545454545454546,,,Kadaloor,,Punggol,Sengkang West loop
+SW2,PE6,1.9090909090909092,,,Oasis,,Punggol,Sengkang West loop
+SW2,PE7,0.36363636363636365,,,Damai,,Punggol,Sengkang West loop
+SW2,PW1,0.5,,,Sam Kee,,Punggol,Sengkang West loop
+SW2,PW4,0.7954545454545454,,,Samudera,,Punggol,Sengkang West loop
+SW2,PW5,0.09090909090909091,,,Nibong,,Punggol,Sengkang West loop
+SW2,PW6,0.3409090909090909,,,Sumang,,Punggol,Sengkang West loop
+SW2,PW7,0.5227272727272727,,,Soo Teck,,Punggol,Sengkang West loop
+SW2,SE1,9.727272727272727,,,Compassvale,,Within Sengkang,Sengkang West loop
+SW2,SE2,2.2727272727272725,,,Rumbia,,Within Sengkang,Sengkang West loop
+SW2,SE3,0.7272727272727273,,,Bakau,,Within Sengkang,Sengkang West loop
+SW2,SE4,2.8636363636363633,,,Kangkar,,Within Sengkang,Sengkang West loop
+SW2,SE5,7.090909090909091,,,Ranggung,,Within Sengkang,Sengkang West loop
+SW2,SW1,4.068181818181818,,,Cheng Lim,,Within Sengkang,Sengkang West loop
+SW2,SW3,20.045454545454543,,,Kupang,,Within Sengkang,Sengkang West loop
+SW2,SW4,6.931818181818182,,,Thanggam,,Within Sengkang,Sengkang West loop
+SW2,SW5,16.65909090909091,,,Fernvale,,Within Sengkang,Sengkang West loop
+SW2,SW6,13.09090909090909,,,Layar,,Within Sengkang,Sengkang West loop
+SW2,SW7,1.5681818181818183,,,Tongkang,,Within Sengkang,Sengkang West loop
+SW2,SW8,3.545454545454545,,,Renjong,,Within Sengkang,Sengkang West loop
+SW2,TE1,0.09090909090909091,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,TE11,0.75,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,TE12,1.25,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,TE13,0.5681818181818181,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,TE14/NS22,7.863636363636363,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,TE15,1.1136363636363638,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang West loop
+SW2,TE16,0.8181818181818181,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang West loop
+SW2,TE18,0.8409090909090908,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang West loop
+SW2,TE19,2.3863636363636362,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang West loop
+SW2,TE22,0.13636363636363635,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,TE24,0.022727272727272728,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,TE26,0.8409090909090908,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,TE27,0.045454545454545456,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW2,TE4,0.06818181818181818,NE12/CC13,2.0,Springleaf,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,TE6,0.7045454545454546,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,TE7,0.9318181818181818,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang West loop
+SW2,TE8,0.022727272727272728,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,BP6/DT1,0.1590909090909091,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC10/DT26,2.3636363636363638,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC11,10.5,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC12,0.06818181818181818,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC14,2.090909090909091,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC16,0.5,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC17/TE9,0.6818181818181818,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC19/DT9,0.13636363636363635,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC2,1.2954545454545456,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,CC21,0.045454545454545456,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC23,4.090909090909092,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC24,3.2954545454545454,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC25,0.1590909090909091,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC26,0.4772727272727273,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC27,3.340909090909091,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW3,CC28,1.25,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW3,CC3,1.3636363636363638,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,CC32,0.2727272727272727,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,CC34/DT16,1.7045454545454546,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang West loop
+SW3,CC4/DT15,2.7954545454545454,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang West loop
+SW3,CC5,0.18181818181818182,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC6,0.09090909090909091,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC7,0.5681818181818182,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CC8,0.18181818181818182,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,CG1/DT35,0.9772727272727273,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT10,0.09090909090909091,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang West loop
+SW3,DT13,0.36363636363636365,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang West loop
+SW3,DT17,5.2727272727272725,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang West loop
+SW3,DT18,7.09090909090909,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang West loop
+SW3,DT2,0.8636363636363636,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT20,0.9318181818181819,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang West loop
+SW3,DT21,0.2272727272727273,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang West loop
+SW3,DT22,0.022727272727272728,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT23,1.0,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT25,0.022727272727272728,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT27,0.7045454545454546,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT28,2.8636363636363633,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT29,0.4090909090909091,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT3,0.045454545454545456,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT30,0.022727272727272728,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT31,0.022727272727272728,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT33,0.2727272727272727,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT34,0.09090909090909091,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT4,0.45454545454545453,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT5,0.8409090909090908,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT6,0.3636363636363636,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT7,0.1590909090909091,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,DT8,0.4090909090909091,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW10,0.022727272727272728,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW11,1.3409090909090908,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW12/DT14,4.340909090909091,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang West loop
+SW3,EW14/NS26,10.068181818181818,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang West loop
+SW3,EW15,5.25,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang West loop
+SW3,EW16/NE3/TE17,6.204545454545455,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW3,EW17,0.2954545454545454,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang West loop
+SW3,EW18,1.7045454545454546,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang West loop
+SW3,EW19,0.1590909090909091,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang West loop
+SW3,EW2/DT32,1.0,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW20,0.045454545454545456,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW21/CC22,6.318181818181818,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW22,0.9772727272727273,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW23,0.75,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW24/NS1,1.2954545454545454,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW25,0.06818181818181818,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW26,0.022727272727272728,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW27,0.7954545454545454,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW28,0.45454545454545453,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW29,0.06818181818181818,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW3,0.5454545454545454,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW31,0.06818181818181818,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW33,0.11363636363636363,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW4,0.09090909090909091,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW5,2.409090909090909,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW6,1.8636363636363638,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW7,0.7272727272727273,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW8/CC9,7.840909090909091,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,EW9,0.5454545454545454,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,NE1/CC29,7.068181818181818,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW3,NE10,9.454545454545455,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW3,NE11,4.545454545454545,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW3,NE12/CC13,7.545454545454546,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW3,NE13,8.181818181818182,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW3,NE14,8.454545454545455,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW3,NE15,0.5681818181818181,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW3,NE16/STC,16.613636363636363,,0.0,Sengkang,,Within Sengkang,Sengkang West loop
+SW3,NE17/PTC,7.75,,0.0,Punggol,,Punggol,Sengkang West loop
+SW3,NE18,3.4772727272727275,,0.0,Punggol Coast,,Punggol,Sengkang West loop
+SW3,NE4/DT19,7.045454545454545,,0.0,Chinatown,,CBD,Sengkang West loop
+SW3,NE5,4.227272727272727,,0.0,Clarke Quay,,CBD,Sengkang West loop
+SW3,NE7/DT12,6.090909090909091,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW3,NE8,3.3181818181818183,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW3,NE9,9.522727272727273,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW3,NS15,0.20454545454545453,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,NS16,0.2954545454545454,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,NS17/CC15,1.6818181818181819,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,NS18,0.29545454545454547,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,NS19,0.13636363636363635,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,NS20,3.0,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,NS21/DT11,0.7272727272727273,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang West loop
+SW3,NS23,1.1136363636363638,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,NS24/NE6/CC1,3.3863636363636362,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW3,NS25/EW13,2.159090909090909,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang West loop
+SW3,NS27/CC33/TE20,0.13636363636363635,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang West loop
+SW3,NS28,0.40909090909090906,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,NS8,0.022727272727272728,NE12/CC13,2.0,Marsiling,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,NS9/TE2,0.022727272727272728,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,PE1,0.022727272727272728,,,Cove,,Punggol,Sengkang West loop
+SW3,PE2,0.36363636363636365,,,Meridian,,Punggol,Sengkang West loop
+SW3,PE3,0.13636363636363635,,,Coral Edge,,Punggol,Sengkang West loop
+SW3,PE4,0.06818181818181818,,,Riviera,,Punggol,Sengkang West loop
+SW3,PE5,0.22727272727272727,,,Kadaloor,,Punggol,Sengkang West loop
+SW3,PE6,0.6818181818181819,,,Oasis,,Punggol,Sengkang West loop
+SW3,PE7,0.4772727272727273,,,Damai,,Punggol,Sengkang West loop
+SW3,PW1,0.045454545454545456,,,Sam Kee,,Punggol,Sengkang West loop
+SW3,PW3,0.06818181818181818,,,Punggol Point,,Punggol,Sengkang West loop
+SW3,PW4,0.045454545454545456,,,Samudera,,Punggol,Sengkang West loop
+SW3,PW6,0.1590909090909091,,,Sumang,,Punggol,Sengkang West loop
+SW3,PW7,1.1363636363636362,,,Soo Teck,,Punggol,Sengkang West loop
+SW3,SE1,4.75,,,Compassvale,,Within Sengkang,Sengkang West loop
+SW3,SE2,1.8181818181818181,,,Rumbia,,Within Sengkang,Sengkang West loop
+SW3,SE3,0.045454545454545456,,,Bakau,,Within Sengkang,Sengkang West loop
+SW3,SE4,0.6818181818181818,,,Kangkar,,Within Sengkang,Sengkang West loop
+SW3,SE5,4.159090909090909,,,Ranggung,,Within Sengkang,Sengkang West loop
+SW3,SW1,14.045454545454547,,,Cheng Lim,,Within Sengkang,Sengkang West loop
+SW3,SW2,17.454545454545453,,,Farmway,,Within Sengkang,Sengkang West loop
+SW3,SW4,2.659090909090909,,,Thanggam,,Within Sengkang,Sengkang West loop
+SW3,SW5,10.318181818181818,,,Fernvale,,Within Sengkang,Sengkang West loop
+SW3,SW6,5.795454545454545,,,Layar,,Within Sengkang,Sengkang West loop
+SW3,SW7,1.5227272727272727,,,Tongkang,,Within Sengkang,Sengkang West loop
+SW3,SW8,2.409090909090909,,,Renjong,,Within Sengkang,Sengkang West loop
+SW3,TE11,0.3181818181818182,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,TE12,0.06818181818181818,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,TE13,0.022727272727272728,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,TE14/NS22,6.568181818181818,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,TE15,0.47727272727272724,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang West loop
+SW3,TE16,0.11363636363636363,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang West loop
+SW3,TE18,0.022727272727272728,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang West loop
+SW3,TE19,1.6136363636363638,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang West loop
+SW3,TE23,0.25,NS24/NE6/CC1,2.0,Tanjong Rhu,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,TE24,0.022727272727272728,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,TE25,0.022727272727272728,NS24/NE6/CC1,2.0,Tanjong Katong,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,TE26,0.18181818181818182,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,TE27,0.11363636363636365,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,TE28,0.09090909090909091,NS24/NE6/CC1,2.0,Siglap,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW3,TE4,0.022727272727272728,NE12/CC13,2.0,Springleaf,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,TE7,0.4318181818181818,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang West loop
+SW3,TE8,0.4772727272727273,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,BP6/DT1,0.7727272727272727,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC10/DT26,5.113636363636363,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC11,10.613636363636363,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC12,0.5681818181818182,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC14,2.25,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC16,1.5454545454545454,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC17/TE9,2.3863636363636367,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC19/DT9,0.5681818181818181,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC2,2.75,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,CC20,0.5227272727272727,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC21,1.4318181818181819,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC23,4.636363636363637,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC24,8.340909090909092,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC25,0.8181818181818182,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC26,1.5454545454545454,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC27,8.704545454545455,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW4,CC28,0.7045454545454546,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW4,CC3,3.9318181818181817,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,CC32,0.022727272727272728,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,CC34/DT16,4.227272727272727,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang West loop
+SW4,CC4/DT15,4.840909090909092,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang West loop
+SW4,CC5,0.6363636363636364,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC6,0.20454545454545453,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC7,0.7045454545454546,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CC8,2.3636363636363638,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CG1/DT35,1.0,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,CG2,0.13636363636363635,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT10,0.5909090909090909,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang West loop
+SW4,DT13,2.3863636363636362,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang West loop
+SW4,DT17,16.68181818181818,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang West loop
+SW4,DT18,11.136363636363637,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang West loop
+SW4,DT2,0.75,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT20,2.590909090909091,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang West loop
+SW4,DT21,0.1590909090909091,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang West loop
+SW4,DT23,0.38636363636363635,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT25,0.3409090909090909,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT27,2.2045454545454546,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT28,2.340909090909091,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT29,0.6136363636363636,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT3,0.25,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT30,0.5227272727272727,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT31,0.2727272727272727,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT33,0.40909090909090906,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT34,0.25,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT4,0.022727272727272728,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT5,0.8181818181818181,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT6,1.75,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT7,0.7727272727272727,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,DT8,0.7045454545454545,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW1,0.045454545454545456,NE12/CC13,2.0,Pasir Ris,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW10,0.11363636363636365,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW11,0.5909090909090908,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW12/DT14,8.65909090909091,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang West loop
+SW4,EW14/NS26,27.863636363636363,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang West loop
+SW4,EW15,11.227272727272727,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang West loop
+SW4,EW16/NE3/TE17,14.90909090909091,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW4,EW17,1.5681818181818183,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang West loop
+SW4,EW18,2.2045454545454546,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang West loop
+SW4,EW19,1.1590909090909092,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang West loop
+SW4,EW2/DT32,0.75,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW20,1.6136363636363638,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW21/CC22,8.431818181818182,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW22,2.5227272727272725,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW23,0.36363636363636365,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW24/NS1,1.0909090909090908,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW26,0.2272727272727273,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW27,0.6363636363636365,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW28,0.34090909090909094,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW29,0.4318181818181818,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW3,0.06818181818181818,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW30,0.022727272727272728,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW31,0.2727272727272727,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW4,0.5,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW5,1.8409090909090908,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW6,0.7045454545454546,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW7,0.40909090909090906,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW8/CC9,10.068181818181818,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,EW9,0.6590909090909092,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NE1/CC29,9.795454545454547,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW4,NE10,11.59090909090909,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW4,NE11,5.818181818181818,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW4,NE12/CC13,9.75,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW4,NE13,13.045454545454547,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW4,NE14,11.59090909090909,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW4,NE15,2.159090909090909,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW4,NE16/STC,24.25,,0.0,Sengkang,,Within Sengkang,Sengkang West loop
+SW4,NE17/PTC,7.795454545454546,,0.0,Punggol,,Punggol,Sengkang West loop
+SW4,NE18,7.159090909090909,,0.0,Punggol Coast,,Punggol,Sengkang West loop
+SW4,NE4/DT19,10.15909090909091,,0.0,Chinatown,,CBD,Sengkang West loop
+SW4,NE5,9.90909090909091,,0.0,Clarke Quay,,CBD,Sengkang West loop
+SW4,NE7/DT12,9.318181818181818,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW4,NE8,4.977272727272727,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW4,NE9,15.522727272727273,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW4,NS10,0.06818181818181818,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS13,0.045454545454545456,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS15,0.022727272727272728,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS16,0.5454545454545454,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS17/CC15,2.409090909090909,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS18,0.09090909090909091,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS19,2.0227272727272725,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS2,0.3181818181818182,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS20,5.204545454545455,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS21/DT11,1.6590909090909092,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang West loop
+SW4,NS23,4.25,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,NS24/NE6/CC1,6.204545454545454,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW4,NS25/EW13,5.2272727272727275,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang West loop
+SW4,NS27/CC33/TE20,0.1590909090909091,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang West loop
+SW4,NS28,0.18181818181818182,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,NS7,0.022727272727272728,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,NS9/TE2,0.06818181818181818,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,PE1,0.5227272727272727,,,Cove,,Punggol,Sengkang West loop
+SW4,PE2,0.9772727272727273,,,Meridian,,Punggol,Sengkang West loop
+SW4,PE3,0.7954545454545454,,,Coral Edge,,Punggol,Sengkang West loop
+SW4,PE4,0.022727272727272728,,,Riviera,,Punggol,Sengkang West loop
+SW4,PE5,0.6818181818181819,,,Kadaloor,,Punggol,Sengkang West loop
+SW4,PE6,0.75,,,Oasis,,Punggol,Sengkang West loop
+SW4,PE7,0.2954545454545454,,,Damai,,Punggol,Sengkang West loop
+SW4,PW1,1.1363636363636362,,,Sam Kee,,Punggol,Sengkang West loop
+SW4,PW3,0.09090909090909091,,,Punggol Point,,Punggol,Sengkang West loop
+SW4,PW4,0.06818181818181818,,,Samudera,,Punggol,Sengkang West loop
+SW4,PW5,0.045454545454545456,,,Nibong,,Punggol,Sengkang West loop
+SW4,PW6,0.045454545454545456,,,Sumang,,Punggol,Sengkang West loop
+SW4,PW7,0.6818181818181819,,,Soo Teck,,Punggol,Sengkang West loop
+SW4,SE1,6.204545454545454,,,Compassvale,,Within Sengkang,Sengkang West loop
+SW4,SE2,0.29545454545454547,,,Rumbia,,Within Sengkang,Sengkang West loop
+SW4,SE3,0.6818181818181819,,,Bakau,,Within Sengkang,Sengkang West loop
+SW4,SE4,1.6818181818181819,,,Kangkar,,Within Sengkang,Sengkang West loop
+SW4,SE5,5.659090909090909,,,Ranggung,,Within Sengkang,Sengkang West loop
+SW4,SW1,17.295454545454547,,,Cheng Lim,,Within Sengkang,Sengkang West loop
+SW4,SW2,16.954545454545453,,,Farmway,,Within Sengkang,Sengkang West loop
+SW4,SW3,5.886363636363637,,,Kupang,,Within Sengkang,Sengkang West loop
+SW4,SW5,29.772727272727273,,,Fernvale,,Within Sengkang,Sengkang West loop
+SW4,SW6,12.454545454545453,,,Layar,,Within Sengkang,Sengkang West loop
+SW4,SW7,5.772727272727273,,,Tongkang,,Within Sengkang,Sengkang West loop
+SW4,SW8,7.136363636363637,,,Renjong,,Within Sengkang,Sengkang West loop
+SW4,TE12,0.5,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,TE13,0.22727272727272727,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,TE14/NS22,8.15909090909091,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,TE15,1.5454545454545454,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang West loop
+SW4,TE16,1.0454545454545454,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang West loop
+SW4,TE18,0.18181818181818182,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang West loop
+SW4,TE19,4.0,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang West loop
+SW4,TE22,0.20454545454545453,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,TE24,0.045454545454545456,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,TE26,0.045454545454545456,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,TE28,0.06818181818181818,NS24/NE6/CC1,2.0,Siglap,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,TE29,0.045454545454545456,NS24/NE6/CC1,2.0,Bayshore,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW4,TE3,0.11363636363636363,NE12/CC13,2.0,Woodlands South,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,TE5,0.045454545454545456,NE12/CC13,2.0,Lentor,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,TE6,0.022727272727272728,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,TE7,0.6136363636363636,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang West loop
+SW4,TE8,0.13636363636363635,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,BP6/DT1,0.45454545454545453,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC10/DT26,10.886363636363637,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC11,29.454545454545453,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC12,1.0,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC14,4.954545454545454,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC16,3.590909090909091,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC17/TE9,1.6136363636363638,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC19/DT9,0.7954545454545454,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC2,4.363636363636363,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,CC20,0.5454545454545454,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC21,0.5681818181818181,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC23,7.136363636363637,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC24,12.15909090909091,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC25,2.727272727272727,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC26,4.340909090909091,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC27,11.068181818181818,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW5,CC28,2.2727272727272725,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW5,CC3,7.068181818181818,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,CC30,0.022727272727272728,NE1/CC29,1.0,Keppel,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW5,CC31,0.5909090909090909,NE1/CC29,1.0,Cantonment,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW5,CC32,0.11363636363636365,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,CC34/DT16,5.431818181818182,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang West loop
+SW5,CC4/DT15,10.818181818181818,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang West loop
+SW5,CC5,2.7045454545454546,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC6,1.5909090909090908,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC7,1.7954545454545454,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CC8,1.4318181818181817,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CG1/DT35,2.4772727272727275,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,CG2,0.2727272727272727,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT10,0.9090909090909092,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang West loop
+SW5,DT13,4.7272727272727275,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang West loop
+SW5,DT17,19.56818181818182,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang West loop
+SW5,DT18,13.318181818181818,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang West loop
+SW5,DT2,1.7727272727272727,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT20,0.5454545454545454,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang West loop
+SW5,DT21,0.7954545454545454,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang West loop
+SW5,DT22,0.045454545454545456,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT23,1.1363636363636362,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT24,0.06818181818181818,NE12/CC13,2.0,Geylang Bahru,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT25,0.38636363636363635,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT27,3.5227272727272725,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT28,5.590909090909092,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT29,1.2272727272727273,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT3,0.8409090909090909,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT30,0.8863636363636365,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT31,1.0909090909090908,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT33,1.1136363636363635,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT34,0.38636363636363635,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT4,0.045454545454545456,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT5,1.1818181818181817,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT6,2.409090909090909,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT7,1.7045454545454546,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,DT8,1.0227272727272727,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW1,0.045454545454545456,NE12/CC13,2.0,Pasir Ris,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW10,0.5,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW11,0.9318181818181818,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW12/DT14,16.954545454545453,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang West loop
+SW5,EW14/NS26,27.25,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang West loop
+SW5,EW15,15.545454545454547,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang West loop
+SW5,EW16/NE3/TE17,29.522727272727273,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW5,EW17,3.9772727272727275,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang West loop
+SW5,EW18,2.295454545454546,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang West loop
+SW5,EW19,2.022727272727273,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang West loop
+SW5,EW2/DT32,0.6818181818181818,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW20,2.6363636363636362,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW21/CC22,7.977272727272727,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW22,3.3863636363636362,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW23,1.25,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW24/NS1,3.25,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW25,0.06818181818181818,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW26,0.7272727272727273,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW27,1.0681818181818181,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW28,0.9090909090909092,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW29,1.9318181818181817,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW3,0.22727272727272727,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW30,0.11363636363636363,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW31,0.45454545454545453,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW32,0.8863636363636364,NE12/CC13,2.0,Tuas West Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW33,0.47727272727272724,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW4,1.1590909090909092,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW5,3.045454545454546,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW6,0.8409090909090909,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW7,3.75,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW8/CC9,19.454545454545453,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,EW9,1.9090909090909092,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NE1/CC29,24.545454545454547,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW5,NE10,24.636363636363633,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW5,NE11,11.954545454545455,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW5,NE12/CC13,15.818181818181818,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW5,NE13,20.454545454545453,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW5,NE14,15.34090909090909,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW5,NE15,2.0227272727272725,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW5,NE16/STC,44.54545454545455,,0.0,Sengkang,,Within Sengkang,Sengkang West loop
+SW5,NE17/PTC,18.75,,0.0,Punggol,,Punggol,Sengkang West loop
+SW5,NE18,19.727272727272727,,0.0,Punggol Coast,,Punggol,Sengkang West loop
+SW5,NE4/DT19,20.204545454545453,,0.0,Chinatown,,CBD,Sengkang West loop
+SW5,NE5,16.613636363636363,,0.0,Clarke Quay,,CBD,Sengkang West loop
+SW5,NE7/DT12,22.113636363636363,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW5,NE8,10.431818181818182,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW5,NE9,29.454545454545453,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW5,NS10,0.25,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS11,0.022727272727272728,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS12,0.06818181818181818,NE12/CC13,2.0,Canberra,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS13,0.06818181818181818,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS15,0.11363636363636365,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS16,0.06818181818181818,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS17/CC15,1.6363636363636365,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS18,0.5,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS19,1.5681818181818183,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS2,0.022727272727272728,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS20,5.25,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS21/DT11,4.431818181818182,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang West loop
+SW5,NS23,9.568181818181818,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,NS24/NE6/CC1,14.386363636363637,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW5,NS25/EW13,11.25,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang West loop
+SW5,NS27/CC33/TE20,0.045454545454545456,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang West loop
+SW5,NS28,0.13636363636363635,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,NS4/BP1,0.022727272727272728,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS5,0.06818181818181818,NE12/CC13,2.0,Yew Tee,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS7,0.11363636363636363,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS8,0.06818181818181818,NE12/CC13,2.0,Marsiling,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,NS9/TE2,0.22727272727272727,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,PE1,0.5454545454545454,,,Cove,,Punggol,Sengkang West loop
+SW5,PE2,3.3636363636363638,,,Meridian,,Punggol,Sengkang West loop
+SW5,PE3,2.0227272727272725,,,Coral Edge,,Punggol,Sengkang West loop
+SW5,PE4,0.11363636363636363,,,Riviera,,Punggol,Sengkang West loop
+SW5,PE5,0.9318181818181819,,,Kadaloor,,Punggol,Sengkang West loop
+SW5,PE6,3.590909090909091,,,Oasis,,Punggol,Sengkang West loop
+SW5,PE7,1.75,,,Damai,,Punggol,Sengkang West loop
+SW5,PW1,1.5681818181818181,,,Sam Kee,,Punggol,Sengkang West loop
+SW5,PW3,0.20454545454545453,,,Punggol Point,,Punggol,Sengkang West loop
+SW5,PW4,0.4772727272727273,,,Samudera,,Punggol,Sengkang West loop
+SW5,PW5,0.4318181818181818,,,Nibong,,Punggol,Sengkang West loop
+SW5,PW6,0.45454545454545453,,,Sumang,,Punggol,Sengkang West loop
+SW5,PW7,1.3409090909090908,,,Soo Teck,,Punggol,Sengkang West loop
+SW5,SE1,18.25,,,Compassvale,,Within Sengkang,Sengkang West loop
+SW5,SE2,2.4318181818181817,,,Rumbia,,Within Sengkang,Sengkang West loop
+SW5,SE3,1.2954545454545454,,,Bakau,,Within Sengkang,Sengkang West loop
+SW5,SE4,3.9318181818181817,,,Kangkar,,Within Sengkang,Sengkang West loop
+SW5,SE5,4.431818181818182,,,Ranggung,,Within Sengkang,Sengkang West loop
+SW5,SW1,39.06818181818181,,,Cheng Lim,,Within Sengkang,Sengkang West loop
+SW5,SW2,24.795454545454547,,,Farmway,,Within Sengkang,Sengkang West loop
+SW5,SW3,12.75,,,Kupang,,Within Sengkang,Sengkang West loop
+SW5,SW4,10.636363636363637,,,Thanggam,,Within Sengkang,Sengkang West loop
+SW5,SW6,4.272727272727273,,,Layar,,Within Sengkang,Sengkang West loop
+SW5,SW7,10.977272727272727,,,Tongkang,,Within Sengkang,Sengkang West loop
+SW5,SW8,5.75,,,Renjong,,Within Sengkang,Sengkang West loop
+SW5,TE1,0.1590909090909091,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,TE11,0.045454545454545456,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,TE12,1.5909090909090908,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,TE13,0.36363636363636365,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,TE14/NS22,15.90909090909091,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,TE15,1.0,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang West loop
+SW5,TE16,0.6590909090909091,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang West loop
+SW5,TE18,1.75,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang West loop
+SW5,TE19,4.681818181818182,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang West loop
+SW5,TE22,0.11363636363636365,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,TE24,0.25,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,TE25,0.045454545454545456,NS24/NE6/CC1,2.0,Tanjong Katong,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,TE26,1.0454545454545454,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,TE27,0.06818181818181818,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW5,TE4,0.022727272727272728,NE12/CC13,2.0,Springleaf,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,TE6,0.022727272727272728,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,TE7,0.045454545454545456,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang West loop
+SW5,TE8,0.2727272727272727,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,BP6/DT1,0.6818181818181818,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC10/DT26,4.659090909090909,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC11,12.795454545454547,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC12,0.29545454545454547,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC14,2.409090909090909,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC16,1.4545454545454546,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC17/TE9,2.6363636363636362,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC19/DT9,0.18181818181818182,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC2,4.431818181818182,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,CC20,0.11363636363636365,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC21,1.1363636363636365,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC23,4.704545454545454,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC24,8.045454545454547,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC25,1.6136363636363635,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC26,1.9545454545454546,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC27,6.75,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW6,CC28,1.3409090909090908,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW6,CC3,1.9545454545454546,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,CC32,0.11363636363636365,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,CC34/DT16,3.7272727272727275,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang West loop
+SW6,CC4/DT15,6.090909090909091,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang West loop
+SW6,CC5,1.0454545454545454,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC6,0.36363636363636365,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC7,1.5681818181818181,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CC8,1.0909090909090908,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CG1/DT35,2.3181818181818183,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,CG2,0.045454545454545456,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT10,0.11363636363636365,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang West loop
+SW6,DT13,1.9772727272727273,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang West loop
+SW6,DT17,11.113636363636363,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang West loop
+SW6,DT18,6.659090909090909,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang West loop
+SW6,DT2,1.0681818181818181,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT20,1.2272727272727273,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang West loop
+SW6,DT21,0.13636363636363635,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang West loop
+SW6,DT22,0.20454545454545456,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT24,0.25,NE12/CC13,2.0,Geylang Bahru,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT25,0.1590909090909091,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT27,1.5909090909090908,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT28,0.9090909090909091,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT29,0.38636363636363635,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT3,0.022727272727272728,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT31,0.06818181818181818,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT33,0.13636363636363635,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT34,0.045454545454545456,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT5,0.8863636363636365,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT6,1.7727272727272727,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT7,0.7272727272727273,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,DT8,0.38636363636363635,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW10,0.045454545454545456,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW11,1.5227272727272727,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW12/DT14,4.863636363636363,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang West loop
+SW6,EW14/NS26,17.022727272727273,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang West loop
+SW6,EW15,7.545454545454545,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang West loop
+SW6,EW16/NE3/TE17,10.613636363636363,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW6,EW17,2.2272727272727275,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang West loop
+SW6,EW18,2.8863636363636367,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang West loop
+SW6,EW19,0.47727272727272724,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang West loop
+SW6,EW2/DT32,0.6590909090909092,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW20,1.8636363636363635,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW21/CC22,6.272727272727273,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW22,2.3181818181818183,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW23,0.8409090909090908,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW24/NS1,2.6818181818181817,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW25,0.022727272727272728,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW26,0.5909090909090908,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW27,0.7272727272727273,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW28,0.34090909090909094,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW29,0.3409090909090909,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW3,0.13636363636363635,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW30,0.06818181818181818,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW32,0.5,NE12/CC13,2.0,Tuas West Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW33,0.06818181818181818,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW4,0.8181818181818181,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW5,0.8181818181818181,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW6,1.0909090909090908,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW7,0.9318181818181818,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW8/CC9,9.34090909090909,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,EW9,0.22727272727272727,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NE1/CC29,13.431818181818182,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW6,NE10,10.136363636363637,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW6,NE11,6.727272727272727,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW6,NE12/CC13,5.295454545454546,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW6,NE13,8.659090909090908,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW6,NE14,7.568181818181818,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW6,NE15,1.0,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW6,NE16/STC,29.06818181818182,,0.0,Sengkang,,Within Sengkang,Sengkang West loop
+SW6,NE17/PTC,7.818181818181818,,0.0,Punggol,,Punggol,Sengkang West loop
+SW6,NE18,10.818181818181818,,0.0,Punggol Coast,,Punggol,Sengkang West loop
+SW6,NE4/DT19,9.954545454545455,,0.0,Chinatown,,CBD,Sengkang West loop
+SW6,NE5,10.977272727272727,,0.0,Clarke Quay,,CBD,Sengkang West loop
+SW6,NE7/DT12,9.772727272727273,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW6,NE8,7.545454545454545,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW6,NE9,9.90909090909091,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW6,NS10,0.045454545454545456,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS12,0.022727272727272728,NE12/CC13,2.0,Canberra,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS13,0.022727272727272728,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS15,0.47727272727272724,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS16,0.06818181818181818,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS17/CC15,0.7727272727272727,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS18,0.8409090909090908,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS19,2.2045454545454546,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS20,4.636363636363637,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS21/DT11,1.4772727272727273,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang West loop
+SW6,NS23,3.8863636363636362,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,NS24/NE6/CC1,6.454545454545455,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW6,NS25/EW13,3.3181818181818183,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang West loop
+SW6,NS28,0.36363636363636365,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,NS4/BP1,0.09090909090909091,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS5,0.022727272727272728,NE12/CC13,2.0,Yew Tee,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS7,0.22727272727272727,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,NS9/TE2,0.09090909090909091,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,PE1,0.5681818181818181,,,Cove,,Punggol,Sengkang West loop
+SW6,PE2,0.18181818181818182,,,Meridian,,Punggol,Sengkang West loop
+SW6,PE3,1.3636363636363635,,,Coral Edge,,Punggol,Sengkang West loop
+SW6,PE4,0.06818181818181818,,,Riviera,,Punggol,Sengkang West loop
+SW6,PE5,0.25,,,Kadaloor,,Punggol,Sengkang West loop
+SW6,PE6,0.9545454545454546,,,Oasis,,Punggol,Sengkang West loop
+SW6,PE7,0.20454545454545453,,,Damai,,Punggol,Sengkang West loop
+SW6,PW1,1.1136363636363638,,,Sam Kee,,Punggol,Sengkang West loop
+SW6,PW3,0.36363636363636365,,,Punggol Point,,Punggol,Sengkang West loop
+SW6,PW4,0.5454545454545454,,,Samudera,,Punggol,Sengkang West loop
+SW6,PW5,0.09090909090909091,,,Nibong,,Punggol,Sengkang West loop
+SW6,PW6,0.09090909090909091,,,Sumang,,Punggol,Sengkang West loop
+SW6,PW7,1.7727272727272727,,,Soo Teck,,Punggol,Sengkang West loop
+SW6,SE1,10.818181818181818,,,Compassvale,,Within Sengkang,Sengkang West loop
+SW6,SE2,2.5,,,Rumbia,,Within Sengkang,Sengkang West loop
+SW6,SE3,0.5909090909090909,,,Bakau,,Within Sengkang,Sengkang West loop
+SW6,SE4,1.3863636363636362,,,Kangkar,,Within Sengkang,Sengkang West loop
+SW6,SE5,3.3409090909090913,,,Ranggung,,Within Sengkang,Sengkang West loop
+SW6,SW1,15.886363636363637,,,Cheng Lim,,Within Sengkang,Sengkang West loop
+SW6,SW2,8.681818181818182,,,Farmway,,Within Sengkang,Sengkang West loop
+SW6,SW3,13.386363636363637,,,Kupang,,Within Sengkang,Sengkang West loop
+SW6,SW4,4.659090909090909,,,Thanggam,,Within Sengkang,Sengkang West loop
+SW6,SW5,20.454545454545453,,,Fernvale,,Within Sengkang,Sengkang West loop
+SW6,SW7,13.977272727272727,,,Tongkang,,Within Sengkang,Sengkang West loop
+SW6,SW8,8.659090909090908,,,Renjong,,Within Sengkang,Sengkang West loop
+SW6,TE1,0.11363636363636363,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,TE12,0.9545454545454546,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,TE13,1.0227272727272727,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,TE14/NS22,7.181818181818182,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,TE15,0.9772727272727273,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang West loop
+SW6,TE16,0.4772727272727273,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang West loop
+SW6,TE18,0.09090909090909091,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang West loop
+SW6,TE19,3.2727272727272725,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang West loop
+SW6,TE22,0.022727272727272728,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,TE26,0.045454545454545456,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,TE27,0.06818181818181818,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,TE28,0.06818181818181818,NS24/NE6/CC1,2.0,Siglap,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW6,TE4,0.045454545454545456,NE12/CC13,2.0,Springleaf,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,TE5,0.022727272727272728,NE12/CC13,2.0,Lentor,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,TE7,0.022727272727272728,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang West loop
+SW6,TE8,0.045454545454545456,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,BP6/DT1,0.9772727272727272,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC10/DT26,4.863636363636363,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC11,8.818181818181818,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC12,0.25,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC14,2.2045454545454546,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC16,0.3181818181818182,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC17/TE9,1.3409090909090908,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC19/DT9,0.25,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC2,2.2727272727272725,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW7,CC21,0.36363636363636365,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC23,2.5227272727272725,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC24,6.227272727272727,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC25,0.6818181818181819,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC26,0.4090909090909091,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC27,5.681818181818182,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW7,CC28,1.0227272727272727,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW7,CC3,2.772727272727273,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW7,CC34/DT16,1.8636363636363635,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang West loop
+SW7,CC4/DT15,2.75,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang West loop
+SW7,CC5,0.45454545454545453,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC6,0.25,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC7,0.6590909090909092,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CC8,0.6136363636363636,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CG1/DT35,0.8409090909090909,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,CG2,0.022727272727272728,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT10,0.36363636363636365,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang West loop
+SW7,DT13,1.7045454545454546,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang West loop
+SW7,DT17,6.386363636363637,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang West loop
+SW7,DT18,5.181818181818182,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang West loop
+SW7,DT2,1.0454545454545454,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT20,0.6818181818181819,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang West loop
+SW7,DT21,0.40909090909090906,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown,Sengkang West loop
+SW7,DT22,0.022727272727272728,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT23,0.5,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT24,0.022727272727272728,NE12/CC13,2.0,Geylang Bahru,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT25,0.045454545454545456,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT27,1.272727272727273,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT28,1.9090909090909092,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT29,0.9772727272727273,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT3,0.18181818181818182,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT30,0.5,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT31,0.5681818181818181,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT33,0.4318181818181818,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT34,0.38636363636363635,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT5,1.0,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT6,1.8863636363636362,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT7,1.3181818181818181,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,DT8,1.1818181818181817,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW1,0.29545454545454547,NE12/CC13,2.0,Pasir Ris,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW10,0.022727272727272728,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW11,0.34090909090909094,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW12/DT14,4.045454545454545,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang West loop
+SW7,EW14/NS26,9.113636363636363,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang West loop
+SW7,EW15,5.0227272727272725,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang West loop
+SW7,EW16/NE3/TE17,10.204545454545455,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW7,EW17,0.6818181818181819,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang West loop
+SW7,EW18,0.9318181818181819,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang West loop
+SW7,EW19,0.5,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang West loop
+SW7,EW2/DT32,0.7954545454545454,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW20,0.2954545454545454,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW21/CC22,4.681818181818182,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW22,1.8636363636363638,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW23,2.1136363636363638,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW24/NS1,2.2045454545454546,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW25,0.40909090909090906,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW26,0.11363636363636363,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW27,0.4772727272727273,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW28,0.5454545454545454,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW29,0.5454545454545454,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW3,0.3636363636363636,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW30,0.25,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW31,0.1590909090909091,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW4,0.5,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW5,1.0,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW6,1.3409090909090908,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW7,1.0,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW8/CC9,8.15909090909091,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,EW9,0.6363636363636364,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NE1/CC29,10.34090909090909,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW7,NE10,9.636363636363637,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW7,NE11,4.181818181818182,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW7,NE12/CC13,6.818181818181818,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW7,NE13,9.068181818181818,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW7,NE14,9.295454545454545,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW7,NE15,1.2272727272727273,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW7,NE16/STC,14.09090909090909,,0.0,Sengkang,,Within Sengkang,Sengkang West loop
+SW7,NE17/PTC,4.75,,0.0,Punggol,,Punggol,Sengkang West loop
+SW7,NE18,7.681818181818182,,0.0,Punggol Coast,,Punggol,Sengkang West loop
+SW7,NE4/DT19,5.545454545454545,,0.0,Chinatown,,CBD,Sengkang West loop
+SW7,NE5,6.0227272727272725,,0.0,Clarke Quay,,CBD,Sengkang West loop
+SW7,NE7/DT12,7.045454545454545,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW7,NE8,7.545454545454545,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW7,NE9,7.0227272727272725,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW7,NS10,0.022727272727272728,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS13,1.0227272727272727,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS14,0.06818181818181818,NE12/CC13,2.0,Khatib,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS16,0.20454545454545453,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS17/CC15,0.5,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS18,0.18181818181818182,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS19,1.7045454545454546,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS2,0.34090909090909094,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS20,4.727272727272727,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS21/DT11,1.1363636363636362,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang West loop
+SW7,NS23,1.9545454545454546,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW7,NS24/NE6/CC1,3.7954545454545454,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW7,NS25/EW13,2.25,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang West loop
+SW7,NS27/CC33/TE20,0.2954545454545454,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD,Sengkang West loop
+SW7,NS28,0.09090909090909091,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW7,NS3,0.06818181818181818,NE12/CC13,2.0,Bukit Gombak,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS4/BP1,0.25,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS5,0.022727272727272728,NE12/CC13,2.0,Yew Tee,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS7,0.13636363636363635,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,NS9/TE2,0.13636363636363635,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,PE1,0.8636363636363636,,,Cove,,Punggol,Sengkang West loop
+SW7,PE2,0.5909090909090909,,,Meridian,,Punggol,Sengkang West loop
+SW7,PE5,0.09090909090909091,,,Kadaloor,,Punggol,Sengkang West loop
+SW7,PE6,0.22727272727272727,,,Oasis,,Punggol,Sengkang West loop
+SW7,PE7,0.7045454545454546,,,Damai,,Punggol,Sengkang West loop
+SW7,PW1,0.34090909090909094,,,Sam Kee,,Punggol,Sengkang West loop
+SW7,PW3,0.13636363636363635,,,Punggol Point,,Punggol,Sengkang West loop
+SW7,PW4,0.7045454545454546,,,Samudera,,Punggol,Sengkang West loop
+SW7,PW5,0.38636363636363635,,,Nibong,,Punggol,Sengkang West loop
+SW7,PW6,0.18181818181818182,,,Sumang,,Punggol,Sengkang West loop
+SW7,PW7,1.3181818181818183,,,Soo Teck,,Punggol,Sengkang West loop
+SW7,SE1,6.545454545454546,,,Compassvale,,Within Sengkang,Sengkang West loop
+SW7,SE2,2.1136363636363638,,,Rumbia,,Within Sengkang,Sengkang West loop
+SW7,SE3,0.18181818181818182,,,Bakau,,Within Sengkang,Sengkang West loop
+SW7,SE4,0.6590909090909091,,,Kangkar,,Within Sengkang,Sengkang West loop
+SW7,SE5,0.7954545454545454,,,Ranggung,,Within Sengkang,Sengkang West loop
+SW7,SW1,3.6136363636363638,,,Cheng Lim,,Within Sengkang,Sengkang West loop
+SW7,SW2,3.1136363636363633,,,Farmway,,Within Sengkang,Sengkang West loop
+SW7,SW3,4.159090909090909,,,Kupang,,Within Sengkang,Sengkang West loop
+SW7,SW4,8.204545454545455,,,Thanggam,,Within Sengkang,Sengkang West loop
+SW7,SW5,12.409090909090908,,,Fernvale,,Within Sengkang,Sengkang West loop
+SW7,SW6,10.15909090909091,,,Layar,,Within Sengkang,Sengkang West loop
+SW7,SW8,3.5,,,Renjong,,Within Sengkang,Sengkang West loop
+SW7,TE1,0.022727272727272728,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,TE12,0.20454545454545453,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,TE13,0.75,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,TE14/NS22,6.272727272727273,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW7,TE15,0.5909090909090909,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang West loop
+SW7,TE16,0.06818181818181818,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park,Sengkang West loop
+SW7,TE18,0.13636363636363635,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang West loop
+SW7,TE19,1.2272727272727273,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang West loop
+SW7,TE22,0.36363636363636365,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW7,TE26,0.022727272727272728,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW7,TE27,0.06818181818181818,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW7,TE5,0.022727272727272728,NE12/CC13,2.0,Lentor,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,TE7,0.5909090909090908,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang West loop
+SW7,TE8,0.045454545454545456,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,BP6/DT1,0.045454545454545456,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC10/DT26,1.5681818181818181,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC11,3.3181818181818183,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC12,1.5227272727272727,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC14,0.2954545454545454,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC16,0.20454545454545456,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC17/TE9,0.4090909090909091,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC19/DT9,0.045454545454545456,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC2,0.38636363636363635,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW8,CC20,0.34090909090909094,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC21,0.20454545454545456,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC23,1.6136363636363635,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC24,1.2272727272727273,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC25,0.045454545454545456,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC26,0.2727272727272727,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC27,0.9318181818181819,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW8,CC28,0.022727272727272728,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront,Sengkang West loop
+SW8,CC3,1.0227272727272727,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW8,CC32,0.29545454545454547,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW8,CC34/DT16,1.1363636363636362,NE7/DT12,1.0,Bayfront,Little India,CBD,Sengkang West loop
+SW8,CC4/DT15,2.022727272727273,NE7/DT12,1.0,Promenade,Little India,Change at Little India,Sengkang West loop
+SW8,CC5,0.1590909090909091,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC6,0.022727272727272728,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC7,0.11363636363636365,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CC8,0.34090909090909094,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CG1/DT35,1.5454545454545456,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,CG2,0.022727272727272728,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT10,0.045454545454545456,NE7/DT12,1.0,Stevens,Little India,Change at Little India,Sengkang West loop
+SW8,DT13,0.3409090909090909,NE7/DT12,1.0,Rochor,Little India,Change at Little India,Sengkang West loop
+SW8,DT17,3.0,NE7/DT12,1.0,Downtown,Little India,CBD,Sengkang West loop
+SW8,DT18,3.3636363636363633,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD,Sengkang West loop
+SW8,DT20,0.25,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown,Sengkang West loop
+SW8,DT23,0.022727272727272728,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT25,0.022727272727272728,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT27,1.0681818181818181,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT28,1.25,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT29,0.022727272727272728,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT30,0.045454545454545456,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT31,0.11363636363636365,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT34,0.022727272727272728,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT5,0.6136363636363636,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT6,0.45454545454545453,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT7,0.45454545454545453,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,DT8,0.045454545454545456,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW10,0.022727272727272728,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW11,0.5,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW12/DT14,3.1818181818181817,NE7/DT12,1.0,Bugis,Little India,Change at Little India,Sengkang West loop
+SW8,EW14/NS26,3.0681818181818183,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD,Sengkang West loop
+SW8,EW15,3.5681818181818183,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD,Sengkang West loop
+SW8,EW16/NE3/TE17,5.090909090909091,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW8,EW17,0.5909090909090909,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park,Sengkang West loop
+SW8,EW18,0.7954545454545454,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park,Sengkang West loop
+SW8,EW19,0.7272727272727273,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park,Sengkang West loop
+SW8,EW2/DT32,0.2727272727272727,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW21/CC22,1.5227272727272727,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW22,0.22727272727272727,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW23,0.7727272727272727,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW24/NS1,1.227272727272727,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW26,0.1590909090909091,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW27,0.4090909090909091,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW28,0.13636363636363635,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW29,0.09090909090909091,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW31,0.40909090909090906,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW33,0.022727272727272728,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW4,0.11363636363636365,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW5,0.5227272727272727,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW6,0.13636363636363635,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW7,1.0454545454545454,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW8/CC9,2.840909090909091,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,EW9,0.45454545454545453,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NE1/CC29,3.9318181818181817,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW8,NE10,4.590909090909091,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW8,NE11,1.0227272727272727,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW8,NE12/CC13,1.9545454545454546,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW8,NE13,3.7954545454545454,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW8,NE14,3.068181818181818,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW8,NE15,0.1590909090909091,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change),Sengkang West loop
+SW8,NE16/STC,9.318181818181818,,0.0,Sengkang,,Within Sengkang,Sengkang West loop
+SW8,NE17/PTC,3.659090909090909,,0.0,Punggol,,Punggol,Sengkang West loop
+SW8,NE18,3.8863636363636362,,0.0,Punggol Coast,,Punggol,Sengkang West loop
+SW8,NE4/DT19,1.8863636363636362,,0.0,Chinatown,,CBD,Sengkang West loop
+SW8,NE5,0.6818181818181819,,0.0,Clarke Quay,,CBD,Sengkang West loop
+SW8,NE7/DT12,2.2727272727272725,,0.0,Little India,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW8,NE8,2.5681818181818183,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW8,NE9,5.0,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change),Sengkang West loop
+SW8,NS11,0.06818181818181818,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS12,0.09090909090909091,NE12/CC13,2.0,Canberra,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS13,0.022727272727272728,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS15,0.09090909090909091,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS16,0.18181818181818182,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS17/CC15,0.7727272727272727,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS18,0.1590909090909091,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS19,0.8863636363636365,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS2,0.022727272727272728,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS20,2.9545454545454546,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS21/DT11,2.0681818181818183,NE7/DT12,1.0,Newton,Little India,Change at Little India,Sengkang West loop
+SW8,NS23,1.0909090909090908,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW8,NS24/NE6/CC1,2.5227272727272725,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change),Sengkang West loop
+SW8,NS25/EW13,1.1590909090909092,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD,Sengkang West loop
+SW8,NS28,0.18181818181818182,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW8,NS5,0.022727272727272728,NE12/CC13,2.0,Yew Tee,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS7,0.022727272727272728,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,NS9/TE2,0.022727272727272728,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,PE2,0.4090909090909091,,,Meridian,,Punggol,Sengkang West loop
+SW8,PE3,0.7954545454545454,,,Coral Edge,,Punggol,Sengkang West loop
+SW8,PE4,0.13636363636363635,,,Riviera,,Punggol,Sengkang West loop
+SW8,PE5,0.5,,,Kadaloor,,Punggol,Sengkang West loop
+SW8,PE6,0.7954545454545454,,,Oasis,,Punggol,Sengkang West loop
+SW8,PE7,0.4090909090909091,,,Damai,,Punggol,Sengkang West loop
+SW8,PW1,0.25,,,Sam Kee,,Punggol,Sengkang West loop
+SW8,PW3,0.3181818181818182,,,Punggol Point,,Punggol,Sengkang West loop
+SW8,PW4,0.38636363636363635,,,Samudera,,Punggol,Sengkang West loop
+SW8,PW5,0.5681818181818182,,,Nibong,,Punggol,Sengkang West loop
+SW8,PW6,0.022727272727272728,,,Sumang,,Punggol,Sengkang West loop
+SW8,PW7,0.18181818181818182,,,Soo Teck,,Punggol,Sengkang West loop
+SW8,SE1,1.3636363636363635,,,Compassvale,,Within Sengkang,Sengkang West loop
+SW8,SE2,0.7727272727272727,,,Rumbia,,Within Sengkang,Sengkang West loop
+SW8,SE3,0.1590909090909091,,,Bakau,,Within Sengkang,Sengkang West loop
+SW8,SE4,0.2727272727272727,,,Kangkar,,Within Sengkang,Sengkang West loop
+SW8,SE5,1.0,,,Ranggung,,Within Sengkang,Sengkang West loop
+SW8,SW1,1.909090909090909,,,Cheng Lim,,Within Sengkang,Sengkang West loop
+SW8,SW2,2.4545454545454546,,,Farmway,,Within Sengkang,Sengkang West loop
+SW8,SW3,0.6136363636363636,,,Kupang,,Within Sengkang,Sengkang West loop
+SW8,SW4,6.136363636363637,,,Thanggam,,Within Sengkang,Sengkang West loop
+SW8,SW5,11.318181818181818,,,Fernvale,,Within Sengkang,Sengkang West loop
+SW8,SW6,13.09090909090909,,,Layar,,Within Sengkang,Sengkang West loop
+SW8,SW7,7.386363636363637,,,Tongkang,,Within Sengkang,Sengkang West loop
+SW8,TE1,0.022727272727272728,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,TE11,0.06818181818181818,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,TE12,0.09090909090909091,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,TE13,0.045454545454545456,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon,Sengkang West loop
+SW8,TE14/NS22,3.8863636363636367,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW8,TE15,0.7045454545454546,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park,Sengkang West loop
+SW8,TE18,0.045454545454545456,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD,Sengkang West loop
+SW8,TE19,0.9090909090909091,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD,Sengkang West loop
+SW8,TE22,0.022727272727272728,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW8,TE24,0.045454545454545456,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut,Sengkang West loop
+SW8,TE7,0.06818181818181818,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon,Sengkang West loop

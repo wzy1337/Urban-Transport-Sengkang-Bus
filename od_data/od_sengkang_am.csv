@@ -1,0 +1,1980 @@
+origin,origin_name,destination,dest_name,dest_group,trips_per_h
+SE1,Compassvale,NE16/STC,Sengkang,Within Sengkang,29.55
+SE1,Compassvale,EW14/NS26,Raffles Place,Other,22.27
+SE1,Compassvale,EW16/NE3/TE17,Outram Park,Other,21.95
+SE1,Compassvale,NE9,Boon Keng,Other,19.09
+SE1,Compassvale,SE4,Kangkar,Within Sengkang,17.52
+SE1,Compassvale,CC11,Tai Seng,Other,16.66
+SE1,Compassvale,NE1/CC29,HarbourFront,Other,16.48
+SE1,Compassvale,NE13,Kovan,Other,16.02
+SE1,Compassvale,NE10,Potong Pasir,Other,14.73
+SE1,Compassvale,NE7/DT12,Little India,Other,13.25
+SE1,Compassvale,EW8/CC9,Paya Lebar,Other,13.07
+SE1,Compassvale,TE14/NS22,Orchard,Other,12.2
+SE1,Compassvale,SE5,Ranggung,Within Sengkang,11.91
+SE1,Compassvale,EW15,Tanjong Pagar,Other,11.41
+SE1,Compassvale,SE3,Bakau,Within Sengkang,11.39
+SE1,Compassvale,DT17,Downtown,Other,10.93
+SE1,Compassvale,NE14,Hougang,Other,10.39
+SE1,Compassvale,NE8,Farrer Park,Other,10.36
+SE1,Compassvale,NS24/NE6/CC1,Dhoby Ghaut,Other,10.3
+SE1,Compassvale,NE11,Woodleigh,Other,10.25
+SE1,Compassvale,NE5,Clarke Quay,Other,9.73
+SE1,Compassvale,NS20,Novena,Other,9.66
+SE1,Compassvale,EW21/CC22,Buona Vista,CBD,9.64
+SE1,Compassvale,NE4/DT19,Chinatown,Other,9.45
+SE1,Compassvale,CC24,Kent Ridge,Other,8.93
+SE1,Compassvale,DT18,Telok Ayer,Other,8.73
+SE1,Compassvale,CC27,Labrador Park,Other,8.48
+SE1,Compassvale,NE12/CC13,Serangoon,Other,8.41
+SE1,Compassvale,NE18,Punggol Coast,Other,8.39
+SE1,Compassvale,CC23,one-north,Other,8.34
+SE1,Compassvale,CC10/DT26,MacPherson,Other,6.84
+SE1,Compassvale,SW6,Layar,Within Sengkang,5.61
+SE1,Compassvale,CC3,Esplanade,Other,5.5
+SE1,Compassvale,EW18,Redhill,Other,5.36
+SE1,Compassvale,NE17/PTC,Punggol,Punggol,5.32
+SE1,Compassvale,DT13,Rochor,Other,5.2
+SE1,Compassvale,EW12/DT14,Bugis,Other,5.16
+SE1,Compassvale,SW8,Renjong,Within Sengkang,5.05
+SE1,Compassvale,CC34/DT16,Bayfront,Other,4.95
+SE1,Compassvale,TE19,Shenton Way,Other,4.95
+SE1,Compassvale,SW5,Fernvale,Within Sengkang,4.93
+SE1,Compassvale,NS25/EW13,City Hall,Other,4.68
+SE1,Compassvale,CC16,Marymount,Other,4.43
+SE1,Compassvale,CC4/DT15,Promenade,Other,4.32
+SE1,Compassvale,CC2,Bras Basah,Other,4.11
+SE1,Compassvale,NS23,Somerset,Other,3.59
+SE1,Compassvale,CC25,Haw Par Villa,Other,3.57
+SE1,Compassvale,CC17/TE9,Caldecott,Other,3.55
+SE1,Compassvale,NS17/CC15,Bishan,Other,3.5
+SE1,Compassvale,EW7,Eunos,Other,3.3
+SE1,Compassvale,SE2,Rumbia,Within Sengkang,3.25
+SE1,Compassvale,NS19,Toa Payoh,Other,3.23
+SE1,Compassvale,NE15,Buangkok,Other,2.93
+SE1,Compassvale,EW23,Clementi,Other,2.91
+SE1,Compassvale,DT27,Ubi,Other,2.8
+SE1,Compassvale,SW7,Tongkang,Within Sengkang,2.73
+SE1,Compassvale,SW1,Cheng Lim,Within Sengkang,2.66
+SE1,Compassvale,CC28,Telok Blangah,Other,2.64
+SE1,Compassvale,CC5,Nicoll Highway,Other,2.64
+SE1,Compassvale,NS21/DT11,Newton,Other,2.59
+SE1,Compassvale,SW2,Farmway,Within Sengkang,2.59
+SE1,Compassvale,EW24/NS1,Jurong East,Other,2.41
+SE1,Compassvale,DT28,Kaki Bukit,Other,2.27
+SE1,Compassvale,DT6,King Albert Park,Other,2.16
+SE1,Compassvale,EW17,Tiong Bahru,Other,2.05
+SE1,Compassvale,DT5,Beauty World,Other,2.02
+SE1,Compassvale,EW22,Dover,Other,2.02
+SE1,Compassvale,CC21,Holland Village,Other,1.93
+SE1,Compassvale,SW3,Kupang,Within Sengkang,1.89
+SE1,Compassvale,PW1,Sam Kee,Punggol,1.86
+SE1,Compassvale,SW4,Thanggam,Within Sengkang,1.84
+SE1,Compassvale,DT23,Bendemeer,Other,1.77
+SE1,Compassvale,DT2,Cashew,Other,1.73
+SE1,Compassvale,DT7,Sixth Avenue,Other,1.73
+SE1,Compassvale,CC14,Lorong Chuan,Other,1.66
+SE1,Compassvale,CC6,Stadium,Other,1.64
+SE1,Compassvale,EW20,Commonwealth,Other,1.64
+SE1,Compassvale,NS18,Braddell,Other,1.61
+SE1,Compassvale,TE12,Napier,Other,1.61
+SE1,Compassvale,CC12,Bartley,Other,1.5
+SE1,Compassvale,EW27,Boon Lay,Other,1.5
+SE1,Compassvale,EW29,Joo Koon,Other,1.48
+SE1,Compassvale,CC19/DT9,Botanic Gardens,Other,1.41
+SE1,Compassvale,CC8,Dakota,Other,1.41
+SE1,Compassvale,NS16,Ang Mo Kio,Other,1.2
+SE1,Compassvale,CC26,Pasir Panjang,Other,1.18
+SE1,Compassvale,NS15,Yio Chu Kang,Other,1.16
+SE1,Compassvale,TE18,Maxwell,Other,1.11
+SE1,Compassvale,EW9,Aljunied,Other,1.09
+SE1,Compassvale,CC7,Mountbatten,Other,1.05
+SE1,Compassvale,EW11,Lavender,Other,1.05
+SE1,Compassvale,EW26,Lakeside,Other,1.05
+SE1,Compassvale,PW5,Nibong,Punggol,0.98
+SE1,Compassvale,PE6,Oasis,Punggol,0.93
+SE1,Compassvale,PW4,Samudera,Punggol,0.93
+SE1,Compassvale,DT8,Tan Kah Kee,Other,0.89
+SE1,Compassvale,TE15,Great World,Other,0.89
+SE1,Compassvale,DT20,Fort Canning,Other,0.84
+SE1,Compassvale,TE7,Bright Hill,Other,0.84
+SE1,Compassvale,PE5,Kadaloor,Punggol,0.84
+SE1,Compassvale,TE16,Havelock,Other,0.82
+SE1,Compassvale,PW7,Soo Teck,Punggol,0.8
+SE1,Compassvale,CG1/DT35,Expo,Other,0.77
+SE1,Compassvale,DT21,Bencoolen,Other,0.77
+SE1,Compassvale,PE7,Damai,Punggol,0.77
+SE1,Compassvale,DT10,Stevens,Other,0.66
+SE1,Compassvale,EW6,Kembangan,Other,0.66
+SE1,Compassvale,EW28,Pioneer,Other,0.61
+SE1,Compassvale,CC31,Cantonment,Other,0.57
+SE1,Compassvale,EW5,Bedok,Other,0.55
+SE1,Compassvale,EW4,Tanah Merah,Other,0.52
+SE1,Compassvale,EW19,Queenstown,Other,0.5
+SE1,Compassvale,NS28,Marina South Pier,Other,0.45
+SE1,Compassvale,TE26,Marine Parade,Other,0.45
+SE1,Compassvale,TE11,Stevens,Other,0.41
+SE1,Compassvale,CC20,Farrer Road,Other,0.39
+SE1,Compassvale,TE28,Siglap,Other,0.39
+SE1,Compassvale,TE8,Upper Thomson,Other,0.39
+SE1,Compassvale,EW30,Gul Circle,Other,0.23
+SE1,Compassvale,TE1,Woodlands North,Other,0.23
+SE1,Compassvale,PE3,Coral Edge,Punggol,0.2
+SE1,Compassvale,TE4,Springleaf,Other,0.2
+SE1,Compassvale,DT29,Bedok North,Other,0.2
+SE1,Compassvale,PE2,Meridian,Punggol,0.2
+SE1,Compassvale,DT33,Tampines East,Other,0.18
+SE1,Compassvale,EW3,Simei,Other,0.18
+SE1,Compassvale,TE13,Orchard Boulevard,Other,0.18
+SE1,Compassvale,DT3,Hillview,Other,0.14
+SE1,Compassvale,DT25,Mattar,Other,0.11
+SE1,Compassvale,NS2,Bukit Batok,Other,0.11
+SE1,Compassvale,TE5,Lentor,Other,0.11
+SE1,Compassvale,TE6,Mayflower,Other,0.11
+SE1,Compassvale,DT22,Jalan Besar,Other,0.09
+SE1,Compassvale,NS11,Sembawang,Other,0.09
+SE1,Compassvale,BP6/DT1,Bukit Panjang,Other,0.07
+SE1,Compassvale,CC32,Prince Edward Road,Other,0.07
+SE1,Compassvale,EW2/DT32,Tampines,Other,0.07
+SE1,Compassvale,DT30,Bedok Reservoir,Other,0.05
+SE1,Compassvale,EW25,Chinese Garden,Other,0.05
+SE1,Compassvale,EW33,Tuas Link,Other,0.05
+SE1,Compassvale,NS13,Yishun,Other,0.05
+SE1,Compassvale,NS4/BP1,Choa Chu Kang,Other,0.05
+SE1,Compassvale,PW6,Sumang,Punggol,0.05
+SE1,Compassvale,TE22,Gardens by the Bay,Other,0.05
+SE1,Compassvale,TE24,Katong Park,Other,0.05
+SE1,Compassvale,DT24,Geylang Bahru,Other,0.02
+SE1,Compassvale,DT34,Upper Changi,Other,0.02
+SE1,Compassvale,DT4,Hume,Other,0.02
+SE1,Compassvale,EW31,Tuas Crescent,Other,0.02
+SE1,Compassvale,NS3,Bukit Gombak,Other,0.02
+SE1,Compassvale,NS5,Yew Tee,Other,0.02
+SE1,Compassvale,NS7,Kranji,Other,0.02
+SE1,Compassvale,NS8,Marsiling,Other,0.02
+SE1,Compassvale,NS9/TE2,Woodlands,Other,0.02
+SE1,Compassvale,TE25,Tanjong Katong,Other,0.02
+SE1,Compassvale,TE3,Woodlands South,Other,0.02
+SE2,Rumbia,NE16/STC,Sengkang,Within Sengkang,67.41
+SE2,Rumbia,SE1,Compassvale,Within Sengkang,40.82
+SE2,Rumbia,SE5,Ranggung,Within Sengkang,28.36
+SE2,Rumbia,NE9,Boon Keng,Other,28.02
+SE2,Rumbia,EW16/NE3/TE17,Outram Park,Other,26.86
+SE2,Rumbia,NE1/CC29,HarbourFront,Other,25.91
+SE2,Rumbia,EW14/NS26,Raffles Place,Other,23.86
+SE2,Rumbia,EW15,Tanjong Pagar,Other,22.23
+SE2,Rumbia,CC11,Tai Seng,Other,21.98
+SE2,Rumbia,NE10,Potong Pasir,Other,21.55
+SE2,Rumbia,NE12/CC13,Serangoon,Other,21.45
+SE2,Rumbia,SE4,Kangkar,Within Sengkang,21.43
+SE2,Rumbia,NE13,Kovan,Other,20.05
+SE2,Rumbia,NE4/DT19,Chinatown,Other,18.75
+SE2,Rumbia,NE5,Clarke Quay,Other,17.23
+SE2,Rumbia,NE14,Hougang,Other,16.93
+SE2,Rumbia,CC24,Kent Ridge,Other,16.82
+SE2,Rumbia,NS20,Novena,Other,16.09
+SE2,Rumbia,NE7/DT12,Little India,Other,15.95
+SE2,Rumbia,NE11,Woodleigh,Other,15.89
+SE2,Rumbia,TE14/NS22,Orchard,Other,15.64
+SE2,Rumbia,NS24/NE6/CC1,Dhoby Ghaut,Other,15.5
+SE2,Rumbia,SE3,Bakau,Within Sengkang,15.48
+SE2,Rumbia,NE8,Farrer Park,Other,15.14
+SE2,Rumbia,CC27,Labrador Park,Other,15.11
+SE2,Rumbia,NE18,Punggol Coast,Other,14.45
+SE2,Rumbia,EW21/CC22,Buona Vista,CBD,13.75
+SE2,Rumbia,EW8/CC9,Paya Lebar,Other,12.95
+SE2,Rumbia,DT18,Telok Ayer,Other,12.57
+SE2,Rumbia,EW12/DT14,Bugis,Other,12.41
+SE2,Rumbia,DT17,Downtown,Other,12.32
+SE2,Rumbia,CC23,one-north,Other,11.34
+SE2,Rumbia,NE17/PTC,Punggol,Punggol,10.61
+SE2,Rumbia,CC4/DT15,Promenade,Other,10.02
+SE2,Rumbia,CC10/DT26,MacPherson,Other,9.52
+SE2,Rumbia,NE15,Buangkok,Other,9.39
+SE2,Rumbia,NS23,Somerset,Other,9.27
+SE2,Rumbia,NS25/EW13,City Hall,Other,8.32
+SE2,Rumbia,SW1,Cheng Lim,Within Sengkang,7.8
+SE2,Rumbia,SW5,Fernvale,Within Sengkang,5.73
+SE2,Rumbia,SW6,Layar,Within Sengkang,5.59
+SE2,Rumbia,NS19,Toa Payoh,Other,5.52
+SE2,Rumbia,CC3,Esplanade,Other,5.18
+SE2,Rumbia,NS21/DT11,Newton,Other,5.14
+SE2,Rumbia,CC16,Marymount,Other,4.93
+SE2,Rumbia,EW24/NS1,Jurong East,Other,4.93
+SE2,Rumbia,CC2,Bras Basah,Other,4.86
+SE2,Rumbia,CC34/DT16,Bayfront,Other,4.5
+SE2,Rumbia,DT13,Rochor,Other,4.34
+SE2,Rumbia,EW18,Redhill,Other,4.32
+SE2,Rumbia,DT27,Ubi,Other,4.18
+SE2,Rumbia,CC25,Haw Par Villa,Other,4.14
+SE2,Rumbia,EW22,Dover,Other,4.07
+SE2,Rumbia,SW2,Farmway,Within Sengkang,3.77
+SE2,Rumbia,CC12,Bartley,Other,3.61
+SE2,Rumbia,EW23,Clementi,Other,3.57
+SE2,Rumbia,DT28,Kaki Bukit,Other,3.34
+SE2,Rumbia,CC26,Pasir Panjang,Other,3.32
+SE2,Rumbia,TE19,Shenton Way,Other,3.32
+SE2,Rumbia,CC14,Lorong Chuan,Other,3.2
+SE2,Rumbia,NS17/CC15,Bishan,Other,3.18
+SE2,Rumbia,SW8,Renjong,Within Sengkang,3.16
+SE2,Rumbia,DT6,King Albert Park,Other,3.14
+SE2,Rumbia,EW7,Eunos,Other,3.07
+SE2,Rumbia,CC7,Mountbatten,Other,2.91
+SE2,Rumbia,CC6,Stadium,Other,2.86
+SE2,Rumbia,CC17/TE9,Caldecott,Other,2.75
+SE2,Rumbia,EW17,Tiong Bahru,Other,2.75
+SE2,Rumbia,EW27,Boon Lay,Other,2.66
+SE2,Rumbia,NS18,Braddell,Other,2.64
+SE2,Rumbia,CC8,Dakota,Other,2.41
+SE2,Rumbia,EW6,Kembangan,Other,2.41
+SE2,Rumbia,CC5,Nicoll Highway,Other,2.39
+SE2,Rumbia,EW9,Aljunied,Other,2.23
+SE2,Rumbia,DT23,Bendemeer,Other,2.2
+SE2,Rumbia,DT20,Fort Canning,Other,2.14
+SE2,Rumbia,DT7,Sixth Avenue,Other,1.93
+SE2,Rumbia,TE13,Orchard Boulevard,Other,1.77
+SE2,Rumbia,TE15,Great World,Other,1.77
+SE2,Rumbia,CC21,Holland Village,Other,1.75
+SE2,Rumbia,SW7,Tongkang,Within Sengkang,1.75
+SE2,Rumbia,NS15,Yio Chu Kang,Other,1.73
+SE2,Rumbia,DT2,Cashew,Other,1.68
+SE2,Rumbia,CC19/DT9,Botanic Gardens,Other,1.57
+SE2,Rumbia,SW3,Kupang,Within Sengkang,1.57
+SE2,Rumbia,EW5,Bedok,Other,1.52
+SE2,Rumbia,PW1,Sam Kee,Punggol,1.48
+SE2,Rumbia,TE16,Havelock,Other,1.48
+SE2,Rumbia,DT29,Bedok North,Other,1.43
+SE2,Rumbia,CC32,Prince Edward Road,Other,1.36
+SE2,Rumbia,EW11,Lavender,Other,1.34
+SE2,Rumbia,NS16,Ang Mo Kio,Other,1.34
+SE2,Rumbia,PW7,Soo Teck,Punggol,1.34
+SE2,Rumbia,DT5,Beauty World,Other,1.32
+SE2,Rumbia,CG1/DT35,Expo,Other,1.27
+SE2,Rumbia,CC28,Telok Blangah,Other,1.2
+SE2,Rumbia,TE12,Napier,Other,1.2
+SE2,Rumbia,DT8,Tan Kah Kee,Other,1.11
+SE2,Rumbia,BP6/DT1,Bukit Panjang,Other,1.09
+SE2,Rumbia,EW28,Pioneer,Other,1.09
+SE2,Rumbia,EW29,Joo Koon,Other,1.09
+SE2,Rumbia,PE7,Damai,Punggol,1.05
+SE2,Rumbia,SW4,Thanggam,Within Sengkang,1.05
+SE2,Rumbia,PW4,Samudera,Punggol,0.98
+SE2,Rumbia,TE27,Marine Terrace,Other,0.93
+SE2,Rumbia,PE6,Oasis,Punggol,0.89
+SE2,Rumbia,DT30,Bedok Reservoir,Other,0.86
+SE2,Rumbia,EW19,Queenstown,Other,0.86
+SE2,Rumbia,EW26,Lakeside,Other,0.86
+SE2,Rumbia,TE18,Maxwell,Other,0.8
+SE2,Rumbia,PE2,Meridian,Punggol,0.77
+SE2,Rumbia,EW20,Commonwealth,Other,0.75
+SE2,Rumbia,TE6,Mayflower,Other,0.75
+SE2,Rumbia,TE8,Upper Thomson,Other,0.75
+SE2,Rumbia,TE5,Lentor,Other,0.73
+SE2,Rumbia,DT10,Stevens,Other,0.7
+SE2,Rumbia,EW25,Chinese Garden,Other,0.7
+SE2,Rumbia,DT31,Tampines West,Other,0.55
+SE2,Rumbia,DT22,Jalan Besar,Other,0.52
+SE2,Rumbia,NS27/CC33/TE20,Marina Bay,Other,0.52
+SE2,Rumbia,NS9/TE2,Woodlands,Other,0.52
+SE2,Rumbia,EW32,Tuas West Road,Other,0.5
+SE2,Rumbia,DT24,Geylang Bahru,Other,0.48
+SE2,Rumbia,EW4,Tanah Merah,Other,0.48
+SE2,Rumbia,TE11,Stevens,Other,0.48
+SE2,Rumbia,EW30,Gul Circle,Other,0.45
+SE2,Rumbia,NS3,Bukit Gombak,Other,0.45
+SE2,Rumbia,CC20,Farrer Road,Other,0.43
+SE2,Rumbia,TE26,Marine Parade,Other,0.43
+SE2,Rumbia,DT4,Hume,Other,0.41
+SE2,Rumbia,DT3,Hillview,Other,0.41
+SE2,Rumbia,TE7,Bright Hill,Other,0.39
+SE2,Rumbia,NS28,Marina South Pier,Other,0.36
+SE2,Rumbia,EW3,Simei,Other,0.34
+SE2,Rumbia,NS10,Admiralty,Other,0.34
+SE2,Rumbia,DT21,Bencoolen,Other,0.3
+SE2,Rumbia,TE1,Woodlands North,Other,0.2
+SE2,Rumbia,NS13,Yishun,Other,0.16
+SE2,Rumbia,TE23,Tanjong Rhu,Other,0.16
+SE2,Rumbia,EW10,Kallang,Other,0.14
+SE2,Rumbia,PW5,Nibong,Punggol,0.14
+SE2,Rumbia,PE1,Cove,Punggol,0.11
+SE2,Rumbia,NS7,Kranji,Other,0.11
+SE2,Rumbia,PE5,Kadaloor,Punggol,0.11
+SE2,Rumbia,CC31,Cantonment,Other,0.09
+SE2,Rumbia,EW31,Tuas Crescent,Other,0.09
+SE2,Rumbia,EW33,Tuas Link,Other,0.09
+SE2,Rumbia,NS12,Canberra,Other,0.09
+SE2,Rumbia,NS2,Bukit Batok,Other,0.09
+SE2,Rumbia,NS4/BP1,Choa Chu Kang,Other,0.09
+SE2,Rumbia,DT33,Tampines East,Other,0.07
+SE2,Rumbia,DT34,Upper Changi,Other,0.07
+SE2,Rumbia,NS8,Marsiling,Other,0.07
+SE2,Rumbia,PE3,Coral Edge,Punggol,0.07
+SE2,Rumbia,TE24,Katong Park,Other,0.07
+SE2,Rumbia,EW2/DT32,Tampines,Other,0.05
+SE2,Rumbia,NS11,Sembawang,Other,0.05
+SE2,Rumbia,NS14,Khatib,Other,0.05
+SE2,Rumbia,NS5,Yew Tee,Other,0.05
+SE2,Rumbia,TE3,Woodlands South,Other,0.05
+SE2,Rumbia,TE4,Springleaf,Other,0.05
+SE2,Rumbia,CG2,Changi Airport,Other,0.02
+SE2,Rumbia,DT25,Mattar,Other,0.02
+SE2,Rumbia,EW1,Pasir Ris,Other,0.02
+SE2,Rumbia,PW3,Punggol Point,Punggol,0.02
+SE2,Rumbia,PW6,Sumang,Punggol,0.02
+SE2,Rumbia,TE25,Tanjong Katong,Other,0.02
+SE3,Bakau,SE1,Compassvale,Within Sengkang,49.11
+SE3,Bakau,NE16/STC,Sengkang,Within Sengkang,30.23
+SE3,Bakau,SE5,Ranggung,Within Sengkang,19.57
+SE3,Bakau,EW16/NE3/TE17,Outram Park,Other,17.2
+SE3,Bakau,NE10,Potong Pasir,Other,16.77
+SE3,Bakau,NE1/CC29,HarbourFront,Other,15.68
+SE3,Bakau,EW14/NS26,Raffles Place,Other,14.45
+SE3,Bakau,NE9,Boon Keng,Other,14.36
+SE3,Bakau,NE5,Clarke Quay,Other,12.82
+SE3,Bakau,NS20,Novena,Other,12.55
+SE3,Bakau,TE14/NS22,Orchard,Other,12.41
+SE3,Bakau,NE7/DT12,Little India,Other,11.11
+SE3,Bakau,NE13,Kovan,Other,11.09
+SE3,Bakau,CC24,Kent Ridge,Other,10.64
+SE3,Bakau,SE2,Rumbia,Within Sengkang,10.36
+SE3,Bakau,DT18,Telok Ayer,Other,9.89
+SE3,Bakau,EW21/CC22,Buona Vista,CBD,9.89
+SE3,Bakau,EW15,Tanjong Pagar,Other,9.57
+SE3,Bakau,CC11,Tai Seng,Other,9.25
+SE3,Bakau,NS24/NE6/CC1,Dhoby Ghaut,Other,9.18
+SE3,Bakau,EW12/DT14,Bugis,Other,9.05
+SE3,Bakau,EW8/CC9,Paya Lebar,Other,8.95
+SE3,Bakau,NE4/DT19,Chinatown,Other,8.64
+SE3,Bakau,CC27,Labrador Park,Other,8.34
+SE3,Bakau,NE8,Farrer Park,Other,8.18
+SE3,Bakau,CC4/DT15,Promenade,Other,8.11
+SE3,Bakau,NE12/CC13,Serangoon,Other,7.86
+SE3,Bakau,DT17,Downtown,Other,7.14
+SE3,Bakau,NE18,Punggol Coast,Other,6.7
+SE3,Bakau,NE14,Hougang,Other,6.14
+SE3,Bakau,CC23,one-north,Other,6.07
+SE3,Bakau,CC10/DT26,MacPherson,Other,6.02
+SE3,Bakau,NS23,Somerset,Other,6.02
+SE3,Bakau,NE11,Woodleigh,Other,5.57
+SE3,Bakau,SW1,Cheng Lim,Within Sengkang,5.34
+SE3,Bakau,SE4,Kangkar,Within Sengkang,4.86
+SE3,Bakau,NE17/PTC,Punggol,Punggol,4.25
+SE3,Bakau,CC25,Haw Par Villa,Other,3.73
+SE3,Bakau,NS25/EW13,City Hall,Other,3.66
+SE3,Bakau,SW2,Farmway,Within Sengkang,3.59
+SE3,Bakau,CC17/TE9,Caldecott,Other,3.48
+SE3,Bakau,NE15,Buangkok,Other,3.32
+SE3,Bakau,DT28,Kaki Bukit,Other,3.16
+SE3,Bakau,CC3,Esplanade,Other,3.05
+SE3,Bakau,DT6,King Albert Park,Other,2.91
+SE3,Bakau,NS17/CC15,Bishan,Other,2.91
+SE3,Bakau,EW24/NS1,Jurong East,Other,2.77
+SE3,Bakau,CC34/DT16,Bayfront,Other,2.77
+SE3,Bakau,CC2,Bras Basah,Other,2.73
+SE3,Bakau,EW18,Redhill,Other,2.68
+SE3,Bakau,DT13,Rochor,Other,2.64
+SE3,Bakau,CC16,Marymount,Other,2.59
+SE3,Bakau,EW17,Tiong Bahru,Other,2.48
+SE3,Bakau,TE19,Shenton Way,Other,2.36
+SE3,Bakau,CC14,Lorong Chuan,Other,2.25
+SE3,Bakau,CC28,Telok Blangah,Other,2.23
+SE3,Bakau,SW6,Layar,Within Sengkang,2.2
+SE3,Bakau,NS19,Toa Payoh,Other,2.18
+SE3,Bakau,EW27,Boon Lay,Other,2.07
+SE3,Bakau,CC26,Pasir Panjang,Other,1.95
+SE3,Bakau,DT7,Sixth Avenue,Other,1.95
+SE3,Bakau,CC5,Nicoll Highway,Other,1.93
+SE3,Bakau,EW7,Eunos,Other,1.89
+SE3,Bakau,DT5,Beauty World,Other,1.89
+SE3,Bakau,CC21,Holland Village,Other,1.75
+SE3,Bakau,EW22,Dover,Other,1.66
+SE3,Bakau,DT8,Tan Kah Kee,Other,1.64
+SE3,Bakau,EW6,Kembangan,Other,1.59
+SE3,Bakau,CC6,Stadium,Other,1.57
+SE3,Bakau,PW7,Soo Teck,Punggol,1.52
+SE3,Bakau,NS18,Braddell,Other,1.5
+SE3,Bakau,TE12,Napier,Other,1.43
+SE3,Bakau,DT27,Ubi,Other,1.39
+SE3,Bakau,EW23,Clementi,Other,1.34
+SE3,Bakau,DT29,Bedok North,Other,1.32
+SE3,Bakau,TE18,Maxwell,Other,1.32
+SE3,Bakau,SW8,Renjong,Within Sengkang,1.3
+SE3,Bakau,DT2,Cashew,Other,1.27
+SE3,Bakau,CG1/DT35,Expo,Other,1.23
+SE3,Bakau,EW5,Bedok,Other,1.16
+SE3,Bakau,CC8,Dakota,Other,1.09
+SE3,Bakau,EW11,Lavender,Other,1.07
+SE3,Bakau,NS21/DT11,Newton,Other,1.05
+SE3,Bakau,TE15,Great World,Other,1.05
+SE3,Bakau,BP6/DT1,Bukit Panjang,Other,1.02
+SE3,Bakau,CC7,Mountbatten,Other,1.0
+SE3,Bakau,TE7,Bright Hill,Other,1.0
+SE3,Bakau,CC32,Prince Edward Road,Other,0.98
+SE3,Bakau,EW28,Pioneer,Other,0.95
+SE3,Bakau,TE16,Havelock,Other,0.93
+SE3,Bakau,EW19,Queenstown,Other,0.89
+SE3,Bakau,TE13,Orchard Boulevard,Other,0.89
+SE3,Bakau,CC19/DT9,Botanic Gardens,Other,0.86
+SE3,Bakau,NS15,Yio Chu Kang,Other,0.86
+SE3,Bakau,DT20,Fort Canning,Other,0.82
+SE3,Bakau,PW1,Sam Kee,Punggol,0.82
+SE3,Bakau,SW5,Fernvale,Within Sengkang,0.82
+SE3,Bakau,NS16,Ang Mo Kio,Other,0.66
+SE3,Bakau,NS3,Bukit Gombak,Other,0.64
+SE3,Bakau,EW2/DT32,Tampines,Other,0.59
+SE3,Bakau,SW3,Kupang,Within Sengkang,0.52
+SE3,Bakau,TE1,Woodlands North,Other,0.52
+SE3,Bakau,TE26,Marine Parade,Other,0.52
+SE3,Bakau,SW7,Tongkang,Within Sengkang,0.5
+SE3,Bakau,SW4,Thanggam,Within Sengkang,0.48
+SE3,Bakau,TE8,Upper Thomson,Other,0.48
+SE3,Bakau,TE3,Woodlands South,Other,0.43
+SE3,Bakau,DT21,Bencoolen,Other,0.41
+SE3,Bakau,EW20,Commonwealth,Other,0.32
+SE3,Bakau,NS2,Bukit Batok,Other,0.32
+SE3,Bakau,EW29,Joo Koon,Other,0.3
+SE3,Bakau,EW9,Aljunied,Other,0.27
+SE3,Bakau,NS7,Kranji,Other,0.27
+SE3,Bakau,PE6,Oasis,Punggol,0.27
+SE3,Bakau,CC12,Bartley,Other,0.25
+SE3,Bakau,EW30,Gul Circle,Other,0.25
+SE3,Bakau,EW32,Tuas West Road,Other,0.2
+SE3,Bakau,DT30,Bedok Reservoir,Other,0.2
+SE3,Bakau,PW4,Samudera,Punggol,0.2
+SE3,Bakau,CC20,Farrer Road,Other,0.18
+SE3,Bakau,NS28,Marina South Pier,Other,0.18
+SE3,Bakau,TE29,Bayshore,Other,0.18
+SE3,Bakau,DT10,Stevens,Other,0.14
+SE3,Bakau,DT23,Bendemeer,Other,0.14
+SE3,Bakau,EW3,Simei,Other,0.14
+SE3,Bakau,PE2,Meridian,Punggol,0.14
+SE3,Bakau,TE28,Siglap,Other,0.14
+SE3,Bakau,DT33,Tampines East,Other,0.11
+SE3,Bakau,EW4,Tanah Merah,Other,0.11
+SE3,Bakau,NS27/CC33/TE20,Marina Bay,Other,0.11
+SE3,Bakau,NS9/TE2,Woodlands,Other,0.11
+SE3,Bakau,DT3,Hillview,Other,0.09
+SE3,Bakau,EW26,Lakeside,Other,0.09
+SE3,Bakau,PE7,Damai,Punggol,0.09
+SE3,Bakau,DT22,Jalan Besar,Other,0.07
+SE3,Bakau,NS13,Yishun,Other,0.07
+SE3,Bakau,PE5,Kadaloor,Punggol,0.07
+SE3,Bakau,TE6,Mayflower,Other,0.07
+SE3,Bakau,DT31,Tampines West,Other,0.05
+SE3,Bakau,DT34,Upper Changi,Other,0.05
+SE3,Bakau,NS10,Admiralty,Other,0.05
+SE3,Bakau,NS4/BP1,Choa Chu Kang,Other,0.05
+SE3,Bakau,PE3,Coral Edge,Punggol,0.05
+SE3,Bakau,PW6,Sumang,Punggol,0.05
+SE3,Bakau,TE23,Tanjong Rhu,Other,0.05
+SE3,Bakau,CG2,Changi Airport,Other,0.02
+SE3,Bakau,DT4,Hume,Other,0.02
+SE3,Bakau,EW1,Pasir Ris,Other,0.02
+SE3,Bakau,EW25,Chinese Garden,Other,0.02
+SE3,Bakau,NS14,Khatib,Other,0.02
+SE3,Bakau,TE24,Katong Park,Other,0.02
+SE4,Kangkar,SE1,Compassvale,Within Sengkang,41.05
+SE4,Kangkar,NE16/STC,Sengkang,Within Sengkang,40.41
+SE4,Kangkar,SE5,Ranggung,Within Sengkang,26.39
+SE4,Kangkar,SE2,Rumbia,Within Sengkang,23.41
+SE4,Kangkar,NE9,Boon Keng,Other,15.82
+SE4,Kangkar,EW16/NE3/TE17,Outram Park,Other,15.34
+SE4,Kangkar,NE10,Potong Pasir,Other,13.5
+SE4,Kangkar,NE1/CC29,HarbourFront,Other,12.95
+SE4,Kangkar,EW14/NS26,Raffles Place,Other,11.41
+SE4,Kangkar,EW15,Tanjong Pagar,Other,11.36
+SE4,Kangkar,NE7/DT12,Little India,Other,10.82
+SE4,Kangkar,NE5,Clarke Quay,Other,8.7
+SE4,Kangkar,DT18,Telok Ayer,Other,8.61
+SE4,Kangkar,TE14/NS22,Orchard,Other,8.3
+SE4,Kangkar,NE18,Punggol Coast,Other,8.16
+SE4,Kangkar,SW1,Cheng Lim,Within Sengkang,8.11
+SE4,Kangkar,CC24,Kent Ridge,Other,7.73
+SE4,Kangkar,NE4/DT19,Chinatown,Other,7.57
+SE4,Kangkar,CC27,Labrador Park,Other,7.43
+SE4,Kangkar,NE12/CC13,Serangoon,Other,7.43
+SE4,Kangkar,DT17,Downtown,Other,7.2
+SE4,Kangkar,NS20,Novena,Other,6.73
+SE4,Kangkar,EW12/DT14,Bugis,Other,6.57
+SE4,Kangkar,EW8/CC9,Paya Lebar,Other,6.41
+SE4,Kangkar,NS24/NE6/CC1,Dhoby Ghaut,Other,6.36
+SE4,Kangkar,NE13,Kovan,Other,6.18
+SE4,Kangkar,EW21/CC22,Buona Vista,CBD,6.14
+SE4,Kangkar,NE8,Farrer Park,Other,5.61
+SE4,Kangkar,SE3,Bakau,Within Sengkang,5.5
+SE4,Kangkar,NE11,Woodleigh,Other,5.43
+SE4,Kangkar,CC23,one-north,Other,5.3
+SE4,Kangkar,NE17/PTC,Punggol,Punggol,5.23
+SE4,Kangkar,CC4/DT15,Promenade,Other,5.16
+SE4,Kangkar,CC3,Esplanade,Other,4.73
+SE4,Kangkar,CC11,Tai Seng,Other,4.2
+SE4,Kangkar,NS23,Somerset,Other,3.86
+SE4,Kangkar,EW24/NS1,Jurong East,Other,3.8
+SE4,Kangkar,NS25/EW13,City Hall,Other,3.45
+SE4,Kangkar,CC26,Pasir Panjang,Other,3.36
+SE4,Kangkar,EW5,Bedok,Other,3.23
+SE4,Kangkar,CC2,Bras Basah,Other,3.16
+SE4,Kangkar,DT6,King Albert Park,Other,2.93
+SE4,Kangkar,NS19,Toa Payoh,Other,2.84
+SE4,Kangkar,NE14,Hougang,Other,2.7
+SE4,Kangkar,CC5,Nicoll Highway,Other,2.64
+SE4,Kangkar,CC17/TE9,Caldecott,Other,2.61
+SE4,Kangkar,CC10/DT26,MacPherson,Other,2.48
+SE4,Kangkar,NS21/DT11,Newton,Other,2.25
+SE4,Kangkar,SW2,Farmway,Within Sengkang,2.16
+SE4,Kangkar,SW6,Layar,Within Sengkang,2.11
+SE4,Kangkar,NS17/CC15,Bishan,Other,2.09
+SE4,Kangkar,CC25,Haw Par Villa,Other,2.07
+SE4,Kangkar,CC16,Marymount,Other,2.05
+SE4,Kangkar,CC28,Telok Blangah,Other,1.98
+SE4,Kangkar,TE15,Great World,Other,1.95
+SE4,Kangkar,TE19,Shenton Way,Other,1.84
+SE4,Kangkar,CC34/DT16,Bayfront,Other,1.77
+SE4,Kangkar,DT13,Rochor,Other,1.77
+SE4,Kangkar,SW5,Fernvale,Within Sengkang,1.7
+SE4,Kangkar,EW17,Tiong Bahru,Other,1.64
+SE4,Kangkar,NE15,Buangkok,Other,1.64
+SE4,Kangkar,EW18,Redhill,Other,1.61
+SE4,Kangkar,EW20,Commonwealth,Other,1.59
+SE4,Kangkar,EW27,Boon Lay,Other,1.45
+SE4,Kangkar,EW22,Dover,Other,1.39
+SE4,Kangkar,CC14,Lorong Chuan,Other,1.36
+SE4,Kangkar,EW7,Eunos,Other,1.32
+SE4,Kangkar,PW1,Sam Kee,Punggol,1.32
+SE4,Kangkar,DT27,Ubi,Other,1.27
+SE4,Kangkar,CG1/DT35,Expo,Other,1.23
+SE4,Kangkar,EW29,Joo Koon,Other,1.23
+SE4,Kangkar,PE7,Damai,Punggol,1.23
+SE4,Kangkar,PW3,Punggol Point,Punggol,1.23
+SE4,Kangkar,TE12,Napier,Other,1.23
+SE4,Kangkar,NS16,Ang Mo Kio,Other,1.2
+SE4,Kangkar,NS18,Braddell,Other,1.2
+SE4,Kangkar,DT8,Tan Kah Kee,Other,1.14
+SE4,Kangkar,CC8,Dakota,Other,1.09
+SE4,Kangkar,NS11,Sembawang,Other,1.09
+SE4,Kangkar,DT5,Beauty World,Other,1.02
+SE4,Kangkar,SW3,Kupang,Within Sengkang,1.0
+SE4,Kangkar,PW7,Soo Teck,Punggol,0.98
+SE4,Kangkar,EW9,Aljunied,Other,0.93
+SE4,Kangkar,NS15,Yio Chu Kang,Other,0.82
+SE4,Kangkar,DT2,Cashew,Other,0.8
+SE4,Kangkar,PE6,Oasis,Punggol,0.8
+SE4,Kangkar,TE7,Bright Hill,Other,0.8
+SE4,Kangkar,EW23,Clementi,Other,0.75
+SE4,Kangkar,EW32,Tuas West Road,Other,0.73
+SE4,Kangkar,SW4,Thanggam,Within Sengkang,0.73
+SE4,Kangkar,DT20,Fort Canning,Other,0.7
+SE4,Kangkar,DT10,Stevens,Other,0.7
+SE4,Kangkar,PW4,Samudera,Punggol,0.7
+SE4,Kangkar,BP6/DT1,Bukit Panjang,Other,0.68
+SE4,Kangkar,CC6,Stadium,Other,0.66
+SE4,Kangkar,DT33,Tampines East,Other,0.64
+SE4,Kangkar,PE5,Kadaloor,Punggol,0.64
+SE4,Kangkar,EW28,Pioneer,Other,0.61
+SE4,Kangkar,SW7,Tongkang,Within Sengkang,0.57
+SE4,Kangkar,TE16,Havelock,Other,0.57
+SE4,Kangkar,NS14,Khatib,Other,0.55
+SE4,Kangkar,TE8,Upper Thomson,Other,0.52
+SE4,Kangkar,DT21,Bencoolen,Other,0.5
+SE4,Kangkar,DT7,Sixth Avenue,Other,0.5
+SE4,Kangkar,CC7,Mountbatten,Other,0.48
+SE4,Kangkar,PW5,Nibong,Punggol,0.48
+SE4,Kangkar,PW6,Sumang,Punggol,0.48
+SE4,Kangkar,EW6,Kembangan,Other,0.45
+SE4,Kangkar,SW8,Renjong,Within Sengkang,0.45
+SE4,Kangkar,EW4,Tanah Merah,Other,0.43
+SE4,Kangkar,CC21,Holland Village,Other,0.43
+SE4,Kangkar,DT3,Hillview,Other,0.41
+SE4,Kangkar,EW26,Lakeside,Other,0.41
+SE4,Kangkar,CC19/DT9,Botanic Gardens,Other,0.39
+SE4,Kangkar,EW33,Tuas Link,Other,0.34
+SE4,Kangkar,NS4/BP1,Choa Chu Kang,Other,0.32
+SE4,Kangkar,TE18,Maxwell,Other,0.32
+SE4,Kangkar,TE13,Orchard Boulevard,Other,0.3
+SE4,Kangkar,CC32,Prince Edward Road,Other,0.27
+SE4,Kangkar,DT29,Bedok North,Other,0.27
+SE4,Kangkar,NS10,Admiralty,Other,0.27
+SE4,Kangkar,TE1,Woodlands North,Other,0.27
+SE4,Kangkar,DT28,Kaki Bukit,Other,0.25
+SE4,Kangkar,EW31,Tuas Crescent,Other,0.25
+SE4,Kangkar,DT23,Bendemeer,Other,0.2
+SE4,Kangkar,PE3,Coral Edge,Punggol,0.2
+SE4,Kangkar,EW11,Lavender,Other,0.2
+SE4,Kangkar,DT22,Jalan Besar,Other,0.18
+SE4,Kangkar,EW2/DT32,Tampines,Other,0.18
+SE4,Kangkar,NS7,Kranji,Other,0.18
+SE4,Kangkar,NS13,Yishun,Other,0.16
+SE4,Kangkar,CC12,Bartley,Other,0.14
+SE4,Kangkar,NS27/CC33/TE20,Marina Bay,Other,0.14
+SE4,Kangkar,NS9/TE2,Woodlands,Other,0.11
+SE4,Kangkar,DT24,Geylang Bahru,Other,0.11
+SE4,Kangkar,EW19,Queenstown,Other,0.11
+SE4,Kangkar,TE6,Mayflower,Other,0.11
+SE4,Kangkar,CC20,Farrer Road,Other,0.09
+SE4,Kangkar,TE22,Gardens by the Bay,Other,0.09
+SE4,Kangkar,DT25,Mattar,Other,0.07
+SE4,Kangkar,DT30,Bedok Reservoir,Other,0.07
+SE4,Kangkar,EW25,Chinese Garden,Other,0.07
+SE4,Kangkar,EW30,Gul Circle,Other,0.07
+SE4,Kangkar,DT4,Hume,Other,0.05
+SE4,Kangkar,PE1,Cove,Punggol,0.05
+SE4,Kangkar,TE11,Stevens,Other,0.05
+SE4,Kangkar,TE28,Siglap,Other,0.05
+SE4,Kangkar,CG2,Changi Airport,Other,0.02
+SE4,Kangkar,DT31,Tampines West,Other,0.02
+SE4,Kangkar,DT34,Upper Changi,Other,0.02
+SE4,Kangkar,EW3,Simei,Other,0.02
+SE4,Kangkar,NS2,Bukit Batok,Other,0.02
+SE4,Kangkar,NS28,Marina South Pier,Other,0.02
+SE4,Kangkar,TE27,Marine Terrace,Other,0.02
+SE4,Kangkar,TE29,Bayshore,Other,0.02
+SE4,Kangkar,TE3,Woodlands South,Other,0.02
+SE5,Ranggung,NE16/STC,Sengkang,Within Sengkang,43.75
+SE5,Ranggung,NE10,Potong Pasir,Other,14.89
+SE5,Ranggung,NE1/CC29,HarbourFront,Other,12.32
+SE5,Ranggung,EW14/NS26,Raffles Place,Other,12.23
+SE5,Ranggung,NE9,Boon Keng,Other,11.34
+SE5,Ranggung,SE4,Kangkar,Within Sengkang,10.66
+SE5,Ranggung,SW1,Cheng Lim,Within Sengkang,10.09
+SE5,Ranggung,NE17/PTC,Punggol,Punggol,9.27
+SE5,Ranggung,EW16/NE3/TE17,Outram Park,Other,9.25
+SE5,Ranggung,SE3,Bakau,Within Sengkang,9.16
+SE5,Ranggung,SE2,Rumbia,Within Sengkang,8.95
+SE5,Ranggung,SE1,Compassvale,Within Sengkang,8.57
+SE5,Ranggung,NE18,Punggol Coast,Other,8.36
+SE5,Ranggung,CC11,Tai Seng,Other,8.34
+SE5,Ranggung,EW15,Tanjong Pagar,Other,8.05
+SE5,Ranggung,CC24,Kent Ridge,Other,8.02
+SE5,Ranggung,DT17,Downtown,Other,7.89
+SE5,Ranggung,NS20,Novena,Other,7.73
+SE5,Ranggung,NE7/DT12,Little India,Other,7.45
+SE5,Ranggung,NE5,Clarke Quay,Other,6.84
+SE5,Ranggung,TE14/NS22,Orchard,Other,6.82
+SE5,Ranggung,NE4/DT19,Chinatown,Other,6.77
+SE5,Ranggung,EW12/DT14,Bugis,Other,6.59
+SE5,Ranggung,EW8/CC9,Paya Lebar,Other,6.5
+SE5,Ranggung,NE8,Farrer Park,Other,6.2
+SE5,Ranggung,NE11,Woodleigh,Other,5.95
+SE5,Ranggung,CC27,Labrador Park,Other,5.8
+SE5,Ranggung,DT18,Telok Ayer,Other,5.14
+SE5,Ranggung,CC10/DT26,MacPherson,Other,4.75
+SE5,Ranggung,NE13,Kovan,Other,4.64
+SE5,Ranggung,SW2,Farmway,Within Sengkang,4.48
+SE5,Ranggung,NE12/CC13,Serangoon,Other,4.41
+SE5,Ranggung,NS24/NE6/CC1,Dhoby Ghaut,Other,4.36
+SE5,Ranggung,CC4/DT15,Promenade,Other,4.14
+SE5,Ranggung,EW21/CC22,Buona Vista,CBD,3.36
+SE5,Ranggung,SW5,Fernvale,Within Sengkang,3.36
+SE5,Ranggung,NS23,Somerset,Other,3.2
+SE5,Ranggung,CC23,one-north,Other,3.09
+SE5,Ranggung,EW24/NS1,Jurong East,Other,2.98
+SE5,Ranggung,CC3,Esplanade,Other,2.84
+SE5,Ranggung,SW4,Thanggam,Within Sengkang,2.7
+SE5,Ranggung,NS25/EW13,City Hall,Other,2.66
+SE5,Ranggung,CC34/DT16,Bayfront,Other,2.48
+SE5,Ranggung,CC2,Bras Basah,Other,2.39
+SE5,Ranggung,TE19,Shenton Way,Other,2.25
+SE5,Ranggung,NS19,Toa Payoh,Other,2.2
+SE5,Ranggung,DT27,Ubi,Other,2.05
+SE5,Ranggung,EW17,Tiong Bahru,Other,1.95
+SE5,Ranggung,EW18,Redhill,Other,1.86
+SE5,Ranggung,NS17/CC15,Bishan,Other,1.82
+SE5,Ranggung,PE6,Oasis,Punggol,1.77
+SE5,Ranggung,EW23,Clementi,Other,1.73
+SE5,Ranggung,NE14,Hougang,Other,1.7
+SE5,Ranggung,SW3,Kupang,Within Sengkang,1.64
+SE5,Ranggung,CC26,Pasir Panjang,Other,1.61
+SE5,Ranggung,SW6,Layar,Within Sengkang,1.61
+SE5,Ranggung,NS21/DT11,Newton,Other,1.59
+SE5,Ranggung,CC16,Marymount,Other,1.45
+SE5,Ranggung,DT28,Kaki Bukit,Other,1.45
+SE5,Ranggung,CC5,Nicoll Highway,Other,1.39
+SE5,Ranggung,NS15,Yio Chu Kang,Other,1.39
+SE5,Ranggung,EW27,Boon Lay,Other,1.36
+SE5,Ranggung,DT13,Rochor,Other,1.3
+SE5,Ranggung,TE15,Great World,Other,1.3
+SE5,Ranggung,EW22,Dover,Other,1.23
+SE5,Ranggung,PE7,Damai,Punggol,1.23
+SE5,Ranggung,PW1,Sam Kee,Punggol,1.2
+SE5,Ranggung,EW5,Bedok,Other,1.18
+SE5,Ranggung,NS18,Braddell,Other,1.14
+SE5,Ranggung,CG1/DT35,Expo,Other,1.14
+SE5,Ranggung,PW7,Soo Teck,Punggol,1.14
+SE5,Ranggung,DT6,King Albert Park,Other,1.11
+SE5,Ranggung,CC28,Telok Blangah,Other,1.09
+SE5,Ranggung,CC8,Dakota,Other,1.05
+SE5,Ranggung,TE12,Napier,Other,1.05
+SE5,Ranggung,PE2,Meridian,Punggol,0.95
+SE5,Ranggung,NS13,Yishun,Other,0.95
+SE5,Ranggung,NE15,Buangkok,Other,0.93
+SE5,Ranggung,EW20,Commonwealth,Other,0.91
+SE5,Ranggung,DT8,Tan Kah Kee,Other,0.86
+SE5,Ranggung,PE3,Coral Edge,Punggol,0.86
+SE5,Ranggung,PW4,Samudera,Punggol,0.84
+SE5,Ranggung,CC6,Stadium,Other,0.77
+SE5,Ranggung,EW7,Eunos,Other,0.77
+SE5,Ranggung,CC17/TE9,Caldecott,Other,0.73
+SE5,Ranggung,EW29,Joo Koon,Other,0.73
+SE5,Ranggung,BP6/DT1,Bukit Panjang,Other,0.68
+SE5,Ranggung,EW26,Lakeside,Other,0.66
+SE5,Ranggung,EW4,Tanah Merah,Other,0.66
+SE5,Ranggung,SW8,Renjong,Within Sengkang,0.61
+SE5,Ranggung,DT20,Fort Canning,Other,0.61
+SE5,Ranggung,DT29,Bedok North,Other,0.59
+SE5,Ranggung,NS10,Admiralty,Other,0.59
+SE5,Ranggung,CC7,Mountbatten,Other,0.59
+SE5,Ranggung,DT21,Bencoolen,Other,0.57
+SE5,Ranggung,DT7,Sixth Avenue,Other,0.55
+SE5,Ranggung,EW28,Pioneer,Other,0.55
+SE5,Ranggung,EW6,Kembangan,Other,0.52
+SE5,Ranggung,NS11,Sembawang,Other,0.5
+SE5,Ranggung,PE5,Kadaloor,Punggol,0.5
+SE5,Ranggung,DT5,Beauty World,Other,0.48
+SE5,Ranggung,SW7,Tongkang,Within Sengkang,0.45
+SE5,Ranggung,CC12,Bartley,Other,0.41
+SE5,Ranggung,CC32,Prince Edward Road,Other,0.41
+SE5,Ranggung,NS27/CC33/TE20,Marina Bay,Other,0.41
+SE5,Ranggung,CC20,Farrer Road,Other,0.39
+SE5,Ranggung,CC25,Haw Par Villa,Other,0.39
+SE5,Ranggung,CG2,Changi Airport,Other,0.39
+SE5,Ranggung,DT2,Cashew,Other,0.39
+SE5,Ranggung,NS7,Kranji,Other,0.39
+SE5,Ranggung,PW6,Sumang,Punggol,0.39
+SE5,Ranggung,EW9,Aljunied,Other,0.32
+SE5,Ranggung,NS9/TE2,Woodlands,Other,0.32
+SE5,Ranggung,TE7,Bright Hill,Other,0.32
+SE5,Ranggung,CC19/DT9,Botanic Gardens,Other,0.3
+SE5,Ranggung,TE27,Marine Terrace,Other,0.3
+SE5,Ranggung,NS16,Ang Mo Kio,Other,0.27
+SE5,Ranggung,TE8,Upper Thomson,Other,0.27
+SE5,Ranggung,DT22,Jalan Besar,Other,0.25
+SE5,Ranggung,NS28,Marina South Pier,Other,0.25
+SE5,Ranggung,TE5,Lentor,Other,0.25
+SE5,Ranggung,PW5,Nibong,Punggol,0.23
+SE5,Ranggung,TE18,Maxwell,Other,0.23
+SE5,Ranggung,EW11,Lavender,Other,0.2
+SE5,Ranggung,DT3,Hillview,Other,0.2
+SE5,Ranggung,DT4,Hume,Other,0.2
+SE5,Ranggung,DT30,Bedok Reservoir,Other,0.18
+SE5,Ranggung,NS5,Yew Tee,Other,0.18
+SE5,Ranggung,TE13,Orchard Boulevard,Other,0.18
+SE5,Ranggung,CC31,Cantonment,Other,0.16
+SE5,Ranggung,NS14,Khatib,Other,0.16
+SE5,Ranggung,TE1,Woodlands North,Other,0.16
+SE5,Ranggung,CC14,Lorong Chuan,Other,0.14
+SE5,Ranggung,CC21,Holland Village,Other,0.14
+SE5,Ranggung,TE16,Havelock,Other,0.11
+SE5,Ranggung,DT24,Geylang Bahru,Other,0.11
+SE5,Ranggung,PE1,Cove,Punggol,0.11
+SE5,Ranggung,DT23,Bendemeer,Other,0.09
+SE5,Ranggung,EW10,Kallang,Other,0.09
+SE5,Ranggung,EW19,Queenstown,Other,0.09
+SE5,Ranggung,NS8,Marsiling,Other,0.09
+SE5,Ranggung,DT10,Stevens,Other,0.07
+SE5,Ranggung,DT33,Tampines East,Other,0.05
+SE5,Ranggung,EW25,Chinese Garden,Other,0.05
+SE5,Ranggung,EW33,Tuas Link,Other,0.05
+SE5,Ranggung,NS4/BP1,Choa Chu Kang,Other,0.05
+SE5,Ranggung,TE11,Stevens,Other,0.05
+SE5,Ranggung,TE26,Marine Parade,Other,0.05
+SE5,Ranggung,DT31,Tampines West,Other,0.02
+SE5,Ranggung,EW2/DT32,Tampines,Other,0.02
+SE5,Ranggung,NS3,Bukit Gombak,Other,0.02
+SE5,Ranggung,PE4,Riviera,Punggol,0.02
+SE5,Ranggung,PW3,Punggol Point,Punggol,0.02
+SW1,Cheng Lim,EW14/NS26,Raffles Place,Other,10.23
+SW1,Cheng Lim,SW5,Fernvale,Within Sengkang,10.14
+SW1,Cheng Lim,NE16/STC,Sengkang,Within Sengkang,9.18
+SW1,Cheng Lim,SW4,Thanggam,Within Sengkang,7.84
+SW1,Cheng Lim,SW3,Kupang,Within Sengkang,7.36
+SW1,Cheng Lim,EW15,Tanjong Pagar,Other,6.32
+SW1,Cheng Lim,EW16/NE3/TE17,Outram Park,Other,5.98
+SW1,Cheng Lim,SW6,Layar,Within Sengkang,5.82
+SW1,Cheng Lim,NE12/CC13,Serangoon,Other,5.7
+SW1,Cheng Lim,DT17,Downtown,Other,5.64
+SW1,Cheng Lim,NE14,Hougang,Other,5.39
+SW1,Cheng Lim,DT18,Telok Ayer,Other,5.07
+SW1,Cheng Lim,NE5,Clarke Quay,Other,4.95
+SW1,Cheng Lim,NE1/CC29,HarbourFront,Other,4.93
+SW1,Cheng Lim,NE10,Potong Pasir,Other,4.84
+SW1,Cheng Lim,SE5,Ranggung,Within Sengkang,4.64
+SW1,Cheng Lim,NE9,Boon Keng,Other,4.59
+SW1,Cheng Lim,SW2,Farmway,Within Sengkang,4.52
+SW1,Cheng Lim,EW8/CC9,Paya Lebar,Other,4.45
+SW1,Cheng Lim,NE7/DT12,Little India,Other,4.32
+SW1,Cheng Lim,CC23,one-north,Other,4.27
+SW1,Cheng Lim,NE13,Kovan,Other,4.2
+SW1,Cheng Lim,EW21/CC22,Buona Vista,CBD,3.98
+SW1,Cheng Lim,CC11,Tai Seng,Other,3.64
+SW1,Cheng Lim,CC27,Labrador Park,Other,3.34
+SW1,Cheng Lim,EW12/DT14,Bugis,Other,3.34
+SW1,Cheng Lim,NE8,Farrer Park,Other,3.09
+SW1,Cheng Lim,SW7,Tongkang,Within Sengkang,3.02
+SW1,Cheng Lim,NE11,Woodleigh,Other,2.91
+SW1,Cheng Lim,TE14/NS22,Orchard,Other,2.8
+SW1,Cheng Lim,NS24/NE6/CC1,Dhoby Ghaut,Other,2.75
+SW1,Cheng Lim,NS20,Novena,Other,2.66
+SW1,Cheng Lim,SW8,Renjong,Within Sengkang,2.66
+SW1,Cheng Lim,NE18,Punggol Coast,Other,2.5
+SW1,Cheng Lim,NE17/PTC,Punggol,Punggol,2.34
+SW1,Cheng Lim,CC4/DT15,Promenade,Other,2.3
+SW1,Cheng Lim,CC24,Kent Ridge,Other,2.25
+SW1,Cheng Lim,SE1,Compassvale,Within Sengkang,2.2
+SW1,Cheng Lim,SE4,Kangkar,Within Sengkang,2.11
+SW1,Cheng Lim,NS19,Toa Payoh,Other,2.09
+SW1,Cheng Lim,NE15,Buangkok,Other,1.86
+SW1,Cheng Lim,NS23,Somerset,Other,1.73
+SW1,Cheng Lim,CC3,Esplanade,Other,1.7
+SW1,Cheng Lim,EW24/NS1,Jurong East,Other,1.7
+SW1,Cheng Lim,CC17/TE9,Caldecott,Other,1.64
+SW1,Cheng Lim,NE4/DT19,Chinatown,Other,1.61
+SW1,Cheng Lim,SE2,Rumbia,Within Sengkang,1.61
+SW1,Cheng Lim,CC26,Pasir Panjang,Other,1.55
+SW1,Cheng Lim,DT8,Tan Kah Kee,Other,1.45
+SW1,Cheng Lim,EW18,Redhill,Other,1.43
+SW1,Cheng Lim,CC14,Lorong Chuan,Other,1.41
+SW1,Cheng Lim,NS25/EW13,City Hall,Other,1.41
+SW1,Cheng Lim,SE3,Bakau,Within Sengkang,1.36
+SW1,Cheng Lim,CC7,Mountbatten,Other,1.32
+SW1,Cheng Lim,CC10/DT26,MacPherson,Other,1.3
+SW1,Cheng Lim,CC12,Bartley,Other,1.14
+SW1,Cheng Lim,NS15,Yio Chu Kang,Other,1.11
+SW1,Cheng Lim,DT27,Ubi,Other,1.09
+SW1,Cheng Lim,PE6,Oasis,Punggol,1.09
+SW1,Cheng Lim,CC34/DT16,Bayfront,Other,1.07
+SW1,Cheng Lim,CC2,Bras Basah,Other,0.95
+SW1,Cheng Lim,EW22,Dover,Other,0.91
+SW1,Cheng Lim,NS17/CC15,Bishan,Other,0.91
+SW1,Cheng Lim,DT7,Sixth Avenue,Other,0.89
+SW1,Cheng Lim,NS18,Braddell,Other,0.89
+SW1,Cheng Lim,TE16,Havelock,Other,0.86
+SW1,Cheng Lim,EW11,Lavender,Other,0.82
+SW1,Cheng Lim,DT6,King Albert Park,Other,0.8
+SW1,Cheng Lim,DT2,Cashew,Other,0.77
+SW1,Cheng Lim,NS16,Ang Mo Kio,Other,0.77
+SW1,Cheng Lim,NS21/DT11,Newton,Other,0.77
+SW1,Cheng Lim,CC21,Holland Village,Other,0.75
+SW1,Cheng Lim,CC16,Marymount,Other,0.73
+SW1,Cheng Lim,BP6/DT1,Bukit Panjang,Other,0.66
+SW1,Cheng Lim,EW17,Tiong Bahru,Other,0.64
+SW1,Cheng Lim,EW23,Clementi,Other,0.61
+SW1,Cheng Lim,CC28,Telok Blangah,Other,0.59
+SW1,Cheng Lim,TE15,Great World,Other,0.48
+SW1,Cheng Lim,EW28,Pioneer,Other,0.45
+SW1,Cheng Lim,CC25,Haw Par Villa,Other,0.43
+SW1,Cheng Lim,PE1,Cove,Punggol,0.43
+SW1,Cheng Lim,EW5,Bedok,Other,0.36
+SW1,Cheng Lim,EW6,Kembangan,Other,0.36
+SW1,Cheng Lim,EW27,Boon Lay,Other,0.36
+SW1,Cheng Lim,DT28,Kaki Bukit,Other,0.34
+SW1,Cheng Lim,EW9,Aljunied,Other,0.34
+SW1,Cheng Lim,CC19/DT9,Botanic Gardens,Other,0.32
+SW1,Cheng Lim,CG1/DT35,Expo,Other,0.32
+SW1,Cheng Lim,PE5,Kadaloor,Punggol,0.32
+SW1,Cheng Lim,CC6,Stadium,Other,0.3
+SW1,Cheng Lim,DT13,Rochor,Other,0.3
+SW1,Cheng Lim,NS27/CC33/TE20,Marina Bay,Other,0.3
+SW1,Cheng Lim,EW20,Commonwealth,Other,0.27
+SW1,Cheng Lim,NS11,Sembawang,Other,0.25
+SW1,Cheng Lim,TE19,Shenton Way,Other,0.23
+SW1,Cheng Lim,TE18,Maxwell,Other,0.2
+SW1,Cheng Lim,DT20,Fort Canning,Other,0.18
+SW1,Cheng Lim,DT33,Tampines East,Other,0.18
+SW1,Cheng Lim,PE3,Coral Edge,Punggol,0.18
+SW1,Cheng Lim,CC5,Nicoll Highway,Other,0.16
+SW1,Cheng Lim,DT5,Beauty World,Other,0.16
+SW1,Cheng Lim,EW33,Tuas Link,Other,0.16
+SW1,Cheng Lim,EW7,Eunos,Other,0.16
+SW1,Cheng Lim,CC8,Dakota,Other,0.14
+SW1,Cheng Lim,PE7,Damai,Punggol,0.14
+SW1,Cheng Lim,TE12,Napier,Other,0.14
+SW1,Cheng Lim,TE13,Orchard Boulevard,Other,0.14
+SW1,Cheng Lim,TE6,Mayflower,Other,0.11
+SW1,Cheng Lim,NS9/TE2,Woodlands,Other,0.11
+SW1,Cheng Lim,EW19,Queenstown,Other,0.09
+SW1,Cheng Lim,EW2/DT32,Tampines,Other,0.09
+SW1,Cheng Lim,EW26,Lakeside,Other,0.09
+SW1,Cheng Lim,PW1,Sam Kee,Punggol,0.07
+SW1,Cheng Lim,TE3,Woodlands South,Other,0.07
+SW1,Cheng Lim,CC32,Prince Edward Road,Other,0.05
+SW1,Cheng Lim,DT10,Stevens,Other,0.05
+SW1,Cheng Lim,EW1,Pasir Ris,Other,0.05
+SW1,Cheng Lim,EW4,Tanah Merah,Other,0.05
+SW1,Cheng Lim,NS13,Yishun,Other,0.05
+SW1,Cheng Lim,NS14,Khatib,Other,0.05
+SW1,Cheng Lim,CC20,Farrer Road,Other,0.02
+SW1,Cheng Lim,DT23,Bendemeer,Other,0.02
+SW1,Cheng Lim,DT30,Bedok Reservoir,Other,0.02
+SW1,Cheng Lim,NS10,Admiralty,Other,0.02
+SW1,Cheng Lim,NS28,Marina South Pier,Other,0.02
+SW1,Cheng Lim,NS3,Bukit Gombak,Other,0.02
+SW1,Cheng Lim,NS4/BP1,Choa Chu Kang,Other,0.02
+SW1,Cheng Lim,NS7,Kranji,Other,0.02
+SW1,Cheng Lim,NS8,Marsiling,Other,0.02
+SW1,Cheng Lim,PE2,Meridian,Punggol,0.02
+SW1,Cheng Lim,PE4,Riviera,Punggol,0.02
+SW1,Cheng Lim,PW4,Samudera,Punggol,0.02
+SW1,Cheng Lim,PW5,Nibong,Punggol,0.02
+SW1,Cheng Lim,PW6,Sumang,Punggol,0.02
+SW1,Cheng Lim,PW7,Soo Teck,Punggol,0.02
+SW1,Cheng Lim,TE11,Stevens,Other,0.02
+SW1,Cheng Lim,TE25,Tanjong Katong,Other,0.02
+SW1,Cheng Lim,TE26,Marine Parade,Other,0.02
+SW1,Cheng Lim,TE4,Springleaf,Other,0.02
+SW1,Cheng Lim,TE5,Lentor,Other,0.02
+SW2,Farmway,NE16/STC,Sengkang,Within Sengkang,24.91
+SW2,Farmway,SW3,Kupang,Within Sengkang,20.05
+SW2,Farmway,EW14/NS26,Raffles Place,Other,17.86
+SW2,Farmway,SW5,Fernvale,Within Sengkang,16.66
+SW2,Farmway,NE9,Boon Keng,Other,16.61
+SW2,Farmway,NE1/CC29,HarbourFront,Other,14.3
+SW2,Farmway,EW16/NE3/TE17,Outram Park,Other,13.5
+SW2,Farmway,SW6,Layar,Within Sengkang,13.09
+SW2,Farmway,NE14,Hougang,Other,11.89
+SW2,Farmway,DT17,Downtown,Other,10.93
+SW2,Farmway,NE12/CC13,Serangoon,Other,10.89
+SW2,Farmway,NE13,Kovan,Other,10.55
+SW2,Farmway,NE7/DT12,Little India,Other,10.5
+SW2,Farmway,SE1,Compassvale,Within Sengkang,9.73
+SW2,Farmway,NS20,Novena,Other,9.68
+SW2,Farmway,EW15,Tanjong Pagar,Other,9.57
+SW2,Farmway,DT18,Telok Ayer,Other,9.52
+SW2,Farmway,CC11,Tai Seng,Other,9.41
+SW2,Farmway,NE10,Potong Pasir,Other,9.32
+SW2,Farmway,CC24,Kent Ridge,Other,8.66
+SW2,Farmway,EW8/CC9,Paya Lebar,Other,8.02
+SW2,Farmway,EW21/CC22,Buona Vista,CBD,7.89
+SW2,Farmway,TE14/NS22,Orchard,Other,7.86
+SW2,Farmway,NE5,Clarke Quay,Other,7.84
+SW2,Farmway,NE8,Farrer Park,Other,7.8
+SW2,Farmway,SE5,Ranggung,Within Sengkang,7.09
+SW2,Farmway,NE4/DT19,Chinatown,Other,7.07
+SW2,Farmway,NE17/PTC,Punggol,Punggol,6.98
+SW2,Farmway,EW12/DT14,Bugis,Other,6.93
+SW2,Farmway,SW4,Thanggam,Within Sengkang,6.93
+SW2,Farmway,CC27,Labrador Park,Other,6.77
+SW2,Farmway,NE11,Woodleigh,Other,6.66
+SW2,Farmway,CC23,one-north,Other,6.32
+SW2,Farmway,NS24/NE6/CC1,Dhoby Ghaut,Other,6.25
+SW2,Farmway,NE18,Punggol Coast,Other,6.14
+SW2,Farmway,EW24/NS1,Jurong East,Other,6.07
+SW2,Farmway,CC10/DT26,MacPherson,Other,5.89
+SW2,Farmway,CC4/DT15,Promenade,Other,5.89
+SW2,Farmway,NS23,Somerset,Other,4.36
+SW2,Farmway,CC3,Esplanade,Other,4.32
+SW2,Farmway,SW1,Cheng Lim,Within Sengkang,4.07
+SW2,Farmway,NS25/EW13,City Hall,Other,3.66
+SW2,Farmway,SW8,Renjong,Within Sengkang,3.55
+SW2,Farmway,DT6,King Albert Park,Other,3.18
+SW2,Farmway,EW18,Redhill,Other,3.09
+SW2,Farmway,CC2,Bras Basah,Other,3.02
+SW2,Farmway,SE4,Kangkar,Within Sengkang,2.86
+SW2,Farmway,CC26,Pasir Panjang,Other,2.8
+SW2,Farmway,EW17,Tiong Bahru,Other,2.8
+SW2,Farmway,CC14,Lorong Chuan,Other,2.75
+SW2,Farmway,EW22,Dover,Other,2.66
+SW2,Farmway,EW27,Boon Lay,Other,2.55
+SW2,Farmway,CC16,Marymount,Other,2.48
+SW2,Farmway,CC17/TE9,Caldecott,Other,2.39
+SW2,Farmway,TE19,Shenton Way,Other,2.39
+SW2,Farmway,EW5,Bedok,Other,2.36
+SW2,Farmway,SE2,Rumbia,Within Sengkang,2.27
+SW2,Farmway,NE15,Buangkok,Other,2.18
+SW2,Farmway,NS17/CC15,Bishan,Other,1.95
+SW2,Farmway,PE6,Oasis,Punggol,1.91
+SW2,Farmway,CC28,Telok Blangah,Other,1.84
+SW2,Farmway,CC25,Haw Par Villa,Other,1.77
+SW2,Farmway,CC34/DT16,Bayfront,Other,1.7
+SW2,Farmway,NS19,Toa Payoh,Other,1.61
+SW2,Farmway,SW7,Tongkang,Within Sengkang,1.57
+SW2,Farmway,DT28,Kaki Bukit,Other,1.55
+SW2,Farmway,EW23,Clementi,Other,1.52
+SW2,Farmway,NS18,Braddell,Other,1.52
+SW2,Farmway,CC7,Mountbatten,Other,1.41
+SW2,Farmway,DT27,Ubi,Other,1.41
+SW2,Farmway,EW19,Queenstown,Other,1.41
+SW2,Farmway,PE2,Meridian,Punggol,1.34
+SW2,Farmway,CC12,Bartley,Other,1.32
+SW2,Farmway,EW20,Commonwealth,Other,1.32
+SW2,Farmway,DT13,Rochor,Other,1.27
+SW2,Farmway,CC8,Dakota,Other,1.25
+SW2,Farmway,PE3,Coral Edge,Punggol,1.25
+SW2,Farmway,TE12,Napier,Other,1.25
+SW2,Farmway,CC21,Holland Village,Other,1.14
+SW2,Farmway,TE15,Great World,Other,1.11
+SW2,Farmway,DT34,Upper Changi,Other,1.11
+SW2,Farmway,CC32,Prince Edward Road,Other,1.07
+SW2,Farmway,NS21/DT11,Newton,Other,0.98
+SW2,Farmway,EW7,Eunos,Other,0.93
+SW2,Farmway,DT4,Hume,Other,0.93
+SW2,Farmway,TE7,Bright Hill,Other,0.93
+SW2,Farmway,DT5,Beauty World,Other,0.89
+SW2,Farmway,BP6/DT1,Bukit Panjang,Other,0.89
+SW2,Farmway,CG1/DT35,Expo,Other,0.89
+SW2,Farmway,NS15,Yio Chu Kang,Other,0.86
+SW2,Farmway,EW9,Aljunied,Other,0.84
+SW2,Farmway,DT2,Cashew,Other,0.84
+SW2,Farmway,TE18,Maxwell,Other,0.84
+SW2,Farmway,TE26,Marine Parade,Other,0.84
+SW2,Farmway,EW29,Joo Koon,Other,0.82
+SW2,Farmway,TE16,Havelock,Other,0.82
+SW2,Farmway,DT8,Tan Kah Kee,Other,0.8
+SW2,Farmway,PW4,Samudera,Punggol,0.8
+SW2,Farmway,CC5,Nicoll Highway,Other,0.77
+SW2,Farmway,DT3,Hillview,Other,0.77
+SW2,Farmway,EW6,Kembangan,Other,0.77
+SW2,Farmway,TE11,Stevens,Other,0.75
+SW2,Farmway,SE3,Bakau,Within Sengkang,0.73
+SW2,Farmway,TE6,Mayflower,Other,0.7
+SW2,Farmway,DT29,Bedok North,Other,0.57
+SW2,Farmway,TE13,Orchard Boulevard,Other,0.57
+SW2,Farmway,EW3,Simei,Other,0.52
+SW2,Farmway,PW7,Soo Teck,Punggol,0.52
+SW2,Farmway,PW1,Sam Kee,Punggol,0.5
+SW2,Farmway,NS16,Ang Mo Kio,Other,0.48
+SW2,Farmway,CC19/DT9,Botanic Gardens,Other,0.48
+SW2,Farmway,CC31,Cantonment,Other,0.45
+SW2,Farmway,CC6,Stadium,Other,0.45
+SW2,Farmway,PE5,Kadaloor,Punggol,0.45
+SW2,Farmway,DT20,Fort Canning,Other,0.43
+SW2,Farmway,DT7,Sixth Avenue,Other,0.43
+SW2,Farmway,EW2/DT32,Tampines,Other,0.43
+SW2,Farmway,EW11,Lavender,Other,0.36
+SW2,Farmway,PE7,Damai,Punggol,0.36
+SW2,Farmway,PW6,Sumang,Punggol,0.34
+SW2,Farmway,CC20,Farrer Road,Other,0.3
+SW2,Farmway,EW32,Tuas West Road,Other,0.25
+SW2,Farmway,EW26,Lakeside,Other,0.23
+SW2,Farmway,EW28,Pioneer,Other,0.23
+SW2,Farmway,NS11,Sembawang,Other,0.2
+SW2,Farmway,PE4,Riviera,Punggol,0.2
+SW2,Farmway,DT21,Bencoolen,Other,0.2
+SW2,Farmway,DT10,Stevens,Other,0.18
+SW2,Farmway,TE22,Gardens by the Bay,Other,0.14
+SW2,Farmway,EW4,Tanah Merah,Other,0.11
+SW2,Farmway,NS9/TE2,Woodlands,Other,0.11
+SW2,Farmway,DT31,Tampines West,Other,0.09
+SW2,Farmway,NS7,Kranji,Other,0.09
+SW2,Farmway,PE1,Cove,Punggol,0.09
+SW2,Farmway,PW5,Nibong,Punggol,0.09
+SW2,Farmway,TE1,Woodlands North,Other,0.09
+SW2,Farmway,NS10,Admiralty,Other,0.07
+SW2,Farmway,NS4/BP1,Choa Chu Kang,Other,0.07
+SW2,Farmway,NS8,Marsiling,Other,0.07
+SW2,Farmway,TE4,Springleaf,Other,0.07
+SW2,Farmway,DT22,Jalan Besar,Other,0.05
+SW2,Farmway,DT30,Bedok Reservoir,Other,0.05
+SW2,Farmway,EW31,Tuas Crescent,Other,0.05
+SW2,Farmway,EW33,Tuas Link,Other,0.05
+SW2,Farmway,NS2,Bukit Batok,Other,0.05
+SW2,Farmway,NS28,Marina South Pier,Other,0.05
+SW2,Farmway,TE27,Marine Terrace,Other,0.05
+SW2,Farmway,DT23,Bendemeer,Other,0.02
+SW2,Farmway,EW10,Kallang,Other,0.02
+SW2,Farmway,NS13,Yishun,Other,0.02
+SW2,Farmway,TE24,Katong Park,Other,0.02
+SW2,Farmway,TE8,Upper Thomson,Other,0.02
+SW3,Kupang,SW2,Farmway,Within Sengkang,17.45
+SW3,Kupang,NE16/STC,Sengkang,Within Sengkang,16.61
+SW3,Kupang,SW1,Cheng Lim,Within Sengkang,14.05
+SW3,Kupang,CC11,Tai Seng,Other,10.5
+SW3,Kupang,SW5,Fernvale,Within Sengkang,10.32
+SW3,Kupang,EW14/NS26,Raffles Place,Other,10.07
+SW3,Kupang,NE9,Boon Keng,Other,9.52
+SW3,Kupang,NE10,Potong Pasir,Other,9.45
+SW3,Kupang,NE14,Hougang,Other,8.45
+SW3,Kupang,NE13,Kovan,Other,8.18
+SW3,Kupang,EW8/CC9,Paya Lebar,Other,7.84
+SW3,Kupang,NE17/PTC,Punggol,Punggol,7.75
+SW3,Kupang,NE12/CC13,Serangoon,Other,7.55
+SW3,Kupang,DT18,Telok Ayer,Other,7.09
+SW3,Kupang,NE1/CC29,HarbourFront,Other,7.07
+SW3,Kupang,NE4/DT19,Chinatown,Other,7.05
+SW3,Kupang,TE14/NS22,Orchard,Other,6.57
+SW3,Kupang,EW21/CC22,Buona Vista,CBD,6.32
+SW3,Kupang,EW16/NE3/TE17,Outram Park,Other,6.2
+SW3,Kupang,NE7/DT12,Little India,Other,6.09
+SW3,Kupang,SW6,Layar,Within Sengkang,5.8
+SW3,Kupang,DT17,Downtown,Other,5.27
+SW3,Kupang,EW15,Tanjong Pagar,Other,5.25
+SW3,Kupang,SE1,Compassvale,Within Sengkang,4.75
+SW3,Kupang,NE11,Woodleigh,Other,4.55
+SW3,Kupang,EW12/DT14,Bugis,Other,4.34
+SW3,Kupang,NE5,Clarke Quay,Other,4.23
+SW3,Kupang,SE5,Ranggung,Within Sengkang,4.16
+SW3,Kupang,CC23,one-north,Other,4.09
+SW3,Kupang,NE18,Punggol Coast,Other,3.48
+SW3,Kupang,NS24/NE6/CC1,Dhoby Ghaut,Other,3.39
+SW3,Kupang,CC27,Labrador Park,Other,3.34
+SW3,Kupang,NE8,Farrer Park,Other,3.32
+SW3,Kupang,CC24,Kent Ridge,Other,3.3
+SW3,Kupang,NS20,Novena,Other,3.0
+SW3,Kupang,DT28,Kaki Bukit,Other,2.86
+SW3,Kupang,CC4/DT15,Promenade,Other,2.8
+SW3,Kupang,SW4,Thanggam,Within Sengkang,2.66
+SW3,Kupang,EW5,Bedok,Other,2.41
+SW3,Kupang,SW8,Renjong,Within Sengkang,2.41
+SW3,Kupang,CC10/DT26,MacPherson,Other,2.36
+SW3,Kupang,NS25/EW13,City Hall,Other,2.16
+SW3,Kupang,CC14,Lorong Chuan,Other,2.09
+SW3,Kupang,EW6,Kembangan,Other,1.86
+SW3,Kupang,SE2,Rumbia,Within Sengkang,1.82
+SW3,Kupang,CC34/DT16,Bayfront,Other,1.7
+SW3,Kupang,EW18,Redhill,Other,1.7
+SW3,Kupang,NS17/CC15,Bishan,Other,1.68
+SW3,Kupang,TE19,Shenton Way,Other,1.61
+SW3,Kupang,SW7,Tongkang,Within Sengkang,1.52
+SW3,Kupang,CC3,Esplanade,Other,1.36
+SW3,Kupang,EW11,Lavender,Other,1.34
+SW3,Kupang,CC2,Bras Basah,Other,1.3
+SW3,Kupang,EW24/NS1,Jurong East,Other,1.3
+SW3,Kupang,CC28,Telok Blangah,Other,1.25
+SW3,Kupang,PW7,Soo Teck,Punggol,1.14
+SW3,Kupang,NS23,Somerset,Other,1.11
+SW3,Kupang,DT23,Bendemeer,Other,1.0
+SW3,Kupang,EW2/DT32,Tampines,Other,1.0
+SW3,Kupang,CG1/DT35,Expo,Other,0.98
+SW3,Kupang,EW22,Dover,Other,0.98
+SW3,Kupang,DT20,Fort Canning,Other,0.93
+SW3,Kupang,DT2,Cashew,Other,0.86
+SW3,Kupang,DT5,Beauty World,Other,0.84
+SW3,Kupang,EW27,Boon Lay,Other,0.8
+SW3,Kupang,EW23,Clementi,Other,0.75
+SW3,Kupang,EW7,Eunos,Other,0.73
+SW3,Kupang,NS21/DT11,Newton,Other,0.73
+SW3,Kupang,DT27,Ubi,Other,0.7
+SW3,Kupang,PE6,Oasis,Punggol,0.68
+SW3,Kupang,CC17/TE9,Caldecott,Other,0.68
+SW3,Kupang,SE4,Kangkar,Within Sengkang,0.68
+SW3,Kupang,CC7,Mountbatten,Other,0.57
+SW3,Kupang,NE15,Buangkok,Other,0.57
+SW3,Kupang,EW3,Simei,Other,0.55
+SW3,Kupang,EW9,Aljunied,Other,0.55
+SW3,Kupang,CC16,Marymount,Other,0.5
+SW3,Kupang,CC26,Pasir Panjang,Other,0.48
+SW3,Kupang,PE7,Damai,Punggol,0.48
+SW3,Kupang,TE8,Upper Thomson,Other,0.48
+SW3,Kupang,TE15,Great World,Other,0.48
+SW3,Kupang,DT4,Hume,Other,0.45
+SW3,Kupang,EW28,Pioneer,Other,0.45
+SW3,Kupang,TE7,Bright Hill,Other,0.43
+SW3,Kupang,DT29,Bedok North,Other,0.41
+SW3,Kupang,DT8,Tan Kah Kee,Other,0.41
+SW3,Kupang,NS28,Marina South Pier,Other,0.41
+SW3,Kupang,DT13,Rochor,Other,0.36
+SW3,Kupang,PE2,Meridian,Punggol,0.36
+SW3,Kupang,DT6,King Albert Park,Other,0.36
+SW3,Kupang,TE11,Stevens,Other,0.32
+SW3,Kupang,NS18,Braddell,Other,0.3
+SW3,Kupang,EW17,Tiong Bahru,Other,0.3
+SW3,Kupang,NS16,Ang Mo Kio,Other,0.3
+SW3,Kupang,CC32,Prince Edward Road,Other,0.27
+SW3,Kupang,DT33,Tampines East,Other,0.27
+SW3,Kupang,TE23,Tanjong Rhu,Other,0.25
+SW3,Kupang,DT21,Bencoolen,Other,0.23
+SW3,Kupang,PE5,Kadaloor,Punggol,0.23
+SW3,Kupang,NS15,Yio Chu Kang,Other,0.2
+SW3,Kupang,CC5,Nicoll Highway,Other,0.18
+SW3,Kupang,CC8,Dakota,Other,0.18
+SW3,Kupang,TE26,Marine Parade,Other,0.18
+SW3,Kupang,BP6/DT1,Bukit Panjang,Other,0.16
+SW3,Kupang,CC25,Haw Par Villa,Other,0.16
+SW3,Kupang,DT7,Sixth Avenue,Other,0.16
+SW3,Kupang,EW19,Queenstown,Other,0.16
+SW3,Kupang,PW6,Sumang,Punggol,0.16
+SW3,Kupang,CC19/DT9,Botanic Gardens,Other,0.14
+SW3,Kupang,NS19,Toa Payoh,Other,0.14
+SW3,Kupang,NS27/CC33/TE20,Marina Bay,Other,0.14
+SW3,Kupang,PE3,Coral Edge,Punggol,0.14
+SW3,Kupang,TE27,Marine Terrace,Other,0.11
+SW3,Kupang,EW33,Tuas Link,Other,0.11
+SW3,Kupang,TE16,Havelock,Other,0.11
+SW3,Kupang,CC6,Stadium,Other,0.09
+SW3,Kupang,DT10,Stevens,Other,0.09
+SW3,Kupang,DT34,Upper Changi,Other,0.09
+SW3,Kupang,EW4,Tanah Merah,Other,0.09
+SW3,Kupang,TE28,Siglap,Other,0.09
+SW3,Kupang,CC12,Bartley,Other,0.07
+SW3,Kupang,EW25,Chinese Garden,Other,0.07
+SW3,Kupang,EW29,Joo Koon,Other,0.07
+SW3,Kupang,EW31,Tuas Crescent,Other,0.07
+SW3,Kupang,PE4,Riviera,Punggol,0.07
+SW3,Kupang,PW3,Punggol Point,Punggol,0.07
+SW3,Kupang,TE12,Napier,Other,0.07
+SW3,Kupang,CC21,Holland Village,Other,0.05
+SW3,Kupang,DT3,Hillview,Other,0.05
+SW3,Kupang,EW20,Commonwealth,Other,0.05
+SW3,Kupang,PW1,Sam Kee,Punggol,0.05
+SW3,Kupang,PW4,Samudera,Punggol,0.05
+SW3,Kupang,SE3,Bakau,Within Sengkang,0.05
+SW3,Kupang,DT22,Jalan Besar,Other,0.02
+SW3,Kupang,DT25,Mattar,Other,0.02
+SW3,Kupang,DT30,Bedok Reservoir,Other,0.02
+SW3,Kupang,DT31,Tampines West,Other,0.02
+SW3,Kupang,EW10,Kallang,Other,0.02
+SW3,Kupang,EW26,Lakeside,Other,0.02
+SW3,Kupang,NS8,Marsiling,Other,0.02
+SW3,Kupang,NS9/TE2,Woodlands,Other,0.02
+SW3,Kupang,PE1,Cove,Punggol,0.02
+SW3,Kupang,TE13,Orchard Boulevard,Other,0.02
+SW3,Kupang,TE18,Maxwell,Other,0.02
+SW3,Kupang,TE24,Katong Park,Other,0.02
+SW3,Kupang,TE25,Tanjong Katong,Other,0.02
+SW3,Kupang,TE4,Springleaf,Other,0.02
+SW4,Thanggam,SW5,Fernvale,Within Sengkang,29.77
+SW4,Thanggam,EW14/NS26,Raffles Place,Other,27.86
+SW4,Thanggam,NE16/STC,Sengkang,Within Sengkang,24.25
+SW4,Thanggam,SW1,Cheng Lim,Within Sengkang,17.3
+SW4,Thanggam,SW2,Farmway,Within Sengkang,16.95
+SW4,Thanggam,DT17,Downtown,Other,16.68
+SW4,Thanggam,NE9,Boon Keng,Other,15.52
+SW4,Thanggam,EW16/NE3/TE17,Outram Park,Other,14.91
+SW4,Thanggam,NE13,Kovan,Other,13.05
+SW4,Thanggam,SW6,Layar,Within Sengkang,12.45
+SW4,Thanggam,NE10,Potong Pasir,Other,11.59
+SW4,Thanggam,NE14,Hougang,Other,11.59
+SW4,Thanggam,EW15,Tanjong Pagar,Other,11.23
+SW4,Thanggam,DT18,Telok Ayer,Other,11.14
+SW4,Thanggam,CC11,Tai Seng,Other,10.61
+SW4,Thanggam,NE4/DT19,Chinatown,Other,10.16
+SW4,Thanggam,EW8/CC9,Paya Lebar,Other,10.07
+SW4,Thanggam,NE5,Clarke Quay,Other,9.91
+SW4,Thanggam,NE1/CC29,HarbourFront,Other,9.8
+SW4,Thanggam,NE12/CC13,Serangoon,Other,9.75
+SW4,Thanggam,NE7/DT12,Little India,Other,9.32
+SW4,Thanggam,CC27,Labrador Park,Other,8.7
+SW4,Thanggam,EW12/DT14,Bugis,Other,8.66
+SW4,Thanggam,EW21/CC22,Buona Vista,CBD,8.43
+SW4,Thanggam,CC24,Kent Ridge,Other,8.34
+SW4,Thanggam,TE14/NS22,Orchard,Other,8.16
+SW4,Thanggam,NE17/PTC,Punggol,Punggol,7.8
+SW4,Thanggam,NE18,Punggol Coast,Other,7.16
+SW4,Thanggam,SW8,Renjong,Within Sengkang,7.14
+SW4,Thanggam,NS24/NE6/CC1,Dhoby Ghaut,Other,6.2
+SW4,Thanggam,SE1,Compassvale,Within Sengkang,6.2
+SW4,Thanggam,SW3,Kupang,Within Sengkang,5.89
+SW4,Thanggam,NE11,Woodleigh,Other,5.82
+SW4,Thanggam,SW7,Tongkang,Within Sengkang,5.77
+SW4,Thanggam,SE5,Ranggung,Within Sengkang,5.66
+SW4,Thanggam,NS25/EW13,City Hall,Other,5.23
+SW4,Thanggam,NS20,Novena,Other,5.2
+SW4,Thanggam,CC10/DT26,MacPherson,Other,5.11
+SW4,Thanggam,NE8,Farrer Park,Other,4.98
+SW4,Thanggam,CC4/DT15,Promenade,Other,4.84
+SW4,Thanggam,CC23,one-north,Other,4.64
+SW4,Thanggam,NS23,Somerset,Other,4.25
+SW4,Thanggam,CC34/DT16,Bayfront,Other,4.23
+SW4,Thanggam,TE19,Shenton Way,Other,4.0
+SW4,Thanggam,CC3,Esplanade,Other,3.93
+SW4,Thanggam,CC2,Bras Basah,Other,2.75
+SW4,Thanggam,DT20,Fort Canning,Other,2.59
+SW4,Thanggam,EW22,Dover,Other,2.52
+SW4,Thanggam,NS17/CC15,Bishan,Other,2.41
+SW4,Thanggam,CC17/TE9,Caldecott,Other,2.39
+SW4,Thanggam,DT13,Rochor,Other,2.39
+SW4,Thanggam,CC8,Dakota,Other,2.36
+SW4,Thanggam,DT28,Kaki Bukit,Other,2.34
+SW4,Thanggam,CC14,Lorong Chuan,Other,2.25
+SW4,Thanggam,DT27,Ubi,Other,2.2
+SW4,Thanggam,EW18,Redhill,Other,2.2
+SW4,Thanggam,NE15,Buangkok,Other,2.16
+SW4,Thanggam,NS19,Toa Payoh,Other,2.02
+SW4,Thanggam,EW5,Bedok,Other,1.84
+SW4,Thanggam,DT6,King Albert Park,Other,1.75
+SW4,Thanggam,SE4,Kangkar,Within Sengkang,1.68
+SW4,Thanggam,NS21/DT11,Newton,Other,1.66
+SW4,Thanggam,EW20,Commonwealth,Other,1.61
+SW4,Thanggam,EW17,Tiong Bahru,Other,1.57
+SW4,Thanggam,CC16,Marymount,Other,1.55
+SW4,Thanggam,CC26,Pasir Panjang,Other,1.55
+SW4,Thanggam,TE15,Great World,Other,1.55
+SW4,Thanggam,CC21,Holland Village,Other,1.43
+SW4,Thanggam,EW19,Queenstown,Other,1.16
+SW4,Thanggam,PW1,Sam Kee,Punggol,1.14
+SW4,Thanggam,EW24/NS1,Jurong East,Other,1.09
+SW4,Thanggam,TE16,Havelock,Other,1.05
+SW4,Thanggam,CG1/DT35,Expo,Other,1.0
+SW4,Thanggam,PE2,Meridian,Punggol,0.98
+SW4,Thanggam,CC25,Haw Par Villa,Other,0.82
+SW4,Thanggam,DT5,Beauty World,Other,0.82
+SW4,Thanggam,PE3,Coral Edge,Punggol,0.8
+SW4,Thanggam,BP6/DT1,Bukit Panjang,Other,0.77
+SW4,Thanggam,DT7,Sixth Avenue,Other,0.77
+SW4,Thanggam,DT2,Cashew,Other,0.75
+SW4,Thanggam,EW2/DT32,Tampines,Other,0.75
+SW4,Thanggam,PE6,Oasis,Punggol,0.75
+SW4,Thanggam,CC28,Telok Blangah,Other,0.7
+SW4,Thanggam,CC7,Mountbatten,Other,0.7
+SW4,Thanggam,EW6,Kembangan,Other,0.7
+SW4,Thanggam,DT8,Tan Kah Kee,Other,0.7
+SW4,Thanggam,PE5,Kadaloor,Punggol,0.68
+SW4,Thanggam,PW7,Soo Teck,Punggol,0.68
+SW4,Thanggam,SE3,Bakau,Within Sengkang,0.68
+SW4,Thanggam,EW9,Aljunied,Other,0.66
+SW4,Thanggam,EW27,Boon Lay,Other,0.64
+SW4,Thanggam,CC5,Nicoll Highway,Other,0.64
+SW4,Thanggam,DT29,Bedok North,Other,0.61
+SW4,Thanggam,TE7,Bright Hill,Other,0.61
+SW4,Thanggam,DT10,Stevens,Other,0.59
+SW4,Thanggam,EW11,Lavender,Other,0.59
+SW4,Thanggam,CC12,Bartley,Other,0.57
+SW4,Thanggam,CC19/DT9,Botanic Gardens,Other,0.57
+SW4,Thanggam,NS16,Ang Mo Kio,Other,0.55
+SW4,Thanggam,CC20,Farrer Road,Other,0.52
+SW4,Thanggam,DT30,Bedok Reservoir,Other,0.52
+SW4,Thanggam,PE1,Cove,Punggol,0.52
+SW4,Thanggam,EW4,Tanah Merah,Other,0.5
+SW4,Thanggam,TE12,Napier,Other,0.5
+SW4,Thanggam,EW29,Joo Koon,Other,0.43
+SW4,Thanggam,DT33,Tampines East,Other,0.41
+SW4,Thanggam,EW7,Eunos,Other,0.41
+SW4,Thanggam,DT23,Bendemeer,Other,0.39
+SW4,Thanggam,EW23,Clementi,Other,0.36
+SW4,Thanggam,EW28,Pioneer,Other,0.34
+SW4,Thanggam,DT25,Mattar,Other,0.34
+SW4,Thanggam,NS2,Bukit Batok,Other,0.32
+SW4,Thanggam,SE2,Rumbia,Within Sengkang,0.3
+SW4,Thanggam,PE7,Damai,Punggol,0.3
+SW4,Thanggam,DT31,Tampines West,Other,0.27
+SW4,Thanggam,EW31,Tuas Crescent,Other,0.27
+SW4,Thanggam,DT3,Hillview,Other,0.25
+SW4,Thanggam,DT34,Upper Changi,Other,0.25
+SW4,Thanggam,EW26,Lakeside,Other,0.23
+SW4,Thanggam,TE13,Orchard Boulevard,Other,0.23
+SW4,Thanggam,CC6,Stadium,Other,0.2
+SW4,Thanggam,TE22,Gardens by the Bay,Other,0.2
+SW4,Thanggam,NS28,Marina South Pier,Other,0.18
+SW4,Thanggam,TE18,Maxwell,Other,0.18
+SW4,Thanggam,DT21,Bencoolen,Other,0.16
+SW4,Thanggam,NS27/CC33/TE20,Marina Bay,Other,0.16
+SW4,Thanggam,CG2,Changi Airport,Other,0.14
+SW4,Thanggam,TE8,Upper Thomson,Other,0.14
+SW4,Thanggam,EW10,Kallang,Other,0.11
+SW4,Thanggam,TE3,Woodlands South,Other,0.11
+SW4,Thanggam,NS18,Braddell,Other,0.09
+SW4,Thanggam,PW3,Punggol Point,Punggol,0.09
+SW4,Thanggam,EW3,Simei,Other,0.07
+SW4,Thanggam,NS10,Admiralty,Other,0.07
+SW4,Thanggam,NS9/TE2,Woodlands,Other,0.07
+SW4,Thanggam,PW4,Samudera,Punggol,0.07
+SW4,Thanggam,TE28,Siglap,Other,0.07
+SW4,Thanggam,EW1,Pasir Ris,Other,0.05
+SW4,Thanggam,NS13,Yishun,Other,0.05
+SW4,Thanggam,PW5,Nibong,Punggol,0.05
+SW4,Thanggam,PW6,Sumang,Punggol,0.05
+SW4,Thanggam,TE24,Katong Park,Other,0.05
+SW4,Thanggam,TE26,Marine Parade,Other,0.05
+SW4,Thanggam,TE29,Bayshore,Other,0.05
+SW4,Thanggam,TE5,Lentor,Other,0.05
+SW4,Thanggam,CC32,Prince Edward Road,Other,0.02
+SW4,Thanggam,DT4,Hume,Other,0.02
+SW4,Thanggam,EW30,Gul Circle,Other,0.02
+SW4,Thanggam,NS15,Yio Chu Kang,Other,0.02
+SW4,Thanggam,NS7,Kranji,Other,0.02
+SW4,Thanggam,PE4,Riviera,Punggol,0.02
+SW4,Thanggam,TE6,Mayflower,Other,0.02
+SW5,Fernvale,NE16/STC,Sengkang,Within Sengkang,44.55
+SW5,Fernvale,SW1,Cheng Lim,Within Sengkang,39.07
+SW5,Fernvale,EW16/NE3/TE17,Outram Park,Other,29.52
+SW5,Fernvale,CC11,Tai Seng,Other,29.45
+SW5,Fernvale,NE9,Boon Keng,Other,29.45
+SW5,Fernvale,EW14/NS26,Raffles Place,Other,27.25
+SW5,Fernvale,SW2,Farmway,Within Sengkang,24.8
+SW5,Fernvale,NE10,Potong Pasir,Other,24.64
+SW5,Fernvale,NE1/CC29,HarbourFront,Other,24.55
+SW5,Fernvale,NE7/DT12,Little India,Other,22.11
+SW5,Fernvale,NE13,Kovan,Other,20.45
+SW5,Fernvale,NE4/DT19,Chinatown,Other,20.2
+SW5,Fernvale,NE18,Punggol Coast,Other,19.73
+SW5,Fernvale,DT17,Downtown,Other,19.57
+SW5,Fernvale,EW8/CC9,Paya Lebar,Other,19.45
+SW5,Fernvale,NE17/PTC,Punggol,Punggol,18.75
+SW5,Fernvale,SE1,Compassvale,Within Sengkang,18.25
+SW5,Fernvale,EW12/DT14,Bugis,Other,16.95
+SW5,Fernvale,NE5,Clarke Quay,Other,16.61
+SW5,Fernvale,TE14/NS22,Orchard,Other,15.91
+SW5,Fernvale,NE12/CC13,Serangoon,Other,15.82
+SW5,Fernvale,EW15,Tanjong Pagar,Other,15.55
+SW5,Fernvale,NE14,Hougang,Other,15.34
+SW5,Fernvale,NS24/NE6/CC1,Dhoby Ghaut,Other,14.39
+SW5,Fernvale,DT18,Telok Ayer,Other,13.32
+SW5,Fernvale,SW3,Kupang,Within Sengkang,12.75
+SW5,Fernvale,CC24,Kent Ridge,Other,12.16
+SW5,Fernvale,NE11,Woodleigh,Other,11.95
+SW5,Fernvale,NS25/EW13,City Hall,Other,11.25
+SW5,Fernvale,CC27,Labrador Park,Other,11.07
+SW5,Fernvale,SW7,Tongkang,Within Sengkang,10.98
+SW5,Fernvale,CC10/DT26,MacPherson,Other,10.89
+SW5,Fernvale,CC4/DT15,Promenade,Other,10.82
+SW5,Fernvale,SW4,Thanggam,Within Sengkang,10.64
+SW5,Fernvale,NE8,Farrer Park,Other,10.43
+SW5,Fernvale,NS23,Somerset,Other,9.57
+SW5,Fernvale,EW21/CC22,Buona Vista,CBD,7.98
+SW5,Fernvale,CC23,one-north,Other,7.14
+SW5,Fernvale,CC3,Esplanade,Other,7.07
+SW5,Fernvale,SW8,Renjong,Within Sengkang,5.75
+SW5,Fernvale,DT28,Kaki Bukit,Other,5.59
+SW5,Fernvale,CC34/DT16,Bayfront,Other,5.43
+SW5,Fernvale,NS20,Novena,Other,5.25
+SW5,Fernvale,CC14,Lorong Chuan,Other,4.95
+SW5,Fernvale,DT13,Rochor,Other,4.73
+SW5,Fernvale,TE19,Shenton Way,Other,4.68
+SW5,Fernvale,NS21/DT11,Newton,Other,4.43
+SW5,Fernvale,SE5,Ranggung,Within Sengkang,4.43
+SW5,Fernvale,CC2,Bras Basah,Other,4.36
+SW5,Fernvale,CC26,Pasir Panjang,Other,4.34
+SW5,Fernvale,SW6,Layar,Within Sengkang,4.27
+SW5,Fernvale,EW17,Tiong Bahru,Other,3.98
+SW5,Fernvale,SE4,Kangkar,Within Sengkang,3.93
+SW5,Fernvale,EW7,Eunos,Other,3.75
+SW5,Fernvale,CC16,Marymount,Other,3.59
+SW5,Fernvale,PE6,Oasis,Punggol,3.59
+SW5,Fernvale,DT27,Ubi,Other,3.52
+SW5,Fernvale,EW22,Dover,Other,3.39
+SW5,Fernvale,PE2,Meridian,Punggol,3.36
+SW5,Fernvale,EW24/NS1,Jurong East,Other,3.25
+SW5,Fernvale,EW5,Bedok,Other,3.05
+SW5,Fernvale,CC25,Haw Par Villa,Other,2.73
+SW5,Fernvale,CC5,Nicoll Highway,Other,2.7
+SW5,Fernvale,EW20,Commonwealth,Other,2.64
+SW5,Fernvale,CG1/DT35,Expo,Other,2.48
+SW5,Fernvale,SE2,Rumbia,Within Sengkang,2.43
+SW5,Fernvale,DT6,King Albert Park,Other,2.41
+SW5,Fernvale,EW18,Redhill,Other,2.3
+SW5,Fernvale,CC28,Telok Blangah,Other,2.27
+SW5,Fernvale,EW19,Queenstown,Other,2.02
+SW5,Fernvale,NE15,Buangkok,Other,2.02
+SW5,Fernvale,PE3,Coral Edge,Punggol,2.02
+SW5,Fernvale,EW29,Joo Koon,Other,1.93
+SW5,Fernvale,EW9,Aljunied,Other,1.91
+SW5,Fernvale,CC7,Mountbatten,Other,1.8
+SW5,Fernvale,DT2,Cashew,Other,1.77
+SW5,Fernvale,PE7,Damai,Punggol,1.75
+SW5,Fernvale,TE18,Maxwell,Other,1.75
+SW5,Fernvale,DT7,Sixth Avenue,Other,1.7
+SW5,Fernvale,NS17/CC15,Bishan,Other,1.64
+SW5,Fernvale,CC17/TE9,Caldecott,Other,1.61
+SW5,Fernvale,CC6,Stadium,Other,1.59
+SW5,Fernvale,TE12,Napier,Other,1.59
+SW5,Fernvale,NS19,Toa Payoh,Other,1.57
+SW5,Fernvale,PW1,Sam Kee,Punggol,1.57
+SW5,Fernvale,CC8,Dakota,Other,1.43
+SW5,Fernvale,PW7,Soo Teck,Punggol,1.34
+SW5,Fernvale,SE3,Bakau,Within Sengkang,1.3
+SW5,Fernvale,EW23,Clementi,Other,1.25
+SW5,Fernvale,DT29,Bedok North,Other,1.23
+SW5,Fernvale,DT5,Beauty World,Other,1.18
+SW5,Fernvale,EW4,Tanah Merah,Other,1.16
+SW5,Fernvale,DT23,Bendemeer,Other,1.14
+SW5,Fernvale,DT33,Tampines East,Other,1.11
+SW5,Fernvale,DT31,Tampines West,Other,1.09
+SW5,Fernvale,EW27,Boon Lay,Other,1.07
+SW5,Fernvale,TE26,Marine Parade,Other,1.05
+SW5,Fernvale,DT8,Tan Kah Kee,Other,1.02
+SW5,Fernvale,CC12,Bartley,Other,1.0
+SW5,Fernvale,TE15,Great World,Other,1.0
+SW5,Fernvale,PE5,Kadaloor,Punggol,0.93
+SW5,Fernvale,EW11,Lavender,Other,0.93
+SW5,Fernvale,DT10,Stevens,Other,0.91
+SW5,Fernvale,EW28,Pioneer,Other,0.91
+SW5,Fernvale,DT30,Bedok Reservoir,Other,0.89
+SW5,Fernvale,EW32,Tuas West Road,Other,0.89
+SW5,Fernvale,DT3,Hillview,Other,0.84
+SW5,Fernvale,EW6,Kembangan,Other,0.84
+SW5,Fernvale,CC19/DT9,Botanic Gardens,Other,0.8
+SW5,Fernvale,DT21,Bencoolen,Other,0.8
+SW5,Fernvale,EW26,Lakeside,Other,0.73
+SW5,Fernvale,EW2/DT32,Tampines,Other,0.68
+SW5,Fernvale,TE16,Havelock,Other,0.66
+SW5,Fernvale,CC31,Cantonment,Other,0.59
+SW5,Fernvale,CC21,Holland Village,Other,0.57
+SW5,Fernvale,CC20,Farrer Road,Other,0.55
+SW5,Fernvale,DT20,Fort Canning,Other,0.55
+SW5,Fernvale,PE1,Cove,Punggol,0.55
+SW5,Fernvale,EW10,Kallang,Other,0.5
+SW5,Fernvale,NS18,Braddell,Other,0.5
+SW5,Fernvale,PW4,Samudera,Punggol,0.48
+SW5,Fernvale,EW33,Tuas Link,Other,0.48
+SW5,Fernvale,BP6/DT1,Bukit Panjang,Other,0.45
+SW5,Fernvale,EW31,Tuas Crescent,Other,0.45
+SW5,Fernvale,PW6,Sumang,Punggol,0.45
+SW5,Fernvale,PW5,Nibong,Punggol,0.43
+SW5,Fernvale,DT25,Mattar,Other,0.39
+SW5,Fernvale,DT34,Upper Changi,Other,0.39
+SW5,Fernvale,TE13,Orchard Boulevard,Other,0.36
+SW5,Fernvale,CG2,Changi Airport,Other,0.27
+SW5,Fernvale,TE8,Upper Thomson,Other,0.27
+SW5,Fernvale,NS10,Admiralty,Other,0.25
+SW5,Fernvale,TE24,Katong Park,Other,0.25
+SW5,Fernvale,EW3,Simei,Other,0.23
+SW5,Fernvale,NS9/TE2,Woodlands,Other,0.23
+SW5,Fernvale,PW3,Punggol Point,Punggol,0.2
+SW5,Fernvale,TE1,Woodlands North,Other,0.16
+SW5,Fernvale,NS28,Marina South Pier,Other,0.14
+SW5,Fernvale,CC32,Prince Edward Road,Other,0.11
+SW5,Fernvale,NS15,Yio Chu Kang,Other,0.11
+SW5,Fernvale,TE22,Gardens by the Bay,Other,0.11
+SW5,Fernvale,EW30,Gul Circle,Other,0.11
+SW5,Fernvale,NS7,Kranji,Other,0.11
+SW5,Fernvale,PE4,Riviera,Punggol,0.11
+SW5,Fernvale,DT24,Geylang Bahru,Other,0.07
+SW5,Fernvale,EW25,Chinese Garden,Other,0.07
+SW5,Fernvale,NS12,Canberra,Other,0.07
+SW5,Fernvale,NS13,Yishun,Other,0.07
+SW5,Fernvale,NS16,Ang Mo Kio,Other,0.07
+SW5,Fernvale,NS5,Yew Tee,Other,0.07
+SW5,Fernvale,NS8,Marsiling,Other,0.07
+SW5,Fernvale,TE27,Marine Terrace,Other,0.07
+SW5,Fernvale,DT22,Jalan Besar,Other,0.05
+SW5,Fernvale,DT4,Hume,Other,0.05
+SW5,Fernvale,EW1,Pasir Ris,Other,0.05
+SW5,Fernvale,NS27/CC33/TE20,Marina Bay,Other,0.05
+SW5,Fernvale,TE11,Stevens,Other,0.05
+SW5,Fernvale,TE25,Tanjong Katong,Other,0.05
+SW5,Fernvale,TE7,Bright Hill,Other,0.05
+SW5,Fernvale,CC30,Keppel,Other,0.02
+SW5,Fernvale,NS11,Sembawang,Other,0.02
+SW5,Fernvale,NS2,Bukit Batok,Other,0.02
+SW5,Fernvale,NS4/BP1,Choa Chu Kang,Other,0.02
+SW5,Fernvale,TE4,Springleaf,Other,0.02
+SW5,Fernvale,TE6,Mayflower,Other,0.02
+SW6,Layar,NE16/STC,Sengkang,Within Sengkang,29.07
+SW6,Layar,SW5,Fernvale,Within Sengkang,20.45
+SW6,Layar,EW14/NS26,Raffles Place,Other,17.02
+SW6,Layar,SW1,Cheng Lim,Within Sengkang,15.89
+SW6,Layar,SW7,Tongkang,Within Sengkang,13.98
+SW6,Layar,NE1/CC29,HarbourFront,Other,13.43
+SW6,Layar,SW3,Kupang,Within Sengkang,13.39
+SW6,Layar,CC11,Tai Seng,Other,12.8
+SW6,Layar,DT17,Downtown,Other,11.11
+SW6,Layar,NE5,Clarke Quay,Other,10.98
+SW6,Layar,NE18,Punggol Coast,Other,10.82
+SW6,Layar,SE1,Compassvale,Within Sengkang,10.82
+SW6,Layar,EW16/NE3/TE17,Outram Park,Other,10.61
+SW6,Layar,NE10,Potong Pasir,Other,10.14
+SW6,Layar,NE4/DT19,Chinatown,Other,9.95
+SW6,Layar,NE9,Boon Keng,Other,9.91
+SW6,Layar,NE7/DT12,Little India,Other,9.77
+SW6,Layar,EW8/CC9,Paya Lebar,Other,9.34
+SW6,Layar,SW2,Farmway,Within Sengkang,8.68
+SW6,Layar,NE13,Kovan,Other,8.66
+SW6,Layar,SW8,Renjong,Within Sengkang,8.66
+SW6,Layar,CC24,Kent Ridge,Other,8.05
+SW6,Layar,NE17/PTC,Punggol,Punggol,7.82
+SW6,Layar,NE14,Hougang,Other,7.57
+SW6,Layar,EW15,Tanjong Pagar,Other,7.55
+SW6,Layar,NE8,Farrer Park,Other,7.55
+SW6,Layar,TE14/NS22,Orchard,Other,7.18
+SW6,Layar,CC27,Labrador Park,Other,6.75
+SW6,Layar,NE11,Woodleigh,Other,6.73
+SW6,Layar,DT18,Telok Ayer,Other,6.66
+SW6,Layar,NS24/NE6/CC1,Dhoby Ghaut,Other,6.45
+SW6,Layar,EW21/CC22,Buona Vista,CBD,6.27
+SW6,Layar,CC4/DT15,Promenade,Other,6.09
+SW6,Layar,NE12/CC13,Serangoon,Other,5.3
+SW6,Layar,EW12/DT14,Bugis,Other,4.86
+SW6,Layar,CC23,one-north,Other,4.7
+SW6,Layar,CC10/DT26,MacPherson,Other,4.66
+SW6,Layar,SW4,Thanggam,Within Sengkang,4.66
+SW6,Layar,NS20,Novena,Other,4.64
+SW6,Layar,CC2,Bras Basah,Other,4.43
+SW6,Layar,NS23,Somerset,Other,3.89
+SW6,Layar,CC34/DT16,Bayfront,Other,3.73
+SW6,Layar,SE5,Ranggung,Within Sengkang,3.34
+SW6,Layar,NS25/EW13,City Hall,Other,3.32
+SW6,Layar,TE19,Shenton Way,Other,3.27
+SW6,Layar,EW18,Redhill,Other,2.89
+SW6,Layar,EW24/NS1,Jurong East,Other,2.68
+SW6,Layar,CC17/TE9,Caldecott,Other,2.64
+SW6,Layar,SE2,Rumbia,Within Sengkang,2.5
+SW6,Layar,CC14,Lorong Chuan,Other,2.41
+SW6,Layar,CG1/DT35,Expo,Other,2.32
+SW6,Layar,EW22,Dover,Other,2.32
+SW6,Layar,EW17,Tiong Bahru,Other,2.23
+SW6,Layar,NS19,Toa Payoh,Other,2.2
+SW6,Layar,DT13,Rochor,Other,1.98
+SW6,Layar,CC26,Pasir Panjang,Other,1.95
+SW6,Layar,CC3,Esplanade,Other,1.95
+SW6,Layar,EW20,Commonwealth,Other,1.86
+SW6,Layar,DT6,King Albert Park,Other,1.77
+SW6,Layar,PW7,Soo Teck,Punggol,1.77
+SW6,Layar,CC25,Haw Par Villa,Other,1.61
+SW6,Layar,DT27,Ubi,Other,1.59
+SW6,Layar,CC7,Mountbatten,Other,1.57
+SW6,Layar,EW11,Lavender,Other,1.52
+SW6,Layar,NS21/DT11,Newton,Other,1.48
+SW6,Layar,CC16,Marymount,Other,1.45
+SW6,Layar,SE4,Kangkar,Within Sengkang,1.39
+SW6,Layar,PE3,Coral Edge,Punggol,1.36
+SW6,Layar,CC28,Telok Blangah,Other,1.34
+SW6,Layar,DT20,Fort Canning,Other,1.23
+SW6,Layar,CC21,Holland Village,Other,1.14
+SW6,Layar,PW1,Sam Kee,Punggol,1.11
+SW6,Layar,CC8,Dakota,Other,1.09
+SW6,Layar,EW6,Kembangan,Other,1.09
+SW6,Layar,DT2,Cashew,Other,1.07
+SW6,Layar,CC5,Nicoll Highway,Other,1.05
+SW6,Layar,TE13,Orchard Boulevard,Other,1.02
+SW6,Layar,NE15,Buangkok,Other,1.0
+SW6,Layar,TE15,Great World,Other,0.98
+SW6,Layar,PE6,Oasis,Punggol,0.95
+SW6,Layar,TE12,Napier,Other,0.95
+SW6,Layar,EW7,Eunos,Other,0.93
+SW6,Layar,DT28,Kaki Bukit,Other,0.91
+SW6,Layar,DT5,Beauty World,Other,0.89
+SW6,Layar,EW23,Clementi,Other,0.84
+SW6,Layar,NS18,Braddell,Other,0.84
+SW6,Layar,EW4,Tanah Merah,Other,0.82
+SW6,Layar,EW5,Bedok,Other,0.82
+SW6,Layar,NS17/CC15,Bishan,Other,0.77
+SW6,Layar,DT7,Sixth Avenue,Other,0.73
+SW6,Layar,EW27,Boon Lay,Other,0.73
+SW6,Layar,BP6/DT1,Bukit Panjang,Other,0.68
+SW6,Layar,EW2/DT32,Tampines,Other,0.66
+SW6,Layar,SE3,Bakau,Within Sengkang,0.59
+SW6,Layar,EW26,Lakeside,Other,0.59
+SW6,Layar,PE1,Cove,Punggol,0.57
+SW6,Layar,PW4,Samudera,Punggol,0.55
+SW6,Layar,EW32,Tuas West Road,Other,0.5
+SW6,Layar,TE16,Havelock,Other,0.48
+SW6,Layar,EW19,Queenstown,Other,0.48
+SW6,Layar,NS15,Yio Chu Kang,Other,0.48
+SW6,Layar,DT29,Bedok North,Other,0.39
+SW6,Layar,DT8,Tan Kah Kee,Other,0.39
+SW6,Layar,CC6,Stadium,Other,0.36
+SW6,Layar,NS28,Marina South Pier,Other,0.36
+SW6,Layar,PW3,Punggol Point,Punggol,0.36
+SW6,Layar,EW28,Pioneer,Other,0.34
+SW6,Layar,EW29,Joo Koon,Other,0.34
+SW6,Layar,CC12,Bartley,Other,0.3
+SW6,Layar,DT24,Geylang Bahru,Other,0.25
+SW6,Layar,PE5,Kadaloor,Punggol,0.25
+SW6,Layar,EW9,Aljunied,Other,0.23
+SW6,Layar,NS7,Kranji,Other,0.23
+SW6,Layar,DT22,Jalan Besar,Other,0.2
+SW6,Layar,PE7,Damai,Punggol,0.2
+SW6,Layar,CC19/DT9,Botanic Gardens,Other,0.18
+SW6,Layar,PE2,Meridian,Punggol,0.18
+SW6,Layar,DT25,Mattar,Other,0.16
+SW6,Layar,DT21,Bencoolen,Other,0.14
+SW6,Layar,DT33,Tampines East,Other,0.14
+SW6,Layar,EW3,Simei,Other,0.14
+SW6,Layar,CC20,Farrer Road,Other,0.11
+SW6,Layar,CC32,Prince Edward Road,Other,0.11
+SW6,Layar,DT10,Stevens,Other,0.11
+SW6,Layar,TE1,Woodlands North,Other,0.11
+SW6,Layar,NS4/BP1,Choa Chu Kang,Other,0.09
+SW6,Layar,NS9/TE2,Woodlands,Other,0.09
+SW6,Layar,PW5,Nibong,Punggol,0.09
+SW6,Layar,PW6,Sumang,Punggol,0.09
+SW6,Layar,TE18,Maxwell,Other,0.09
+SW6,Layar,DT31,Tampines West,Other,0.07
+SW6,Layar,EW30,Gul Circle,Other,0.07
+SW6,Layar,EW33,Tuas Link,Other,0.07
+SW6,Layar,NS16,Ang Mo Kio,Other,0.07
+SW6,Layar,PE4,Riviera,Punggol,0.07
+SW6,Layar,TE27,Marine Terrace,Other,0.07
+SW6,Layar,TE28,Siglap,Other,0.07
+SW6,Layar,CG2,Changi Airport,Other,0.05
+SW6,Layar,DT34,Upper Changi,Other,0.05
+SW6,Layar,EW10,Kallang,Other,0.05
+SW6,Layar,NS10,Admiralty,Other,0.05
+SW6,Layar,TE26,Marine Parade,Other,0.05
+SW6,Layar,TE4,Springleaf,Other,0.05
+SW6,Layar,TE8,Upper Thomson,Other,0.05
+SW6,Layar,DT3,Hillview,Other,0.02
+SW6,Layar,EW25,Chinese Garden,Other,0.02
+SW6,Layar,NS12,Canberra,Other,0.02
+SW6,Layar,NS13,Yishun,Other,0.02
+SW6,Layar,NS5,Yew Tee,Other,0.02
+SW6,Layar,TE22,Gardens by the Bay,Other,0.02
+SW6,Layar,TE5,Lentor,Other,0.02
+SW6,Layar,TE7,Bright Hill,Other,0.02
+SW7,Tongkang,NE16/STC,Sengkang,Within Sengkang,14.09
+SW7,Tongkang,SW5,Fernvale,Within Sengkang,12.41
+SW7,Tongkang,NE1/CC29,HarbourFront,Other,10.34
+SW7,Tongkang,EW16/NE3/TE17,Outram Park,Other,10.2
+SW7,Tongkang,SW6,Layar,Within Sengkang,10.16
+SW7,Tongkang,NE10,Potong Pasir,Other,9.64
+SW7,Tongkang,NE14,Hougang,Other,9.3
+SW7,Tongkang,EW14/NS26,Raffles Place,Other,9.11
+SW7,Tongkang,NE13,Kovan,Other,9.07
+SW7,Tongkang,CC11,Tai Seng,Other,8.82
+SW7,Tongkang,SW4,Thanggam,Within Sengkang,8.2
+SW7,Tongkang,EW8/CC9,Paya Lebar,Other,8.16
+SW7,Tongkang,NE18,Punggol Coast,Other,7.68
+SW7,Tongkang,NE8,Farrer Park,Other,7.55
+SW7,Tongkang,NE7/DT12,Little India,Other,7.05
+SW7,Tongkang,NE9,Boon Keng,Other,7.02
+SW7,Tongkang,NE12/CC13,Serangoon,Other,6.82
+SW7,Tongkang,SE1,Compassvale,Within Sengkang,6.55
+SW7,Tongkang,DT17,Downtown,Other,6.39
+SW7,Tongkang,TE14/NS22,Orchard,Other,6.27
+SW7,Tongkang,CC24,Kent Ridge,Other,6.23
+SW7,Tongkang,NE5,Clarke Quay,Other,6.02
+SW7,Tongkang,CC27,Labrador Park,Other,5.68
+SW7,Tongkang,NE4/DT19,Chinatown,Other,5.55
+SW7,Tongkang,DT18,Telok Ayer,Other,5.18
+SW7,Tongkang,EW15,Tanjong Pagar,Other,5.02
+SW7,Tongkang,CC10/DT26,MacPherson,Other,4.86
+SW7,Tongkang,NE17/PTC,Punggol,Punggol,4.75
+SW7,Tongkang,NS20,Novena,Other,4.73
+SW7,Tongkang,EW21/CC22,Buona Vista,CBD,4.68
+SW7,Tongkang,NE11,Woodleigh,Other,4.18
+SW7,Tongkang,SW3,Kupang,Within Sengkang,4.16
+SW7,Tongkang,EW12/DT14,Bugis,Other,4.05
+SW7,Tongkang,NS24/NE6/CC1,Dhoby Ghaut,Other,3.8
+SW7,Tongkang,SW1,Cheng Lim,Within Sengkang,3.61
+SW7,Tongkang,SW8,Renjong,Within Sengkang,3.5
+SW7,Tongkang,SW2,Farmway,Within Sengkang,3.11
+SW7,Tongkang,CC3,Esplanade,Other,2.77
+SW7,Tongkang,CC4/DT15,Promenade,Other,2.75
+SW7,Tongkang,CC23,one-north,Other,2.52
+SW7,Tongkang,CC2,Bras Basah,Other,2.27
+SW7,Tongkang,NS25/EW13,City Hall,Other,2.25
+SW7,Tongkang,CC14,Lorong Chuan,Other,2.2
+SW7,Tongkang,EW24/NS1,Jurong East,Other,2.2
+SW7,Tongkang,EW23,Clementi,Other,2.11
+SW7,Tongkang,SE2,Rumbia,Within Sengkang,2.11
+SW7,Tongkang,NS23,Somerset,Other,1.95
+SW7,Tongkang,DT28,Kaki Bukit,Other,1.91
+SW7,Tongkang,DT6,King Albert Park,Other,1.89
+SW7,Tongkang,EW22,Dover,Other,1.86
+SW7,Tongkang,CC34/DT16,Bayfront,Other,1.86
+SW7,Tongkang,DT13,Rochor,Other,1.7
+SW7,Tongkang,NS19,Toa Payoh,Other,1.7
+SW7,Tongkang,CC17/TE9,Caldecott,Other,1.34
+SW7,Tongkang,EW6,Kembangan,Other,1.34
+SW7,Tongkang,PW7,Soo Teck,Punggol,1.32
+SW7,Tongkang,DT7,Sixth Avenue,Other,1.32
+SW7,Tongkang,DT27,Ubi,Other,1.27
+SW7,Tongkang,NE15,Buangkok,Other,1.23
+SW7,Tongkang,TE19,Shenton Way,Other,1.23
+SW7,Tongkang,DT8,Tan Kah Kee,Other,1.18
+SW7,Tongkang,NS21/DT11,Newton,Other,1.14
+SW7,Tongkang,DT2,Cashew,Other,1.05
+SW7,Tongkang,CC28,Telok Blangah,Other,1.02
+SW7,Tongkang,NS13,Yishun,Other,1.02
+SW7,Tongkang,DT5,Beauty World,Other,1.0
+SW7,Tongkang,EW5,Bedok,Other,1.0
+SW7,Tongkang,EW7,Eunos,Other,1.0
+SW7,Tongkang,DT29,Bedok North,Other,0.98
+SW7,Tongkang,BP6/DT1,Bukit Panjang,Other,0.98
+SW7,Tongkang,EW18,Redhill,Other,0.93
+SW7,Tongkang,PE1,Cove,Punggol,0.86
+SW7,Tongkang,CG1/DT35,Expo,Other,0.84
+SW7,Tongkang,EW2/DT32,Tampines,Other,0.8
+SW7,Tongkang,SE5,Ranggung,Within Sengkang,0.8
+SW7,Tongkang,TE13,Orchard Boulevard,Other,0.75
+SW7,Tongkang,PE7,Damai,Punggol,0.7
+SW7,Tongkang,PW4,Samudera,Punggol,0.7
+SW7,Tongkang,CC25,Haw Par Villa,Other,0.68
+SW7,Tongkang,DT20,Fort Canning,Other,0.68
+SW7,Tongkang,EW17,Tiong Bahru,Other,0.68
+SW7,Tongkang,CC7,Mountbatten,Other,0.66
+SW7,Tongkang,SE4,Kangkar,Within Sengkang,0.66
+SW7,Tongkang,EW9,Aljunied,Other,0.64
+SW7,Tongkang,CC8,Dakota,Other,0.61
+SW7,Tongkang,PE2,Meridian,Punggol,0.59
+SW7,Tongkang,TE15,Great World,Other,0.59
+SW7,Tongkang,TE7,Bright Hill,Other,0.59
+SW7,Tongkang,DT31,Tampines West,Other,0.57
+SW7,Tongkang,EW28,Pioneer,Other,0.55
+SW7,Tongkang,EW29,Joo Koon,Other,0.55
+SW7,Tongkang,DT23,Bendemeer,Other,0.5
+SW7,Tongkang,DT30,Bedok Reservoir,Other,0.5
+SW7,Tongkang,EW19,Queenstown,Other,0.5
+SW7,Tongkang,EW4,Tanah Merah,Other,0.5
+SW7,Tongkang,NS17/CC15,Bishan,Other,0.5
+SW7,Tongkang,EW27,Boon Lay,Other,0.48
+SW7,Tongkang,CC5,Nicoll Highway,Other,0.45
+SW7,Tongkang,DT33,Tampines East,Other,0.43
+SW7,Tongkang,CC26,Pasir Panjang,Other,0.41
+SW7,Tongkang,DT21,Bencoolen,Other,0.41
+SW7,Tongkang,EW25,Chinese Garden,Other,0.41
+SW7,Tongkang,DT34,Upper Changi,Other,0.39
+SW7,Tongkang,PW5,Nibong,Punggol,0.39
+SW7,Tongkang,CC21,Holland Village,Other,0.36
+SW7,Tongkang,DT10,Stevens,Other,0.36
+SW7,Tongkang,TE22,Gardens by the Bay,Other,0.36
+SW7,Tongkang,EW3,Simei,Other,0.36
+SW7,Tongkang,EW11,Lavender,Other,0.34
+SW7,Tongkang,NS2,Bukit Batok,Other,0.34
+SW7,Tongkang,PW1,Sam Kee,Punggol,0.34
+SW7,Tongkang,CC16,Marymount,Other,0.32
+SW7,Tongkang,EW1,Pasir Ris,Other,0.3
+SW7,Tongkang,EW20,Commonwealth,Other,0.3
+SW7,Tongkang,NS27/CC33/TE20,Marina Bay,Other,0.3
+SW7,Tongkang,CC12,Bartley,Other,0.25
+SW7,Tongkang,CC19/DT9,Botanic Gardens,Other,0.25
+SW7,Tongkang,CC6,Stadium,Other,0.25
+SW7,Tongkang,EW30,Gul Circle,Other,0.25
+SW7,Tongkang,NS4/BP1,Choa Chu Kang,Other,0.25
+SW7,Tongkang,PE6,Oasis,Punggol,0.23
+SW7,Tongkang,NS16,Ang Mo Kio,Other,0.2
+SW7,Tongkang,TE12,Napier,Other,0.2
+SW7,Tongkang,DT3,Hillview,Other,0.18
+SW7,Tongkang,NS18,Braddell,Other,0.18
+SW7,Tongkang,PW6,Sumang,Punggol,0.18
+SW7,Tongkang,SE3,Bakau,Within Sengkang,0.18
+SW7,Tongkang,EW31,Tuas Crescent,Other,0.16
+SW7,Tongkang,NS7,Kranji,Other,0.14
+SW7,Tongkang,NS9/TE2,Woodlands,Other,0.14
+SW7,Tongkang,PW3,Punggol Point,Punggol,0.14
+SW7,Tongkang,TE18,Maxwell,Other,0.14
+SW7,Tongkang,EW26,Lakeside,Other,0.11
+SW7,Tongkang,NS28,Marina South Pier,Other,0.09
+SW7,Tongkang,PE5,Kadaloor,Punggol,0.09
+SW7,Tongkang,NS14,Khatib,Other,0.07
+SW7,Tongkang,NS3,Bukit Gombak,Other,0.07
+SW7,Tongkang,TE16,Havelock,Other,0.07
+SW7,Tongkang,TE27,Marine Terrace,Other,0.07
+SW7,Tongkang,DT25,Mattar,Other,0.05
+SW7,Tongkang,TE8,Upper Thomson,Other,0.05
+SW7,Tongkang,CG2,Changi Airport,Other,0.02
+SW7,Tongkang,DT22,Jalan Besar,Other,0.02
+SW7,Tongkang,DT24,Geylang Bahru,Other,0.02
+SW7,Tongkang,EW10,Kallang,Other,0.02
+SW7,Tongkang,NS10,Admiralty,Other,0.02
+SW7,Tongkang,NS5,Yew Tee,Other,0.02
+SW7,Tongkang,TE1,Woodlands North,Other,0.02
+SW7,Tongkang,TE26,Marine Parade,Other,0.02
+SW7,Tongkang,TE5,Lentor,Other,0.02
+SW8,Renjong,SW6,Layar,Within Sengkang,13.09
+SW8,Renjong,SW5,Fernvale,Within Sengkang,11.32
+SW8,Renjong,NE16/STC,Sengkang,Within Sengkang,9.32
+SW8,Renjong,SW7,Tongkang,Within Sengkang,7.39
+SW8,Renjong,SW4,Thanggam,Within Sengkang,6.14
+SW8,Renjong,EW16/NE3/TE17,Outram Park,Other,5.09
+SW8,Renjong,NE9,Boon Keng,Other,5.0
+SW8,Renjong,NE10,Potong Pasir,Other,4.59
+SW8,Renjong,NE1/CC29,HarbourFront,Other,3.93
+SW8,Renjong,TE14/NS22,Orchard,Other,3.89
+SW8,Renjong,NE18,Punggol Coast,Other,3.89
+SW8,Renjong,NE13,Kovan,Other,3.8
+SW8,Renjong,NE17/PTC,Punggol,Punggol,3.66
+SW8,Renjong,EW15,Tanjong Pagar,Other,3.57
+SW8,Renjong,DT18,Telok Ayer,Other,3.36
+SW8,Renjong,CC11,Tai Seng,Other,3.32
+SW8,Renjong,EW12/DT14,Bugis,Other,3.18
+SW8,Renjong,EW14/NS26,Raffles Place,Other,3.07
+SW8,Renjong,NE14,Hougang,Other,3.07
+SW8,Renjong,DT17,Downtown,Other,3.0
+SW8,Renjong,NS20,Novena,Other,2.95
+SW8,Renjong,EW8/CC9,Paya Lebar,Other,2.84
+SW8,Renjong,NE8,Farrer Park,Other,2.57
+SW8,Renjong,NS24/NE6/CC1,Dhoby Ghaut,Other,2.52
+SW8,Renjong,SW2,Farmway,Within Sengkang,2.45
+SW8,Renjong,NE7/DT12,Little India,Other,2.27
+SW8,Renjong,NS21/DT11,Newton,Other,2.07
+SW8,Renjong,CC4/DT15,Promenade,Other,2.02
+SW8,Renjong,NE12/CC13,Serangoon,Other,1.95
+SW8,Renjong,SW1,Cheng Lim,Within Sengkang,1.91
+SW8,Renjong,NE4/DT19,Chinatown,Other,1.89
+SW8,Renjong,CC23,one-north,Other,1.61
+SW8,Renjong,CC10/DT26,MacPherson,Other,1.57
+SW8,Renjong,CG1/DT35,Expo,Other,1.55
+SW8,Renjong,CC12,Bartley,Other,1.52
+SW8,Renjong,EW21/CC22,Buona Vista,CBD,1.52
+SW8,Renjong,SE1,Compassvale,Within Sengkang,1.36
+SW8,Renjong,DT28,Kaki Bukit,Other,1.25
+SW8,Renjong,CC24,Kent Ridge,Other,1.23
+SW8,Renjong,EW24/NS1,Jurong East,Other,1.23
+SW8,Renjong,NS25/EW13,City Hall,Other,1.16
+SW8,Renjong,CC34/DT16,Bayfront,Other,1.14
+SW8,Renjong,NS23,Somerset,Other,1.09
+SW8,Renjong,DT27,Ubi,Other,1.07
+SW8,Renjong,EW7,Eunos,Other,1.05
+SW8,Renjong,CC3,Esplanade,Other,1.02
+SW8,Renjong,NE11,Woodleigh,Other,1.02
+SW8,Renjong,SE5,Ranggung,Within Sengkang,1.0
+SW8,Renjong,CC27,Labrador Park,Other,0.93
+SW8,Renjong,TE19,Shenton Way,Other,0.91
+SW8,Renjong,NS19,Toa Payoh,Other,0.89
+SW8,Renjong,EW18,Redhill,Other,0.8
+SW8,Renjong,PE3,Coral Edge,Punggol,0.8
+SW8,Renjong,PE6,Oasis,Punggol,0.8
+SW8,Renjong,EW23,Clementi,Other,0.77
+SW8,Renjong,NS17/CC15,Bishan,Other,0.77
+SW8,Renjong,SE2,Rumbia,Within Sengkang,0.77
+SW8,Renjong,EW19,Queenstown,Other,0.73
+SW8,Renjong,TE15,Great World,Other,0.7
+SW8,Renjong,NE5,Clarke Quay,Other,0.68
+SW8,Renjong,DT5,Beauty World,Other,0.61
+SW8,Renjong,SW3,Kupang,Within Sengkang,0.61
+SW8,Renjong,EW17,Tiong Bahru,Other,0.59
+SW8,Renjong,PW5,Nibong,Punggol,0.57
+SW8,Renjong,EW5,Bedok,Other,0.52
+SW8,Renjong,EW11,Lavender,Other,0.5
+SW8,Renjong,PE5,Kadaloor,Punggol,0.5
+SW8,Renjong,DT6,King Albert Park,Other,0.45
+SW8,Renjong,DT7,Sixth Avenue,Other,0.45
+SW8,Renjong,EW9,Aljunied,Other,0.45
+SW8,Renjong,CC17/TE9,Caldecott,Other,0.41
+SW8,Renjong,EW27,Boon Lay,Other,0.41
+SW8,Renjong,PE2,Meridian,Punggol,0.41
+SW8,Renjong,PE7,Damai,Punggol,0.41
+SW8,Renjong,EW31,Tuas Crescent,Other,0.41
+SW8,Renjong,CC2,Bras Basah,Other,0.39
+SW8,Renjong,PW4,Samudera,Punggol,0.39
+SW8,Renjong,CC20,Farrer Road,Other,0.34
+SW8,Renjong,CC8,Dakota,Other,0.34
+SW8,Renjong,DT13,Rochor,Other,0.34
+SW8,Renjong,PW3,Punggol Point,Punggol,0.32
+SW8,Renjong,CC32,Prince Edward Road,Other,0.3
+SW8,Renjong,CC14,Lorong Chuan,Other,0.3
+SW8,Renjong,CC26,Pasir Panjang,Other,0.27
+SW8,Renjong,EW2/DT32,Tampines,Other,0.27
+SW8,Renjong,SE4,Kangkar,Within Sengkang,0.27
+SW8,Renjong,DT20,Fort Canning,Other,0.25
+SW8,Renjong,PW1,Sam Kee,Punggol,0.25
+SW8,Renjong,EW22,Dover,Other,0.23
+SW8,Renjong,CC16,Marymount,Other,0.2
+SW8,Renjong,CC21,Holland Village,Other,0.2
+SW8,Renjong,NS16,Ang Mo Kio,Other,0.18
+SW8,Renjong,NS28,Marina South Pier,Other,0.18
+SW8,Renjong,PW7,Soo Teck,Punggol,0.18
+SW8,Renjong,CC5,Nicoll Highway,Other,0.16
+SW8,Renjong,EW26,Lakeside,Other,0.16
+SW8,Renjong,NE15,Buangkok,Other,0.16
+SW8,Renjong,NS18,Braddell,Other,0.16
+SW8,Renjong,SE3,Bakau,Within Sengkang,0.16
+SW8,Renjong,EW28,Pioneer,Other,0.14
+SW8,Renjong,EW6,Kembangan,Other,0.14
+SW8,Renjong,PE4,Riviera,Punggol,0.14
+SW8,Renjong,CC7,Mountbatten,Other,0.11
+SW8,Renjong,DT31,Tampines West,Other,0.11
+SW8,Renjong,EW4,Tanah Merah,Other,0.11
+SW8,Renjong,EW29,Joo Koon,Other,0.09
+SW8,Renjong,NS12,Canberra,Other,0.09
+SW8,Renjong,NS15,Yio Chu Kang,Other,0.09
+SW8,Renjong,TE12,Napier,Other,0.09
+SW8,Renjong,NS11,Sembawang,Other,0.07
+SW8,Renjong,TE11,Stevens,Other,0.07
+SW8,Renjong,TE7,Bright Hill,Other,0.07
+SW8,Renjong,BP6/DT1,Bukit Panjang,Other,0.05
+SW8,Renjong,CC19/DT9,Botanic Gardens,Other,0.05
+SW8,Renjong,CC25,Haw Par Villa,Other,0.05
+SW8,Renjong,DT10,Stevens,Other,0.05
+SW8,Renjong,DT30,Bedok Reservoir,Other,0.05
+SW8,Renjong,DT8,Tan Kah Kee,Other,0.05
+SW8,Renjong,TE13,Orchard Boulevard,Other,0.05
+SW8,Renjong,TE18,Maxwell,Other,0.05
+SW8,Renjong,TE24,Katong Park,Other,0.05
+SW8,Renjong,CC28,Telok Blangah,Other,0.02
+SW8,Renjong,CC6,Stadium,Other,0.02
+SW8,Renjong,CG2,Changi Airport,Other,0.02
+SW8,Renjong,DT23,Bendemeer,Other,0.02
+SW8,Renjong,DT25,Mattar,Other,0.02
+SW8,Renjong,DT29,Bedok North,Other,0.02
+SW8,Renjong,DT34,Upper Changi,Other,0.02
+SW8,Renjong,EW10,Kallang,Other,0.02
+SW8,Renjong,EW33,Tuas Link,Other,0.02
+SW8,Renjong,NS13,Yishun,Other,0.02
+SW8,Renjong,NS2,Bukit Batok,Other,0.02
+SW8,Renjong,NS5,Yew Tee,Other,0.02
+SW8,Renjong,NS7,Kranji,Other,0.02
+SW8,Renjong,NS9/TE2,Woodlands,Other,0.02
+SW8,Renjong,PW6,Sumang,Punggol,0.02
+SW8,Renjong,TE1,Woodlands North,Other,0.02
+SW8,Renjong,TE22,Gardens by the Bay,Other,0.02

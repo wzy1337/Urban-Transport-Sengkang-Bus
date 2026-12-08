@@ -1,0 +1,31 @@
+Timestamp,Do you live in Sengkang?,What is your nearest LRT station?,"Where do you usually commute to? (Please state a township eg: Jurong East, Joo Chiat, Tuas, etc)",How often do you travel between Sengkang and the destination stated in the previous question,What time do you usually leave home for this trip on a weekday morning?,"How long does your journey usually take (in minutes) to the workplace using your usual mode of public transit (Bus, MRT, LRT) during peak hours",Do you think the current City Direct or Express buses are beneficial to you?,Would you rather a slightly longer travel time if you have a direct bus service that charges EXPRESS fares ($1 more than trunk fares and you CANNOT use concession pass),Would you rather a slightly longer travel time if you have a direct bus service that charges TRUNK fares (You CAN use concession pass),How much longer (in minutes) would you be willing to travel by direct bus vs MRT?,How far would you be willing to walk to catch a direct bus to your destination?,How long would you be willing to wait between buses (in minutes)?
+19/11/2026 20:28:22,No,,,,,10,"No, I'm not served by a city direct or express bus",No,Yes,10,The nearest possible bus stop,10
+19/11/2026 20:32:37,Yes,Farmway,Bugis/Little India (Fortune Centre area),At least once a week,7:30 - 7:44 am,70,"No, I'm not served by a city direct or express bus",No,Yes,10,The nearest possible bus stop,10
+19/11/2026 20:35:23,Yes,Layar,Upper changi,At least once a week,8:00 - 8:29 am,65,"No, it's too expensive",Yes,,20,The nearest possible bus stop,5
+19/11/2026 20:44:15,No,,,,,30,"No, it doesn't take me to my destination",No,Yes,0,1 bus stop from the nearest possible stop (~300m),7
+19/11/2026 20:47:52,No,,,,,66,"No, I'm not served by a city direct or express bus",No,Yes,15,1 bus stop from the nearest possible stop (~300m),15
+19/11/2026 20:55:14,No,,,,,20,"No, I'm not served by a city direct or express bus",Yes,,60,1 bus stop from the nearest possible stop (~300m),20
+19/11/2026 20:58:26,No,,,,,35,"No, it's too slow",No,No,10,The nearest possible bus stop,12
+19/11/2026 21:15:58,Yes,Rumbia,Pasir Ris,At least once a week,After 9:45 am,30,"No, I'm not served by a city direct or express bus",No,Yes,15,1 bus stop from the nearest possible stop (~300m),10
+19/11/2026 21:20:20,No,,,,,75,"No, I'm not served by a city direct or express bus",Yes,,15,The nearest possible bus stop,5
+19/11/2026 21:46:41,Yes,Farmway,somerset,At least once a month,After 9:45 am,60,"No, I'm not served by a city direct or express bus",Yes,,30,The nearest possible bus stop,7
+19/11/2026 21:52:26,Yes,Fernvale ,"Toa Payoh, upper Changi, serangoon",At least once a week,9:00 - 9:45 am,60,Yes,No,Yes,5,The nearest possible bus stop,5
+19/11/2026 22:31:13,Yes,Cheng lim,Upper Changi ,At least once a week,8:00 - 8:29 am,45,Yes,Yes,,25,1 bus stop from the nearest possible stop (~300m),5
+19/11/2026 22:36:37,Yes,Senkang,Dover,At least twice a day (to and from Sengkang),7:45 - 7:59 am,60,"No, it doesn't take me to my destination",No,Yes,15,The nearest possible bus stop,5
+19/11/2026 22:59:14,No,,,,,60,"No, I'm not served by a city direct or express bus",No,No,0,1 bus stop from the nearest possible stop (~300m),10
+19/11/2026 23:02:03,Yes,Farmway,Clementi,At least once a week,After 9:45 am,180,"No, I'm not served by a city direct or express bus",No,Yes,195,The nearest possible bus stop,10
+20/11/2026 09:37:27,No,,,,,1.5,"No, it doesn't take me to my destination",No,Yes,10,1 bus stop from the nearest possible stop (~300m),10
+20/11/2026 21:05:53,Yes,Fernvale,Central,At least twice a day (to and from Sengkang),Before 7:30 am,60,"No, it doesn't take me to my destination",No,Yes,30,The nearest possible bus stop,15
+20/11/2026 21:32:36,Yes,Fernvale ,Kent Ridge,At least twice a day (to and from Sengkang),8:00 - 8:29 am,90,"No, I'm not served by a city direct or express bus",No,No,15,The nearest possible bus stop,10
+21/11/2026 19:33:43,Yes,Ranggung my goat,SUTD Upper Changi,At least once a week,9:00 - 9:45 am,100,"No, it doesn't take me to my destination",Yes,,20,1 bus stop from the nearest possible stop (~300m),10
+24/11/2026 20:45:49,Yes,sengkang,"orchard, upper changi ",At least twice a day (to and from Sengkang),8:00 - 8:29 am,50,"No, it's too slow",No,Yes,10,The nearest possible bus stop,8
+25/11/2026 12:56:37,No,,,,,15,Yes,No,Yes,7,2 bus stops from the nearest possible stop (~600m),10
+26/11/2026 15:09:08,Yes,Compassvale,Tampines,At least twice a day (to and from Sengkang),8:00 - 8:29 am,45,"No, I'm not served by a city direct or express bus",No,No,20,The nearest possible bus stop,8
+26/11/2026 15:17:43,No,,,,,60,"No, I'm not served by a city direct or express bus",Yes,,15,1 bus stop from the nearest possible stop (~300m),10
+26/11/2026 15:19:36,No,,,,,50,"No, I'm not served by a city direct or express bus",No,Yes,10,The nearest possible bus stop,10
+26/11/2026 15:20:50,Yes,Tongkang,Kent Ridge,At least twice a day (to and from Sengkang),7:30 - 7:44 am,90,"No, it doesn't take me to my destination",No,Yes,15,The nearest possible bus stop,5
+26/11/2026 15:33:03,No,,,,,25,"No, it doesn't take me to my destination",Yes,,10,The nearest possible bus stop,10
+26/11/2026 19:43:34,No,,,,,75,"No, I'm not served by a city direct or express bus",No,No,10,1 bus stop from the nearest possible stop (~300m),5
+30/11/2026 21:04:19,Yes,Compassvale,Tampines,At least twice a day (to and from Sengkang),After 9:45 am,30,"No, I'm not served by a city direct or express bus",No,No,15,1 bus stop from the nearest possible stop (~300m),10
+01/12/2026 22:28:54,No,,,,,90,"No, I'm not served by a city direct or express bus",No,No,0,2 bus stops from the nearest possible stop (~600m),10
+02/12/2026 10:58:48,Yes,Rumbia,Kent Ridge/Clementi,At least twice a day (to and from Sengkang),9:00 - 9:45 am,75,"No, I'm not served by a city direct or express bus",Yes,,-25,2 bus stops from the nearest possible stop (~600m),20

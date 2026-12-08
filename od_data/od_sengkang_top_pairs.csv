@@ -1,0 +1,21 @@
+rank,origin,origin_name,destination,dest_name,dest_group,trips_per_h,share_pct,cum_share_pct
+1,SW5,Fernvale,EW16/NE3/TE17,Outram Park,Other,30.0,0.6,0.6
+2,SW5,Fernvale,NE9,Boon Keng,Other,29.0,0.6,1.2
+3,SW5,Fernvale,CC11,Tai Seng,Other,29.0,0.6,1.8
+4,SE2,Rumbia,NE9,Boon Keng,Other,28.0,0.6,2.4
+5,SW4,Thanggam,EW14/NS26,Raffles Place,Other,28.0,0.6,3.0
+6,SW5,Fernvale,EW14/NS26,Raffles Place,Other,27.0,0.6,3.5
+7,SE2,Rumbia,EW16/NE3/TE17,Outram Park,Other,27.0,0.6,4.1
+8,SE2,Rumbia,NE1/CC29,HarbourFront,Other,26.0,0.5,4.6
+9,SW5,Fernvale,NE10,Potong Pasir,Other,25.0,0.5,5.1
+10,SW5,Fernvale,NE1/CC29,HarbourFront,Other,25.0,0.5,5.6
+11,SE2,Rumbia,EW14/NS26,Raffles Place,Other,24.0,0.5,6.1
+12,SE1,Compassvale,EW14/NS26,Raffles Place,Other,22.0,0.5,6.6
+13,SE2,Rumbia,EW15,Tanjong Pagar,Other,22.0,0.5,7.0
+14,SW5,Fernvale,NE7/DT12,Little India,Other,22.0,0.5,7.5
+15,SE2,Rumbia,CC11,Tai Seng,Other,22.0,0.5,7.9
+16,SE1,Compassvale,EW16/NE3/TE17,Outram Park,Other,22.0,0.5,8.4
+17,SE2,Rumbia,NE10,Potong Pasir,Other,22.0,0.4,8.8
+18,SE2,Rumbia,NE12/CC13,Serangoon,Other,21.0,0.4,9.3
+19,SW5,Fernvale,NE13,Kovan,Other,20.0,0.4,9.7
+20,SW5,Fernvale,NE4/DT19,Chinatown,Other,20.0,0.4,10.1

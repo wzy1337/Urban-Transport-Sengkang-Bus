@@ -1,0 +1,174 @@
+dest,hub,rail_transfers_after_lrt,dest_name,hub_name,cluster
+BP6/DT1,NE12/CC13,2.0,Bukit Panjang,Serangoon,Change at Serangoon
+CC10/DT26,NE12/CC13,1.0,MacPherson,Serangoon,Change at Serangoon
+CC11,NE12/CC13,1.0,Tai Seng,Serangoon,Change at Serangoon
+CC12,NE12/CC13,1.0,Bartley,Serangoon,Change at Serangoon
+CC14,NE12/CC13,1.0,Lorong Chuan,Serangoon,Change at Serangoon
+CC16,NE12/CC13,1.0,Marymount,Serangoon,Change at Serangoon
+CC17/TE9,NE12/CC13,1.0,Caldecott,Serangoon,Change at Serangoon
+CC19/DT9,NE12/CC13,1.0,Botanic Gardens,Serangoon,Change at Serangoon
+CC2,NS24/NE6/CC1,1.0,Bras Basah,Dhoby Ghaut,Change at Dhoby Ghaut
+CC20,NE12/CC13,1.0,Farrer Road,Serangoon,Change at Serangoon
+CC21,NE12/CC13,1.0,Holland Village,Serangoon,Change at Serangoon
+CC23,NE12/CC13,1.0,one-north,Serangoon,Change at Serangoon
+CC24,NE12/CC13,1.0,Kent Ridge,Serangoon,Change at Serangoon
+CC25,NE12/CC13,1.0,Haw Par Villa,Serangoon,Change at Serangoon
+CC26,NE12/CC13,1.0,Pasir Panjang,Serangoon,Change at Serangoon
+CC27,NE1/CC29,1.0,Labrador Park,HarbourFront,Change at HarbourFront
+CC28,NE1/CC29,1.0,Telok Blangah,HarbourFront,Change at HarbourFront
+CC3,NS24/NE6/CC1,1.0,Esplanade,Dhoby Ghaut,Change at Dhoby Ghaut
+CC31,NE1/CC29,1.0,Cantonment,HarbourFront,Change at HarbourFront
+CC32,NS24/NE6/CC1,1.0,Prince Edward Road,Dhoby Ghaut,Change at Dhoby Ghaut
+CC34/DT16,NE7/DT12,1.0,Bayfront,Little India,CBD
+CC4/DT15,NE7/DT12,1.0,Promenade,Little India,Change at Little India
+CC5,NE12/CC13,1.0,Nicoll Highway,Serangoon,Change at Serangoon
+CC6,NE12/CC13,1.0,Stadium,Serangoon,Change at Serangoon
+CC7,NE12/CC13,1.0,Mountbatten,Serangoon,Change at Serangoon
+CC8,NE12/CC13,1.0,Dakota,Serangoon,Change at Serangoon
+CG1/DT35,NE12/CC13,3.0,Expo,Serangoon,Change at Serangoon
+DT10,NE7/DT12,1.0,Stevens,Little India,Change at Little India
+DT13,NE7/DT12,1.0,Rochor,Little India,Change at Little India
+DT17,NE7/DT12,1.0,Downtown,Little India,CBD
+DT18,NE4/DT19,1.0,Telok Ayer,Chinatown,CBD
+DT2,NE12/CC13,2.0,Cashew,Serangoon,Change at Serangoon
+DT20,NE4/DT19,1.0,Fort Canning,Chinatown,Change at Chinatown
+DT21,NE4/DT19,1.0,Bencoolen,Chinatown,Change at Chinatown
+DT22,NE12/CC13,2.0,Jalan Besar,Serangoon,Change at Serangoon
+DT23,NE12/CC13,2.0,Bendemeer,Serangoon,Change at Serangoon
+DT24,NE12/CC13,2.0,Geylang Bahru,Serangoon,Change at Serangoon
+DT25,NE12/CC13,2.0,Mattar,Serangoon,Change at Serangoon
+DT27,NE12/CC13,2.0,Ubi,Serangoon,Change at Serangoon
+DT28,NE12/CC13,2.0,Kaki Bukit,Serangoon,Change at Serangoon
+DT29,NE12/CC13,2.0,Bedok North,Serangoon,Change at Serangoon
+DT3,NE12/CC13,2.0,Hillview,Serangoon,Change at Serangoon
+DT30,NE12/CC13,2.0,Bedok Reservoir,Serangoon,Change at Serangoon
+DT33,NE12/CC13,2.0,Tampines East,Serangoon,Change at Serangoon
+DT34,NE12/CC13,2.0,Upper Changi,Serangoon,Change at Serangoon
+DT4,NE12/CC13,2.0,Hume,Serangoon,Change at Serangoon
+DT5,NE12/CC13,2.0,Beauty World,Serangoon,Change at Serangoon
+DT6,NE12/CC13,2.0,King Albert Park,Serangoon,Change at Serangoon
+DT7,NE12/CC13,2.0,Sixth Avenue,Serangoon,Change at Serangoon
+DT8,NE12/CC13,2.0,Tan Kah Kee,Serangoon,Change at Serangoon
+EW11,NE12/CC13,2.0,Lavender,Serangoon,Change at Serangoon
+EW12/DT14,NE7/DT12,1.0,Bugis,Little India,Change at Little India
+EW14/NS26,NS24/NE6/CC1,1.0,Raffles Place,Dhoby Ghaut,CBD
+EW15,EW16/NE3/TE17,1.0,Tanjong Pagar,Outram Park,CBD
+EW16/NE3/TE17,,0.0,Outram Park,,NEL: Little India-HarbourFront (no change)
+EW17,EW16/NE3/TE17,1.0,Tiong Bahru,Outram Park,Change at Outram Park
+EW18,EW16/NE3/TE17,1.0,Redhill,Outram Park,Change at Outram Park
+EW19,EW16/NE3/TE17,1.0,Queenstown,Outram Park,Change at Outram Park
+EW2/DT32,NE12/CC13,2.0,Tampines,Serangoon,Change at Serangoon
+EW20,NE12/CC13,2.0,Commonwealth,Serangoon,Change at Serangoon
+EW21/CC22,NE12/CC13,1.0,Buona Vista,Serangoon,Change at Serangoon
+EW22,NE12/CC13,2.0,Dover,Serangoon,Change at Serangoon
+EW23,NE12/CC13,2.0,Clementi,Serangoon,Change at Serangoon
+EW24/NS1,NE12/CC13,2.0,Jurong East,Serangoon,Change at Serangoon
+EW25,NE12/CC13,2.0,Chinese Garden,Serangoon,Change at Serangoon
+EW26,NE12/CC13,2.0,Lakeside,Serangoon,Change at Serangoon
+EW27,NE12/CC13,2.0,Boon Lay,Serangoon,Change at Serangoon
+EW28,NE12/CC13,2.0,Pioneer,Serangoon,Change at Serangoon
+EW29,NE12/CC13,2.0,Joo Koon,Serangoon,Change at Serangoon
+EW3,NE12/CC13,2.0,Simei,Serangoon,Change at Serangoon
+EW30,NE12/CC13,2.0,Gul Circle,Serangoon,Change at Serangoon
+EW31,NE12/CC13,2.0,Tuas Crescent,Serangoon,Change at Serangoon
+EW33,NE12/CC13,2.0,Tuas Link,Serangoon,Change at Serangoon
+EW4,NE12/CC13,2.0,Tanah Merah,Serangoon,Change at Serangoon
+EW5,NE12/CC13,2.0,Bedok,Serangoon,Change at Serangoon
+EW6,NE12/CC13,2.0,Kembangan,Serangoon,Change at Serangoon
+EW7,NE12/CC13,2.0,Eunos,Serangoon,Change at Serangoon
+EW8/CC9,NE12/CC13,1.0,Paya Lebar,Serangoon,Change at Serangoon
+EW9,NE12/CC13,2.0,Aljunied,Serangoon,Change at Serangoon
+NE1/CC29,,0.0,HarbourFront,,NEL: Little India-HarbourFront (no change)
+NE10,,0.0,Potong Pasir,,NEL: Woodleigh-Farrer Park (no change)
+NE11,,0.0,Woodleigh,,NEL: Woodleigh-Farrer Park (no change)
+NE12/CC13,,0.0,Serangoon,,NEL: Buangkok-Serangoon (no change)
+NE13,,0.0,Kovan,,NEL: Buangkok-Serangoon (no change)
+NE14,,0.0,Hougang,,NEL: Buangkok-Serangoon (no change)
+NE15,,0.0,Buangkok,,NEL: Buangkok-Serangoon (no change)
+NE16/STC,,0.0,Sengkang,,Within Sengkang
+NE17/PTC,,0.0,Punggol,,Punggol
+NE18,,0.0,Punggol Coast,,Punggol
+NE4/DT19,,0.0,Chinatown,,CBD
+NE5,,0.0,Clarke Quay,,CBD
+NE7/DT12,,0.0,Little India,,NEL: Little India-HarbourFront (no change)
+NE8,,0.0,Farrer Park,,NEL: Woodleigh-Farrer Park (no change)
+NE9,,0.0,Boon Keng,,NEL: Woodleigh-Farrer Park (no change)
+NS11,NE12/CC13,2.0,Sembawang,Serangoon,Change at Serangoon
+NS13,NE12/CC13,2.0,Yishun,Serangoon,Change at Serangoon
+NS15,NE12/CC13,2.0,Yio Chu Kang,Serangoon,Change at Serangoon
+NS16,NE12/CC13,2.0,Ang Mo Kio,Serangoon,Change at Serangoon
+NS17/CC15,NE12/CC13,1.0,Bishan,Serangoon,Change at Serangoon
+NS18,NE12/CC13,2.0,Braddell,Serangoon,Change at Serangoon
+NS19,NE12/CC13,2.0,Toa Payoh,Serangoon,Change at Serangoon
+NS2,NE12/CC13,3.0,Bukit Batok,Serangoon,Change at Serangoon
+NS20,NE12/CC13,2.0,Novena,Serangoon,Change at Serangoon
+NS21/DT11,NE7/DT12,1.0,Newton,Little India,Change at Little India
+NS23,NS24/NE6/CC1,1.0,Somerset,Dhoby Ghaut,Change at Dhoby Ghaut
+NS24/NE6/CC1,,0.0,Dhoby Ghaut,,NEL: Little India-HarbourFront (no change)
+NS25/EW13,NS24/NE6/CC1,1.0,City Hall,Dhoby Ghaut,CBD
+NS28,NS24/NE6/CC1,1.0,Marina South Pier,Dhoby Ghaut,Change at Dhoby Ghaut
+NS3,NE12/CC13,2.0,Bukit Gombak,Serangoon,Change at Serangoon
+NS4/BP1,NE12/CC13,2.0,Choa Chu Kang,Serangoon,Change at Serangoon
+NS5,NE12/CC13,2.0,Yew Tee,Serangoon,Change at Serangoon
+NS7,NE12/CC13,2.0,Kranji,Serangoon,Change at Serangoon
+NS8,NE12/CC13,2.0,Marsiling,Serangoon,Change at Serangoon
+NS9/TE2,NE12/CC13,2.0,Woodlands,Serangoon,Change at Serangoon
+PE2,,,Meridian,,Punggol
+PE3,,,Coral Edge,,Punggol
+PE5,,,Kadaloor,,Punggol
+PE6,,,Oasis,,Punggol
+PE7,,,Damai,,Punggol
+PW1,,,Sam Kee,,Punggol
+PW4,,,Samudera,,Punggol
+PW5,,,Nibong,,Punggol
+PW6,,,Sumang,,Punggol
+PW7,,,Soo Teck,,Punggol
+SE2,,,Rumbia,,Within Sengkang
+SE3,,,Bakau,,Within Sengkang
+SE4,,,Kangkar,,Within Sengkang
+SE5,,,Ranggung,,Within Sengkang
+SW1,,,Cheng Lim,,Within Sengkang
+SW2,,,Farmway,,Within Sengkang
+SW3,,,Kupang,,Within Sengkang
+SW4,,,Thanggam,,Within Sengkang
+SW5,,,Fernvale,,Within Sengkang
+SW6,,,Layar,,Within Sengkang
+SW7,,,Tongkang,,Within Sengkang
+SW8,,,Renjong,,Within Sengkang
+TE1,NE12/CC13,2.0,Woodlands North,Serangoon,Change at Serangoon
+TE11,NE12/CC13,2.0,Stevens,Serangoon,Change at Serangoon
+TE12,NE12/CC13,2.0,Napier,Serangoon,Change at Serangoon
+TE13,NE12/CC13,2.0,Orchard Boulevard,Serangoon,Change at Serangoon
+TE14/NS22,NS24/NE6/CC1,1.0,Orchard,Dhoby Ghaut,Change at Dhoby Ghaut
+TE15,EW16/NE3/TE17,1.0,Great World,Outram Park,Change at Outram Park
+TE16,EW16/NE3/TE17,1.0,Havelock,Outram Park,Change at Outram Park
+TE18,EW16/NE3/TE17,1.0,Maxwell,Outram Park,CBD
+TE19,EW16/NE3/TE17,1.0,Shenton Way,Outram Park,CBD
+TE22,NS24/NE6/CC1,2.0,Gardens by the Bay,Dhoby Ghaut,Change at Dhoby Ghaut
+TE24,NS24/NE6/CC1,2.0,Katong Park,Dhoby Ghaut,Change at Dhoby Ghaut
+TE25,NS24/NE6/CC1,2.0,Tanjong Katong,Dhoby Ghaut,Change at Dhoby Ghaut
+TE26,NS24/NE6/CC1,2.0,Marine Parade,Dhoby Ghaut,Change at Dhoby Ghaut
+TE28,NS24/NE6/CC1,2.0,Siglap,Dhoby Ghaut,Change at Dhoby Ghaut
+TE3,NE12/CC13,2.0,Woodlands South,Serangoon,Change at Serangoon
+TE4,NE12/CC13,2.0,Springleaf,Serangoon,Change at Serangoon
+TE5,NE12/CC13,2.0,Lentor,Serangoon,Change at Serangoon
+TE6,NE12/CC13,2.0,Mayflower,Serangoon,Change at Serangoon
+TE7,NE12/CC13,2.0,Bright Hill,Serangoon,Change at Serangoon
+TE8,NE12/CC13,2.0,Upper Thomson,Serangoon,Change at Serangoon
+CG2,NE12/CC13,3.0,Changi Airport,Serangoon,Change at Serangoon
+DT31,NE12/CC13,2.0,Tampines West,Serangoon,Change at Serangoon
+EW1,NE12/CC13,2.0,Pasir Ris,Serangoon,Change at Serangoon
+EW10,NE12/CC13,2.0,Kallang,Serangoon,Change at Serangoon
+EW32,NE12/CC13,2.0,Tuas West Road,Serangoon,Change at Serangoon
+NS10,NE12/CC13,2.0,Admiralty,Serangoon,Change at Serangoon
+NS12,NE12/CC13,2.0,Canberra,Serangoon,Change at Serangoon
+NS14,NE12/CC13,2.0,Khatib,Serangoon,Change at Serangoon
+NS27/CC33/TE20,NS24/NE6/CC1,1.0,Marina Bay,Dhoby Ghaut,CBD
+PE1,,,Cove,,Punggol
+PW3,,,Punggol Point,,Punggol
+SE1,,,Compassvale,,Within Sengkang
+TE23,NS24/NE6/CC1,2.0,Tanjong Rhu,Dhoby Ghaut,Change at Dhoby Ghaut
+TE27,NS24/NE6/CC1,2.0,Marine Terrace,Dhoby Ghaut,Change at Dhoby Ghaut
+TE29,NS24/NE6/CC1,2.0,Bayshore,Dhoby Ghaut,Change at Dhoby Ghaut
+PE4,,,Riviera,,Punggol
+CC30,NE1/CC29,1.0,Keppel,HarbourFront,Change at HarbourFront

@@ -1,0 +1,13 @@
+parameter,value,status,objective,obj_change_pct,stops,covered_share_pct,avg_detour_min,route
+K,5.0,ok,15438.8,-0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+K,6.0,ok,15438.8,0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+K,7.0,ok,15438.8,-0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+L,6.4,ok,15438.8,0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+L,8.0,ok,15438.8,0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+L,9.6,ok,15438.8,0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+beta,1.26,ok,16798.6,8.8,5,42.8,2.84,Cheng Lim Stn Exit B (Anchorvale St) -> Farmway Stn Exit B (Anchorvale St) -> Anchor Green Pr Sch (Anchorvale Rd) -> Layar Stn Exit A/Blk 417A (Sengkang West Ave) -> Blk 441D (Fernvale Rd) -> destination
+beta,1.4,ok,15438.8,0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+beta,1.54,ok,15438.8,0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+gamma,0.99,ok,15438.8,-0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+gamma,1.1,ok,15438.8,0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination
+gamma,1.21,ok,15438.8,0.0,4,40.3,2.77,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination

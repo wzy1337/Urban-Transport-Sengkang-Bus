@@ -1,0 +1,7 @@
+fare,bonus_retained,capture_rate,ci_low,ci_high,riders_pax_h,buses_needed_per_h,fits_capacity
+trunk,1.0,0.974,0.92,0.996,228,2,True
+trunk,0.5,0.931,0.863,0.978,218,2,True
+trunk,0.0,0.84,0.768,0.9,197,2,True
+express,1.0,0.864,0.624,0.979,203,2,True
+express,0.5,0.726,0.46,0.905,170,2,True
+express,0.0,0.538,0.294,0.748,126,2,True

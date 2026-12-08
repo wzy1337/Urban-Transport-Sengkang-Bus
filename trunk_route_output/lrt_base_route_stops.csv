@@ -1,0 +1,5 @@
+order,stop,station,D_pax_h,tau_min,T_dir_min,detour_min,bus_d2d_min,LRT_d2d_min
+1,67411,Cheng Lim,836.0,33.3,25.8,7.5,41.3,42.0
+2,67299,Renjong,965.0,30.3,25.5,4.9,36.7,42.0
+3,65801,Tongkang,1218.0,28.3,25.7,2.6,35.2,44.0
+4,67639,Fernvale,2549.0,23.2,22.7,0.5,30.3,48.0

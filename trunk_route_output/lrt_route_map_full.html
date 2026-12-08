@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_278906feb6468842e71831b4f2f8bea3 {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+            
+        
+    
+            
+        
+</head>
+<body>
+    
+    <div style="position:fixed;top:10px;left:50px;z-index:9999;background:white;padding:8px 12px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.3);font:13px sans-serif"><b>Optimised route to Buona Vista (p = 0.30)</b><br>4 stops | 43.8% of demand covered | avg detour 2.62 min | 1.87 km in Sengkang<br>First stop to Buona Vista: 27.7 min (incl. 17 min on expressway + local roads)</div>
+    
+            <div class="folium-map" id="map_278906feb6468842e71831b4f2f8bea3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_278906feb6468842e71831b4f2f8bea3 = L.map(
+                "map_278906feb6468842e71831b4f2f8bea3",
+                {
+                    center: [1.3916153846153847, 103.89106923076922],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_278906feb6468842e71831b4f2f8bea3);
+
+            
+
+        
+    
+            var tile_layer_18f80d0b4751ee3800324b474f688073 = L.tileLayer(
+                "https://www.onemap.gov.sg/maps/tiles/Default/{z}/{x}/{y}.png",
+                {
+  "minZoom": 11,
+  "maxZoom": 15,
+  "maxNativeZoom": 15,
+  "noWrap": false,
+  "attribution": "\u003ca href=\"https://www.onemap.gov.sg/\"\u003eOneMap\u003c/a\u003e \u0026copy; Singapore Land Authority",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_18f80d0b4751ee3800324b474f688073.addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            var tile_layer_a044faad86db666fc13e3109a03346dc = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 15,
+  "maxNativeZoom": 15,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            var circle_marker_bdb1595ca29f69ade817774729e40675 = L.circleMarker(
+                [1.3945, 103.9005],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.24, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_bdb1595ca29f69ade817774729e40675.bindTooltip(
+                `<div>
+                     Compassvale LRT (SE1) - 10 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c6b72a43f2a59dfdcafdc0dd5ba73ad8 = L.circleMarker(
+                [1.3913, 103.9061],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.345, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_c6b72a43f2a59dfdcafdc0dd5ba73ad8.bindTooltip(
+                `<div>
+                     Rumbia LRT (SE2) - 14 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bac55f5f2104a0beae2dfd557931caf2 = L.circleMarker(
+                [1.388, 103.9054],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.2475, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_bac55f5f2104a0beae2dfd557931caf2.bindTooltip(
+                `<div>
+                     Bakau LRT (SE3) - 10 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c227b7df8d59fff8d65b8ee7d849e7b = L.circleMarker(
+                [1.3839, 103.9023],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.1525, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_3c227b7df8d59fff8d65b8ee7d849e7b.bindTooltip(
+                `<div>
+                     Kangkar LRT (SE4) - 6 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_270eeb7e160a0fcb27af3980bff23187 = L.circleMarker(
+                [1.3842, 103.8974],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.085, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_270eeb7e160a0fcb27af3980bff23187.bindTooltip(
+                `<div>
+                     Ranggung LRT (SE5) - 3 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6290a3eded6478da3b533c00d34dd899 = L.circleMarker(
+                [1.3963, 103.8936],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.1, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_6290a3eded6478da3b533c00d34dd899.bindTooltip(
+                `<div>
+                     Cheng Lim LRT (SW1) - 4 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dcb201be755ef1165d68f0c1c307180a = L.circleMarker(
+                [1.3972, 103.8892],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.1975, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_dcb201be755ef1165d68f0c1c307180a.bindTooltip(
+                `<div>
+                     Farmway LRT (SW2) - 8 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_918d4d97189a6e8b2e5a823de2d6790f = L.circleMarker(
+                [1.3982, 103.8813],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.1575, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_918d4d97189a6e8b2e5a823de2d6790f.bindTooltip(
+                `<div>
+                     Kupang LRT (SW3) - 6 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_549568867f7dec1f882ee0c0b75b7e9e = L.circleMarker(
+                [1.3973, 103.8757],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.21, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_549568867f7dec1f882ee0c0b75b7e9e.bindTooltip(
+                `<div>
+                     Thanggam LRT (SW4) - 8 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ef089fbfa7adedf287cc5af30bf042b3 = L.circleMarker(
+                [1.392, 103.8762],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.2, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_ef089fbfa7adedf287cc5af30bf042b3.bindTooltip(
+                `<div>
+                     Fernvale LRT (SW5) - 8 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af34ffea4fa6a9b71bdc18d50a9455c7 = L.circleMarker(
+                [1.392, 103.88],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.1575, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_af34ffea4fa6a9b71bdc18d50a9455c7.bindTooltip(
+                `<div>
+                     Layar LRT (SW6) - 6 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_296e2539cdbc07d0800f9df1e3fdf96b = L.circleMarker(
+                [1.3895, 103.8858],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.1175, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_296e2539cdbc07d0800f9df1e3fdf96b.bindTooltip(
+                `<div>
+                     Tongkang LRT (SW7) - 5 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bea9b6601f7a5dc133d77669afee374e = L.circleMarker(
+                [1.3866, 103.8904],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0375, "stroke": true, "weight": 1}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_bea9b6601f7a5dc133d77669afee374e.bindTooltip(
+                `<div>
+                     Renjong LRT (SW8) - 2 pax/h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a0a2303ff79e430805d260d9fd151498 = L.circleMarker(
+                [1.394628165, 103.8999871],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_a0a2303ff79e430805d260d9fd151498.bindTooltip(
+                `<div>
+                     Compassvale Stn Exit A (Compassvale St)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_45aa51d83b8d326b08917664fedf2fc7 = L.circleMarker(
+                [1.39105777803334, 103.90614361099206],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_45aa51d83b8d326b08917664fedf2fc7.bindTooltip(
+                `<div>
+                     Rumbia Stn Exit A (Rivervale Dr)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8a15d485aee60e98b09f7cd7b75d7cdd = L.circleMarker(
+                [1.38772020397705, 103.90661294770753],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_8a15d485aee60e98b09f7cd7b75d7cdd.bindTooltip(
+                `<div>
+                     Blk 122C (Sengkang East Way)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e38648efd150897f7e372ce04701ac2a = L.circleMarker(
+                [1.38436793782529, 103.90225602044251],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_e38648efd150897f7e372ce04701ac2a.bindTooltip(
+                `<div>
+                     Kangkar Stn Exit A (Rivervale Dr)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b10636de8d3ca41f53d902a829ea90e0 = L.circleMarker(
+                [1.38393828115359, 103.89765917692944],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_b10636de8d3ca41f53d902a829ea90e0.bindTooltip(
+                `<div>
+                     Ranggung Stn Exit A (Sengkang East Ave)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9948448fe5dcfe8e8f4c7c60bc91db39 = L.circleMarker(
+                [1.38368835333684, 103.89751366061326],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_9948448fe5dcfe8e8f4c7c60bc91db39.bindTooltip(
+                `<div>
+                     Ranggung Stn Exit B (Sengkang East Ave)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7320d69b3a9338cff435013f157a4961 = L.circleMarker(
+                [1.396636, 103.892236],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_7320d69b3a9338cff435013f157a4961.bindTooltip(
+                `<div>
+                     Cheng Lim Stn Exit B (Anchorvale St)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_745c9f7ef9a94f755fa9234de4b60d97 = L.circleMarker(
+                [1.39495624396821, 103.89436833778728],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_745c9f7ef9a94f755fa9234de4b60d97.bindTooltip(
+                `<div>
+                     Opp Sengkang General Hosp (Sengkang East Rd)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_333f15291698d6f0c6ea48ccfcd069f3 = L.circleMarker(
+                [1.39738047818719, 103.8888966274991],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_333f15291698d6f0c6ea48ccfcd069f3.bindTooltip(
+                `<div>
+                     Farmway Stn Exit A (Anchorvale St)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f0c7ffd7df43c61e3f49d43e68e72964 = L.circleMarker(
+                [1.39695849054084, 103.88980246889258],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_f0c7ffd7df43c61e3f49d43e68e72964.bindTooltip(
+                `<div>
+                     Farmway Stn Exit B (Anchorvale St)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f27db00bbca5383b62a68189e367d36f = L.circleMarker(
+                [1.395806, 103.8804],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_f27db00bbca5383b62a68189e367d36f.bindTooltip(
+                `<div>
+                     Blk 471A (Sengkang West Way)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e6cf3726f4a828eb3e857f583ce69e26 = L.circleMarker(
+                [1.3954939065925, 103.88094503218825],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_e6cf3726f4a828eb3e857f583ce69e26.bindTooltip(
+                `<div>
+                     Opp Blk 471A (Sengkang West Way)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_660d7a6f34ac0358d3cec61321d250bd = L.circleMarker(
+                [1.396944, 103.8755543],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_660d7a6f34ac0358d3cec61321d250bd.bindTooltip(
+                `<div>
+                     Thanggam Stn Exit A (Fernvale Rd)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d8c663b86303c40904759295a96f1312 = L.circleMarker(
+                [1.3967915, 103.875701],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_d8c663b86303c40904759295a96f1312.bindTooltip(
+                `<div>
+                     Thanggam Stn Exit B (Fernvale Rd)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_637d957033c22c32654c41077663192d = L.circleMarker(
+                [1.392329, 103.87567],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_637d957033c22c32654c41077663192d.bindTooltip(
+                `<div>
+                     Blk 441D (Fernvale Rd)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07257815ec59bd86c9b0ba02a3d9232c = L.circleMarker(
+                [1.393047, 103.875914],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_07257815ec59bd86c9b0ba02a3d9232c.bindTooltip(
+                `<div>
+                     Blk 436A (Fernvale Rd)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ad73e75f69973138ecb4fbaeccfa9abe = L.circleMarker(
+                [1.39198203746983, 103.88019668070044],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_ad73e75f69973138ecb4fbaeccfa9abe.bindTooltip(
+                `<div>
+                     Layar Stn Exit A/Blk 417A (Sengkang West Ave)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4dda99b1f01f31e262c1b4198fbf42bb = L.circleMarker(
+                [1.39218567915754, 103.88018144124133],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_4dda99b1f01f31e262c1b4198fbf42bb.bindTooltip(
+                `<div>
+                     Layar Stn Exit B (Sengkang West Ave)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c9eb456c56ebc936d1d81c510d5580c5 = L.circleMarker(
+                [1.3904399999914, 103.88569800003212],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_c9eb456c56ebc936d1d81c510d5580c5.bindTooltip(
+                `<div>
+                     Blk 309D (Anchorvale Rd)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_751cb440f86ef57f3c535897a1cb0f8f = L.circleMarker(
+                [1.390669, 103.886047],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_751cb440f86ef57f3c535897a1cb0f8f.bindTooltip(
+                `<div>
+                     Anchor Green Pr Sch (Anchorvale Rd)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0c743a2296c21079617608443c9ccf9a = L.circleMarker(
+                [1.38683575602542, 103.88973216030708],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_0c743a2296c21079617608443c9ccf9a.bindTooltip(
+                `<div>
+                     Renjong Stn Exit A (Sengkang East Ave)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_28c2c809cc2f1c3d64196f1168c67d83 = L.circleMarker(
+                [1.38717956363215, 103.88971793853818],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "grey", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 0}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            circle_marker_28c2c809cc2f1c3d64196f1168c67d83.bindTooltip(
+                `<div>
+                     Renjong Stn Exit B (Sengkang East Ave)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_576f1ee17b478046b957a37f981d47c5 = L.polyline(
+                [[1.394742, 103.900043], [1.39356, 103.90314], [1.3932, 103.90387], [1.39274, 103.9046], [1.39214, 103.90539], [1.39139, 103.90622], [1.38931, 103.90672], [1.38874, 103.90628], [1.38833, 103.90582], [1.38768, 103.90527], [1.38558, 103.90318], [1.38353, 103.90215]],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            poly_line_576f1ee17b478046b957a37f981d47c5.bindTooltip(
+                `<div>
+                     Optimised route to Buona Vista (p = 0.30)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_971267347317bf26d3c9ebe6b944f808 = L.polyline(
+                [[1.38353, 103.90215], [1.38196, 103.9018], [1.3817, 103.90191], [1.38164, 103.90205], [1.38177, 103.90296], [1.38175, 103.90347], [1.38107, 103.9035], [1.38065, 103.90375], [1.38056, 103.90395], [1.38047, 103.90484], [1.38032, 103.90538], [1.37982, 103.9064], [1.37875, 103.90801], [1.37817, 103.90859], [1.37731, 103.9092], [1.37626, 103.90985]],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": "8 8", "dashOffset": null, "fill": false, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            poly_line_971267347317bf26d3c9ebe6b944f808.bindTooltip(
+                `<div>
+                     To expressway on-ramp
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0ab932eeffdb7b04a4e937372546dc92 = L.marker(
+                [1.394742, 103.900043],
+                {
+}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            var div_icon_3aad6a0795dc65460a594d3188621dbf = L.divIcon({
+  "html": "\u003cdiv style=\"background:#d62728;color:white;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:bold;font-size:12px;border:2px solid white;transform:translate(-12px,-12px)\"\u003e1\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_a0707190791f2faa32a39aa7c5f74e85 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_a2b14102ea86bfb5f99601ce6ae4f1cf = $(`<div id="html_a2b14102ea86bfb5f99601ce6ae4f1cf" style="width: 100.0%; height: 100.0%;"><b>1. Compassvale</b> (67259)<br>Demand: 10 pax/h<br>In-vehicle: 27.7 min (direct 22.1)<br>Detour: 5.7 min<br>Door-to-door: bus 33.7 vs LRT+NEL 45.0 min</div>`)[0];
+                popup_a0707190791f2faa32a39aa7c5f74e85.setContent(html_a2b14102ea86bfb5f99601ce6ae4f1cf);
+            
+        
+
+        marker_0ab932eeffdb7b04a4e937372546dc92.bindPopup(popup_a0707190791f2faa32a39aa7c5f74e85)
+        ;
+
+        
+    
+    
+            marker_0ab932eeffdb7b04a4e937372546dc92.bindTooltip(
+                `<div>
+                     1. Compassvale
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_0ab932eeffdb7b04a4e937372546dc92.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_0ab932eeffdb7b04a4e937372546dc92.setIcon(div_icon_3aad6a0795dc65460a594d3188621dbf);
+            
+    
+            var marker_1855e74040b75dd534a23efa1ca54854 = L.marker(
+                [1.391389, 103.9062225],
+                {
+}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            var div_icon_24eb4551a79dea9283b6501462c6217b = L.divIcon({
+  "html": "\u003cdiv style=\"background:#d62728;color:white;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:bold;font-size:12px;border:2px solid white;transform:translate(-12px,-12px)\"\u003e2\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_ce11e4840dfbdd90b2e566bae693aa94 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_56aeb5854c0d4f949ca04ce1cbd95bde = $(`<div id="html_56aeb5854c0d4f949ca04ce1cbd95bde" style="width: 100.0%; height: 100.0%;"><b>2. Rumbia</b> (67221)<br>Demand: 14 pax/h<br>In-vehicle: 24.9 min (direct 22.3)<br>Detour: 2.6 min<br>Door-to-door: bus 30.2 vs LRT+NEL 47.0 min</div>`)[0];
+                popup_ce11e4840dfbdd90b2e566bae693aa94.setContent(html_56aeb5854c0d4f949ca04ce1cbd95bde);
+            
+        
+
+        marker_1855e74040b75dd534a23efa1ca54854.bindPopup(popup_ce11e4840dfbdd90b2e566bae693aa94)
+        ;
+
+        
+    
+    
+            marker_1855e74040b75dd534a23efa1ca54854.bindTooltip(
+                `<div>
+                     2. Rumbia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_1855e74040b75dd534a23efa1ca54854.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_1855e74040b75dd534a23efa1ca54854.setIcon(div_icon_24eb4551a79dea9283b6501462c6217b);
+            
+    
+            var marker_8219342d2b110bcabbc58d07ff63876c = L.marker(
+                [1.38767805568948, 103.90527388892869],
+                {
+}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            var div_icon_8d7163cb2015bccba03c0772ffad664f = L.divIcon({
+  "html": "\u003cdiv style=\"background:#d62728;color:white;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:bold;font-size:12px;border:2px solid white;transform:translate(-12px,-12px)\"\u003e3\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_8a824172aa6d0aaa115ab5079fb8ffeb = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_2e4affa4ad16ec31e8c97688997c8999 = $(`<div id="html_2e4affa4ad16ec31e8c97688997c8999" style="width: 100.0%; height: 100.0%;"><b>3. Bakau</b> (67131)<br>Demand: 10 pax/h<br>In-vehicle: 22.9 min (direct 21.9)<br>Detour: 1.0 min<br>Door-to-door: bus 28.5 vs LRT+NEL 49.0 min</div>`)[0];
+                popup_8a824172aa6d0aaa115ab5079fb8ffeb.setContent(html_2e4affa4ad16ec31e8c97688997c8999);
+            
+        
+
+        marker_8219342d2b110bcabbc58d07ff63876c.bindPopup(popup_8a824172aa6d0aaa115ab5079fb8ffeb)
+        ;
+
+        
+    
+    
+            marker_8219342d2b110bcabbc58d07ff63876c.bindTooltip(
+                `<div>
+                     3. Bakau
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_8219342d2b110bcabbc58d07ff63876c.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_8219342d2b110bcabbc58d07ff63876c.setIcon(div_icon_8d7163cb2015bccba03c0772ffad664f);
+            
+    
+            var marker_d0253eb44595f2d539d4cff35ee8a64b = L.marker(
+                [1.38353305558266, 103.90215499999188],
+                {
+}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            var div_icon_5334855bd4a662fd058aa64d37670578 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#d62728;color:white;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:bold;font-size:12px;border:2px solid white;transform:translate(-12px,-12px)\"\u003e4\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_c96170125a60c806b31bd99ba202fbb8 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_24fd997623ae7d1e9cfeaa7ba07c05db = $(`<div id="html_24fd997623ae7d1e9cfeaa7ba07c05db" style="width: 100.0%; height: 100.0%;"><b>4. Kangkar</b> (67151)<br>Demand: 6 pax/h<br>In-vehicle: 20.6 min (direct 20.1)<br>Detour: 0.5 min<br>Door-to-door: bus 26.4 vs LRT+NEL 47.0 min</div>`)[0];
+                popup_c96170125a60c806b31bd99ba202fbb8.setContent(html_24fd997623ae7d1e9cfeaa7ba07c05db);
+            
+        
+
+        marker_d0253eb44595f2d539d4cff35ee8a64b.bindPopup(popup_c96170125a60c806b31bd99ba202fbb8)
+        ;
+
+        
+    
+    
+            marker_d0253eb44595f2d539d4cff35ee8a64b.bindTooltip(
+                `<div>
+                     4. Kangkar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_d0253eb44595f2d539d4cff35ee8a64b.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_d0253eb44595f2d539d4cff35ee8a64b.setIcon(div_icon_5334855bd4a662fd058aa64d37670578);
+            
+    
+            var marker_5137236dffea21608e9dbc66ba11f36a = L.marker(
+                [1.3767, 103.9096],
+                {
+}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            var icon_57c07d7d7ef4f96ee6a787247ade196a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "road",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5137236dffea21608e9dbc66ba11f36a.bindTooltip(
+                `<div>
+                     Expressway on-ramp KPE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_5137236dffea21608e9dbc66ba11f36a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_5137236dffea21608e9dbc66ba11f36a.setIcon(icon_57c07d7d7ef4f96ee6a787247ade196a);
+            
+    
+            var poly_line_86dc3e532452f06e6e24e35e12802c2c = L.polyline(
+                [[1.37626, 103.90985], [1.376, 103.90998], [1.37566, 103.91003], [1.37516, 103.90995], [1.37164, 103.90857], [1.37005, 103.90801], [1.36795, 103.90738], [1.36508, 103.90636], [1.36237, 103.90495], [1.35856, 103.90291], [1.35708, 103.90207], [1.35292, 103.90008], [1.3495, 103.89877], [1.34874, 103.89855], [1.34805, 103.89843], [1.34738, 103.89852], [1.34509, 103.89907], [1.34453, 103.89917], [1.34402, 103.89919], [1.3427, 103.89898], [1.34156, 103.89862], [1.34054, 103.89824], [1.33895, 103.89734], [1.33775, 103.89639], [1.33712, 103.89575], [1.33658, 103.89499], [1.33599, 103.89432], [1.33544, 103.89352], [1.33321, 103.88962], [1.33176, 103.88692], [1.33124, 103.88604], [1.33088, 103.88554], [1.33022, 103.88517], [1.32963, 103.885], [1.32846, 103.88502], [1.32582, 103.88478], [1.32402, 103.88432], [1.32348, 103.88387], [1.32304, 103.88331], [1.32186, 103.88022], [1.32144, 103.87978], [1.32117, 103.87962], [1.32044, 103.87939], [1.32016, 103.87923], [1.31996, 103.87905], [1.31977, 103.87877], [1.31967, 103.87849], [1.31964, 103.87799], [1.3197, 103.87697], [1.3198, 103.8764], [1.32, 103.87594], [1.32031, 103.87544], [1.32044, 103.87536], [1.32096, 103.87469], [1.32295, 103.87313], [1.32556, 103.87118], [1.32608, 103.87076], [1.32679, 103.87006], [1.32688, 103.86982], [1.3277, 103.86859], [1.32808, 103.86782], [1.329, 103.86475], [1.32901, 103.86424], [1.32853, 103.86331], [1.32835, 103.86269], [1.32817, 103.86234], [1.32796, 103.86216], [1.32681, 103.86146], [1.3261, 103.86085], [1.32336, 103.85793], [1.32169, 103.85649], [1.32122, 103.85603], [1.32053, 103.85524], [1.31937, 103.85354], [1.31689, 103.84815], [1.31638, 103.84736], [1.31585, 103.84677], [1.31548, 103.84642], [1.31454, 103.84576], [1.31365, 103.84531], [1.31266, 103.84498], [1.31138, 103.84469], [1.31057, 103.8444], [1.31005, 103.84409], [1.30948, 103.84358], [1.30902, 103.84308], [1.3082, 103.84185], [1.30757, 103.84127], [1.30675, 103.84071], [1.30652, 103.84049], [1.3063, 103.84012], [1.30623, 103.83988], [1.30605, 103.83853], [1.30566, 103.83753], [1.30545, 103.83725], [1.30508, 103.83704], [1.30479, 103.83699], [1.30475, 103.83689], [1.30484, 103.83683], [1.30523, 103.83702], [1.30573, 103.83611], [1.30577, 103.83595], [1.30628, 103.83594], [1.30741, 103.83573], [1.30825, 103.83521]],
+                {"bubblingMouseEvents": true, "color": "#555555", "dashArray": "10 10", "dashOffset": null, "fill": false, "fillColor": "#555555", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            poly_line_86dc3e532452f06e6e24e35e12802c2c.bindTooltip(
+                `<div>
+                     Expressway + local roads: 17 min to Buona Vista
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5330cb0a6ed02c0b609258392dc1ca32 = L.marker(
+                [1.307, 103.7903],
+                {
+}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+        
+    
+            var icon_b1f21e9af372b7b00e2cb57960f8d9bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "flag-checkered",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5330cb0a6ed02c0b609258392dc1ca32.bindTooltip(
+                `<div>
+                     Buona Vista (egress 3 min)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_5330cb0a6ed02c0b609258392dc1ca32.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_5330cb0a6ed02c0b609258392dc1ca32.setIcon(icon_b1f21e9af372b7b00e2cb57960f8d9bd);
+            
+    
+            map_278906feb6468842e71831b4f2f8bea3.fitBounds(
+                [[1.307, 103.7903], [1.39738047818719, 103.9096]],
+                {"maxZoom": 14}
+            );
+        
+    
+            var layer_control_3bec93a85c17b12896dd93eb88b6b340_layers = {
+                base_layers : {
+                    "OneMap (streets)" : tile_layer_18f80d0b4751ee3800324b474f688073,
+                    "Esri streets" : tile_layer_a044faad86db666fc13e3109a03346dc,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_3bec93a85c17b12896dd93eb88b6b340 = L.control.layers(
+                layer_control_3bec93a85c17b12896dd93eb88b6b340_layers.base_layers,
+                layer_control_3bec93a85c17b12896dd93eb88b6b340_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_278906feb6468842e71831b4f2f8bea3);
+
+        
+</script>
+</html>

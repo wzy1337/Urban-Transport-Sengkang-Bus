@@ -1,0 +1,7 @@
+destination,stops,collection_min,covered_trips,pct_of_dest_demand,avg_walk_m,avg_in_vehicle_min,route,method,solve_s,mip_gap_pct,within_budget
+CBD (Raffles Place),5,14.9,1135,41.6,243,32.9,Fernvale 10 -> Compassvale 2 -> Compassvale 3 -> Sengkang Central 21 -> Buangkok 17 -> Expressway on-ramp,integrated,2.7,0.0,True
+CBD (Raffles Place),2,13.1,791,29.0,278,33.4,Rivervale 5 -> Compassvale 3 -> Expressway on-ramp,two-stage,,,True
+Paya Lebar,4,14.8,698,40.9,255,24.0,Rivervale 5 -> Compassvale 3 -> Sengkang Central 21 -> Buangkok 17 -> Expressway on-ramp,integrated,2.7,0.0,True
+Paya Lebar,2,13.1,549,32.1,274,24.0,Rivervale 5 -> Compassvale 3 -> Expressway on-ramp,two-stage,,,True
+Novena,4,14.9,631,39.5,269,27.4,Fernvale 11 -> Sengkang Central 19 -> Compassvale 3 -> Buangkok 17 -> Expressway on-ramp,integrated,1.9,0.0,True
+Novena,2,14.3,515,32.3,289,28.1,Fernvale 12 -> Compassvale 3 -> Expressway on-ramp,two-stage,,,True

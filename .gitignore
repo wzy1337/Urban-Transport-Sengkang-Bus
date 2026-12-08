@@ -1,0 +1,24 @@
+# Python environment and build files
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (OneMap / DataMall keys, if you ever put them in a file)
+.env
+*.env
+
+# Caches, rebuilt automatically when the scripts run
+# osmnx download cache (15 MB)
+cache/
+# raw OneMap responses
+onemap_data/cache/
+# cached OSM network (10 MB); prep_road_times.py downloads it again
+road_data/drive_graph.graphml
+
+# Raw LTA DataMall download (6 MB); the processed CSVs in od_data/ are kept
+od_data/*.zip
+benchmark_data/*.zip
+
+# Course brief from the instructor
+Urban Transport Project.pdf

@@ -1,0 +1,13 @@
+,value
+stops,4
+covered_pax_h,5568
+covered_share_pct,40.3
+total_detour_pax_min,15438.8
+avg_detour_min,2.77
+max_detour_ratio,1.291
+route_time_min,33.3
+length_km,3.84
+expected_riders,1670
+capacity_util_pct,92.8
+all_constraints_ok,True
+route,Opp Sengkang General Hosp (Sengkang East Rd) -> Renjong Stn Exit A (Sengkang East Ave) -> Blk 309D (Anchorvale Rd) -> Blk 436A (Fernvale Rd) -> destination

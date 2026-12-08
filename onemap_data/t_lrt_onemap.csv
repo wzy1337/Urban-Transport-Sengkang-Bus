@@ -1,0 +1,14 @@
+code,name,T_LRT_model,T_LRT_onemap,onemap_min,onemap_max,lrt_ride_onemap,lrt_ride_model,transfer_wait_onemap,n_transfers_onemap,n_transfers_model,share_uses_lrt,typical_legs,diff_min
+SE1,Compassvale,42.0,42.3,41.9,43.0,1.1,2.0,5.8,2,2,1.0,WALK 0.1 > SE 1.1 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,0.3
+SE2,Rumbia,44.0,43.7,43.4,44.4,2.5,4.0,5.8,2,2,1.0,WALK 0.3 > SE 2.5 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,-0.3
+SE3,Bakau,46.0,44.9,44.5,45.6,3.6,6.0,5.8,2,2,1.0,SE 3.6 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,-1.1
+SE4,Kangkar,44.0,44.2,43.8,45.0,3.0,4.0,5.8,2,2,1.0,WALK 0.3 > SE 3.0 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,0.2
+SE5,Ranggung,42.0,42.5,42.2,43.2,1.4,2.0,5.7,2,2,1.0,WALK 0.5 > SE 1.4 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,0.5
+SW1,Cheng Lim,42.0,44.3,43.8,45.1,1.0,2.0,7.8,2,2,1.0,WALK 0.7 > SW 1.0 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,2.3
+SW2,Farmway,44.0,45.5,45.0,46.3,2.2,4.0,7.8,2,2,1.0,WALK 0.3 > SW 2.2 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,1.5
+SW3,Kupang,46.0,47.4,46.9,48.1,3.9,6.0,8.0,2,2,1.0,WALK 0.1 > SW 3.9 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,1.4
+SW4,Thanggam,48.0,48.8,48.4,49.6,5.4,8.0,8.0,2,2,1.0,WALK 0.2 > SW 5.4 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,0.8
+SW5,Fernvale,48.0,48.6,48.2,49.4,5.1,8.0,8.1,2,2,1.0,WALK 0.2 > SW 5.1 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,0.6
+SW6,Layar,46.0,47.5,47.1,48.2,4.0,6.0,8.1,2,2,1.0,WALK 0.3 > SW 4.0 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,1.5
+SW7,Tongkang,44.0,46.0,45.6,46.8,2.5,4.0,8.1,2,2,1.0,WALK 1.6 > SW 2.5 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,2.0
+SW8,Renjong,42.0,44.6,44.1,45.4,1.2,2.0,7.9,2,2,1.0,WALK 1.1 > SW 1.2 > WALK 0.1 > NE 20.7 > WALK 3.4 > NS 3.2 > WALK 0.1,2.6

@@ -1,0 +1,160 @@
+destination,dest_name,dest_group,trips_per_h,share_pct
+EW14/NS26,Raffles Place,Other,207.0,4.2
+EW16/NE3/TE17,Outram Park,Other,187.0,3.8
+NE9,Boon Keng,Other,186.0,3.8
+NE1/CC29,HarbourFront,Other,172.0,3.5
+NE10,Potong Pasir,Other,166.0,3.4
+CC11,Tai Seng,Other,149.0,3.1
+NE13,Kovan,Other,136.0,2.8
+NE7/DT12,Little India,Other,130.0,2.7
+EW15,Tanjong Pagar,Other,127.0,2.6
+DT17,Downtown,Other,124.0,2.5
+EW8/CC9,Paya Lebar,Other,118.0,2.4
+NE5,Clarke Quay,Other,117.0,2.4
+NE4/DT19,Chinatown,Other,115.0,2.4
+TE14/NS22,Orchard,Other,114.0,2.3
+NE12/CC13,Serangoon,Other,113.0,2.3
+NE14,Hougang,Other,110.0,2.3
+NE18,Punggol Coast,Other,107.0,2.2
+DT18,Telok Ayer,Other,106.0,2.2
+CC24,Kent Ridge,Other,102.0,2.1
+NE17/PTC,Punggol,Punggol,95.0,1.9
+NE8,Farrer Park,Other,93.0,1.9
+EW12/DT14,Bugis,Other,92.0,1.9
+CC27,Labrador Park,Other,92.0,1.9
+NS24/NE6/CC1,Dhoby Ghaut,Other,91.0,1.9
+NS20,Novena,Other,91.0,1.9
+EW21/CC22,Buona Vista,CBD,90.0,1.8
+NE11,Woodleigh,Other,87.0,1.8
+CC23,one-north,Other,69.0,1.4
+CC4/DT15,Promenade,Other,69.0,1.4
+CC10/DT26,MacPherson,Other,66.0,1.4
+NS23,Somerset,Other,54.0,1.1
+NS25/EW13,City Hall,Other,53.0,1.1
+CC3,Esplanade,Other,45.0,0.9
+CC34/DT16,Bayfront,Other,37.0,0.8
+CC2,Bras Basah,Other,37.0,0.8
+EW24/NS1,Jurong East,Other,36.0,0.7
+TE19,Shenton Way,Other,33.0,0.7
+EW18,Redhill,Other,31.0,0.6
+NE15,Buangkok,Other,29.0,0.6
+DT13,Rochor,Other,28.0,0.6
+NS19,Toa Payoh,Other,28.0,0.6
+DT28,Kaki Bukit,Other,27.0,0.6
+CC14,Lorong Chuan,Other,27.0,0.6
+CC16,Marymount,Other,26.0,0.5
+CC17/TE9,Caldecott,Other,26.0,0.5
+NS21/DT11,Newton,Other,26.0,0.5
+EW22,Dover,Other,25.0,0.5
+DT6,King Albert Park,Other,25.0,0.5
+CC26,Pasir Panjang,Other,25.0,0.5
+DT27,Ubi,Other,25.0,0.5
+NS17/CC15,Bishan,Other,24.0,0.5
+EW17,Tiong Bahru,Other,24.0,0.5
+CC25,Haw Par Villa,Other,22.0,0.5
+EW5,Bedok,Other,20.0,0.4
+EW7,Eunos,Other,19.0,0.4
+EW23,Clementi,Other,19.0,0.4
+CC28,Telok Blangah,Other,18.0,0.4
+CC5,Nicoll Highway,Other,17.0,0.4
+EW27,Boon Lay,Other,16.0,0.3
+CG1/DT35,Expo,Other,16.0,0.3
+PE6,Oasis,Punggol,15.0,0.3
+CC8,Dakota,Other,14.0,0.3
+CC7,Mountbatten,Other,14.0,0.3
+TE15,Great World,Other,14.0,0.3
+EW20,Commonwealth,Other,13.0,0.3
+DT5,Beauty World,Other,13.0,0.3
+DT7,Sixth Avenue,Other,13.0,0.3
+DT2,Cashew,Other,13.0,0.3
+PW7,Soo Teck,Punggol,13.0,0.3
+EW6,Kembangan,Other,13.0,0.3
+NS18,Braddell,Other,13.0,0.3
+CC12,Bartley,Other,12.0,0.2
+DT20,Fort Canning,Other,12.0,0.2
+PW1,Sam Kee,Punggol,12.0,0.2
+CC21,Holland Village,Other,12.0,0.2
+DT8,Tan Kah Kee,Other,12.0,0.2
+TE12,Napier,Other,11.0,0.2
+CC6,Stadium,Other,11.0,0.2
+EW9,Aljunied,Other,10.0,0.2
+EW11,Lavender,Other,10.0,0.2
+PE2,Meridian,Punggol,9.0,0.2
+EW29,Joo Koon,Other,9.0,0.2
+EW19,Queenstown,Other,9.0,0.2
+NS15,Yio Chu Kang,Other,9.0,0.2
+PE7,Damai,Punggol,9.0,0.2
+BP6/DT1,Bukit Panjang,Other,8.0,0.2
+DT29,Bedok North,Other,8.0,0.2
+TE16,Havelock,Other,8.0,0.2
+PE3,Coral Edge,Punggol,8.0,0.2
+DT23,Bendemeer,Other,8.0,0.2
+NS16,Ang Mo Kio,Other,7.0,0.1
+CC19/DT9,Botanic Gardens,Other,7.0,0.1
+EW28,Pioneer,Other,7.0,0.1
+TE18,Maxwell,Other,7.0,0.1
+PW4,Samudera,Punggol,7.0,0.1
+TE13,Orchard Boulevard,Other,6.0,0.1
+TE7,Bright Hill,Other,6.0,0.1
+PE5,Kadaloor,Punggol,6.0,0.1
+EW2/DT32,Tampines,Other,6.0,0.1
+EW4,Tanah Merah,Other,6.0,0.1
+EW26,Lakeside,Other,5.0,0.1
+CC32,Prince Edward Road,Other,5.0,0.1
+DT10,Stevens,Other,5.0,0.1
+DT21,Bencoolen,Other,4.0,0.1
+TE26,Marine Parade,Other,4.0,0.1
+DT33,Tampines East,Other,4.0,0.1
+PW5,Nibong,Punggol,3.0,0.1
+DT30,Bedok Reservoir,Other,3.0,0.1
+TE8,Upper Thomson,Other,3.0,0.1
+DT3,Hillview,Other,3.0,0.1
+PE1,Cove,Punggol,3.0,0.1
+CC20,Farrer Road,Other,3.0,0.1
+EW32,Tuas West Road,Other,3.0,0.1
+DT31,Tampines West,Other,3.0,0.1
+NS28,Marina South Pier,Other,3.0,0.1
+NS13,Yishun,Other,3.0,0.1
+EW3,Simei,Other,3.0,0.1
+PW3,Punggol Point,Punggol,2.0,0.1
+DT34,Upper Changi,Other,2.0,0.1
+PW6,Sumang,Punggol,2.0,0.0
+NS11,Sembawang,Other,2.0,0.0
+TE11,Stevens,Other,2.0,0.0
+DT4,Hume,Other,2.0,0.0
+NS27/CC33/TE20,Marina Bay,Other,2.0,0.0
+TE6,Mayflower,Other,2.0,0.0
+NS9/TE2,Woodlands,Other,2.0,0.0
+CC31,Cantonment,Other,2.0,0.0
+TE1,Woodlands North,Other,2.0,0.0
+EW31,Tuas Crescent,Other,2.0,0.0
+NS10,Admiralty,Other,2.0,0.0
+TE27,Marine Terrace,Other,2.0,0.0
+NS7,Kranji,Other,2.0,0.0
+DT22,Jalan Besar,Other,1.0,0.0
+EW25,Chinese Garden,Other,1.0,0.0
+EW30,Gul Circle,Other,1.0,0.0
+EW33,Tuas Link,Other,1.0,0.0
+NS2,Bukit Batok,Other,1.0,0.0
+NS3,Bukit Gombak,Other,1.0,0.0
+TE5,Lentor,Other,1.0,0.0
+DT25,Mattar,Other,1.0,0.0
+DT24,Geylang Bahru,Other,1.0,0.0
+TE22,Gardens by the Bay,Other,1.0,0.0
+NS4/BP1,Choa Chu Kang,Other,1.0,0.0
+EW10,Kallang,Other,1.0,0.0
+CG2,Changi Airport,Other,1.0,0.0
+NS14,Khatib,Other,1.0,0.0
+TE28,Siglap,Other,1.0,0.0
+TE3,Woodlands South,Other,1.0,0.0
+PE4,Riviera,Punggol,1.0,0.0
+TE24,Katong Park,Other,1.0,0.0
+EW1,Pasir Ris,Other,0.0,0.0
+TE23,Tanjong Rhu,Other,0.0,0.0
+TE4,Springleaf,Other,0.0,0.0
+NS5,Yew Tee,Other,0.0,0.0
+NS8,Marsiling,Other,0.0,0.0
+NS12,Canberra,Other,0.0,0.0
+TE29,Bayshore,Other,0.0,0.0
+TE25,Tanjong Katong,Other,0.0,0.0
+CC30,Keppel,Other,0.0,0.0

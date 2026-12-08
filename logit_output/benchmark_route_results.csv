@@ -1,0 +1,21 @@
+case,measure,estimate,ci_low,ci_high
+"trunk fare, calibrated",new_bus_riders,352.55261341527904,299.2548018127621,387.8318753464942
+"trunk fare, calibrated",from_rail,206.3200726539245,174.15192388491747,228.01614434390513
+"trunk fare, calibrated",from_city_direct,146.23254076135447,125.24606105340948,159.83429668539867
+"trunk fare, calibrated",capture_rate_p,0.8796592244934766,0.7425082026101132,0.972161855729828
+"trunk fare, calibrated",new_bus_share,0.8851029892886155,0.7512958621340596,0.9736735430358179
+"express fare, calibrated",new_bus_riders,214.44619028466255,177.24715826618583,285.43148972945494
+"express fare, calibrated",from_rail,123.02916127669266,101.64836581959815,164.58879673047085
+"express fare, calibrated",from_city_direct,91.41702900796984,75.59879244658775,120.84269299898405
+"express fare, calibrated",capture_rate_p,0.5245429356758214,0.43338450543239515,0.7017351798585965
+"express fare, calibrated",new_bus_share,0.5383791151731799,0.44498887160288575,0.7165916665580289
+"trunk fare, survey only",new_bus_riders,368.9150064640562,331.9895889039526,391.32157728373676
+"trunk fare, survey only",from_rail,111.3300410765827,46.17990076006021,198.68008244866527
+"trunk fare, survey only",from_city_direct,257.5849653874734,160.58909020458412,334.33526743345004
+"trunk fare, survey only",capture_rate_p,0.9113047930317991,0.8154387488231196,0.9780673598313315
+"trunk fare, survey only",new_bus_share,0.9261816891714294,0.8334783699517239,0.9824346342853141
+no time/fare effect (City Direct-like),new_bus_riders,114.98632029146324,,
+no time/fare effect (City Direct-like),from_rail,66.19991331019921,,
+no time/fare effect (City Direct-like),from_city_direct,48.786406981264044,,
+no time/fare effect (City Direct-like),capture_rate_p,0.28224769240782605,,
+no time/fare effect (City Direct-like),new_bus_share,0.2886795670902877,,
